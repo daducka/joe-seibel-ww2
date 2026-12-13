@@ -1,0 +1,62 @@
+[
+  {
+    "id": "army-chronology-1941-1945",
+    "title": "Chronology, 1941–1945",
+    "publisher": "U.S. Army Center of Military History",
+    "url": "https://history.army.mil/portals/143/Images/Publications/catalog/11-1.pdf#page=543",
+    "source_type": "official-service-chronology",
+    "relevance": "Day-by-day entries for Mindanao and the Southern Philippines, including operations around Davao, Talomo River Valley, Tagum River, and Mandog in May 1945.",
+    "caveat": "The chronology summarizes operations at unit and area level; it does not identify Joe Seibel or establish his participation.",
+    "accessed": "2026-12-13"
+  },
+  {
+    "id": "southern-philippines-campaign-brochure",
+    "title": "Southern Philippines",
+    "publisher": "U.S. Army Center of Military History",
+    "url": "https://history.army.mil/Portals/143/Images/Publications/Publication%20By%20Title%20Images/C%20Img/campaigns-wwii/pdf/37.pdf",
+    "source_type": "official-campaign-history",
+    "relevance": "Strategic and geographic overview of the Southern Philippines campaign and operations on Mindanao.",
+    "caveat": "Use the brochure for broad campaign context; use dated operational sources for a specific day.",
+    "accessed": "2026-12-13"
+  },
+  {
+    "id": "army-campaign-streamers",
+    "title": "Army Campaigns & Casualties Streamers",
+    "publisher": "U.S. Army Center of Military History",
+    "url": "https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Campaign-Streamers/",
+    "source_type": "official-campaign-dates",
+    "relevance": "Lists the Southern Philippines campaign as 27 February–4 July 1945.",
+    "caveat": "Campaign dates describe the official campaign credit window, not every local operation’s full duration.",
+    "accessed": "2026-12-13"
+  },
+  {
+    "id": "us-navy-at-war-final-report",
+    "title": "U.S. Navy at War: Final Official Report",
+    "publisher": "U.S. Navy, Naval History and Heritage Command",
+    "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/u/us-navy-at-war-final-official-report.html",
+    "source_type": "official-service-history",
+    "relevance": "Describes the 10 March 1945 Zamboanga landing and the April–May Mindanao/Davao operations, including Davao’s capture on 4 May.",
+    "caveat": "The report summarizes Navy-level operations and does not establish an individual aircrew member’s role.",
+    "accessed": "2026-12-13"
+  },
+  {
+    "id": "pacific-fleet-organization-1-may-1945",
+    "title": "United States Pacific Fleet Organization, 1 May 1945",
+    "publisher": "U.S. Navy, Naval History and Heritage Command",
+    "url": "https://www.history.navy.mil/content/history/nhhc/research/library/online-reading-room/title-list-alphabetically/u/us-pacific-fleet-organization-1may1945.html",
+    "source_type": "official-unit-organization",
+    "relevance": "Lists VMSB-243 under Marine Aircraft Group 32 in the 1 May 1945 organization.",
+    "caveat": "An organization listing is not a service record for Joe and does not prove his assignment or exact location.",
+    "accessed": "2026-12-13"
+  },
+  {
+    "id": "navy-marine-unit-awards",
+    "title": "Navy and Marine Corps Awards Manual, Part 2: Unit Awards",
+    "publisher": "U.S. Navy, Naval History and Heritage Command",
+    "url": "https://www.history.navy.mil/content/history/nhhc/research/library/online-reading-room/title-list-alphabetically/n/navy-mc-awards-manual-rev1953/pt2-unit-awards.html",
+    "source_type": "official-unit-service-credit",
+    "relevance": "Lists Marine Aircraft Group 32 among groups at Zamboanga from 16 March to 30 June 1945.",
+    "caveat": "Group-level service credit is not proof that a specific squadron or individual was at a particular airfield on a particular day.",
+    "accessed": "2026-12-13"
+  }
+]
