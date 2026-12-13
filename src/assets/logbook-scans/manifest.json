@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "conversion_profile": {
+    "format": "image/jpeg",
+    "max_long_edge_px": 3000,
+    "quality": 88,
+    "preserve_full_page": true
+  },
+  "images": []
+}
