@@ -1,0 +1,208 @@
+[
+  {
+    "id": "army-chronology-1941-1945",
+    "title": "Chronology, 1941–1945",
+    "publisher": "U.S. Army Center of Military History",
+    "url": "https://history.army.mil/portals/143/Images/Publications/catalog/11-1.pdf#page=543",
+    "source_type": "official-service-chronology",
+    "relevance": "Day-by-day entries for Mindanao and the Southern Philippines, including operations around Davao, Talomo River Valley, Tagum River, and Mandog in May 1945.",
+    "caveat": "The chronology summarizes operations at unit and area level; it does not identify Joe Seibel or establish his participation.",
+    "accessed": "2026-12-13"
+  },
+  {
+    "id": "southern-philippines-campaign-brochure",
+    "title": "Southern Philippines",
+    "publisher": "U.S. Army Center of Military History",
+    "url": "https://history.army.mil/Portals/143/Images/Publications/Publication%20By%20Title%20Images/C%20Img/campaigns-wwii/pdf/37.pdf",
+    "source_type": "official-campaign-history",
+    "relevance": "Strategic and geographic overview of the Southern Philippines campaign and operations on Mindanao.",
+    "caveat": "Use the brochure for broad campaign context; use dated operational sources for a specific day.",
+    "accessed": "2026-12-13"
+  },
+  {
+    "id": "army-campaign-streamers",
+    "title": "Army Campaigns & Casualties Streamers",
+    "publisher": "U.S. Army Center of Military History",
+    "url": "https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Campaign-Streamers/",
+    "source_type": "official-campaign-dates",
+    "relevance": "Lists the Southern Philippines campaign as 27 February–4 July 1945.",
+    "caveat": "Campaign dates describe the official campaign credit window, not every local operation’s full duration.",
+    "accessed": "2026-12-13"
+  },
+  {
+    "id": "us-navy-at-war-final-report",
+    "title": "U.S. Navy at War: Final Official Report",
+    "publisher": "U.S. Navy, Naval History and Heritage Command",
+    "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/u/us-navy-at-war-final-official-report.html",
+    "source_type": "official-service-history",
+    "relevance": "Describes the 10 March 1945 Zamboanga landing and the April–May Mindanao/Davao operations, including Davao’s capture on 4 May.",
+    "caveat": "The report summarizes Navy-level operations and does not establish an individual aircrew member’s role.",
+    "accessed": "2026-12-13"
+  },
+  {
+    "id": "pacific-fleet-organization-1-may-1945",
+    "title": "United States Pacific Fleet Organization, 1 May 1945",
+    "publisher": "U.S. Navy, Naval History and Heritage Command",
+    "url": "https://www.history.navy.mil/content/history/nhhc/research/library/online-reading-room/title-list-alphabetically/u/us-pacific-fleet-organization-1may1945.html",
+    "source_type": "official-unit-organization",
+    "relevance": "Lists VMSB-243 under Marine Aircraft Group 32 in the 1 May 1945 organization.",
+    "caveat": "An organization listing is not a service record for Joe and does not prove his assignment or exact location.",
+    "accessed": "2026-12-13"
+  },
+  {
+    "id": "navy-marine-unit-awards",
+    "title": "Navy and Marine Corps Awards Manual, Part 2: Unit Awards",
+    "publisher": "U.S. Navy, Naval History and Heritage Command",
+    "url": "https://www.history.navy.mil/content/history/nhhc/research/library/online-reading-room/title-list-alphabetically/n/navy-mc-awards-manual-rev1953/pt2-unit-awards.html",
+    "source_type": "official-unit-service-credit",
+    "relevance": "Lists Marine Aircraft Group 32 among groups at Zamboanga from 16 March to 30 June 1945.",
+    "caveat": "Group-level service credit is not proof that a specific squadron or individual was at a particular airfield on a particular day.",
+    "accessed": "2026-12-13"
+  },
+  {
+    "id": "logbook-b01",
+    "title": "Joe Seibel flight log, Book 1",
+    "source_type": "primary-logbook",
+    "book_id": "B01",
+    "manifest_path": "src/assets/logbook-scans/manifest.json"
+  },
+  {
+    "id": "logbook-b02",
+    "title": "Joe Seibel flight log, Book 2",
+    "source_type": "primary-logbook",
+    "book_id": "B02",
+    "manifest_path": "src/assets/logbook-scans/manifest.json"
+  },
+  {
+    "id": "logbook-b03",
+    "title": "Joe Seibel flight log, Book 3",
+    "source_type": "primary-logbook",
+    "book_id": "B03",
+    "manifest_path": "src/assets/logbook-scans/manifest.json"
+  },
+  {
+    "id": "place-reference-1933dfdac4f85aad",
+    "source_type": "place-reference",
+    "url": "https://caap.gov.ph/wp-content/uploads/2025/01/RP-C8612-Incident.pdf#page=10"
+  },
+  {
+    "id": "place-reference-7a8138e441de92a5",
+    "source_type": "place-reference",
+    "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/gaz-record/1100962"
+  },
+  {
+    "id": "place-reference-2297419fd13bcf65",
+    "source_type": "place-reference",
+    "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/413397"
+  },
+  {
+    "id": "place-reference-461e4210a5786323",
+    "source_type": "place-reference",
+    "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/987502"
+  },
+  {
+    "id": "place-reference-ad0d34fa5b1af0d8",
+    "source_type": "place-reference",
+    "url": "https://en.wikipedia.org/wiki/Princeton%2C_Illinois"
+  },
+  {
+    "id": "place-reference-df62ff7747549f67",
+    "source_type": "place-reference",
+    "url": "https://en.wikipedia.org/wiki/Zamboanga_International_Airport"
+  },
+  {
+    "id": "place-reference-2f88874070344ce4",
+    "source_type": "place-reference",
+    "url": "https://history.army.mil/portals/143/Images/Publications/catalog/5-10.pdf#page=622"
+  },
+  {
+    "id": "place-reference-6096c4c16bde731f",
+    "source_type": "place-reference",
+    "url": "https://skyvector.com/airport/13NC/Oak-Grove-Mcolf-Airport"
+  },
+  {
+    "id": "place-reference-f3c4d74ffc0c47fe",
+    "source_type": "place-reference",
+    "url": "https://skyvector.com/airport/DED/Deland-Municipal-Sidney-H-Taylor-Field-Airport"
+  },
+  {
+    "id": "place-reference-617d32bab1962d3c",
+    "source_type": "place-reference",
+    "url": "https://skyvector.com/airport/NJM/Bogue-Field-Mcalf-Airport"
+  },
+  {
+    "id": "place-reference-03b81545f1d8ffb0",
+    "source_type": "place-reference",
+    "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/acs25/tigerweb_acs25_incplace_2020_tab20_va.html"
+  },
+  {
+    "id": "place-reference-388a0c46334e3559",
+    "source_type": "place-reference",
+    "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_incplace_nc.html"
+  },
+  {
+    "id": "place-reference-4ebd228767b2c368",
+    "source_type": "place-reference",
+    "url": "https://uscitiesinfo.com/cities/coolidge-az/"
+  },
+  {
+    "id": "place-reference-f4921f77233c50c8",
+    "source_type": "place-reference",
+    "url": "https://www.airnav.com/airport/NKT"
+  },
+  {
+    "id": "place-reference-f1f740a6b66fd038",
+    "source_type": "place-reference",
+    "url": "https://www.airnav.com/airport/NZY"
+  },
+  {
+    "id": "place-reference-b23be413b09ae300",
+    "source_type": "place-reference",
+    "url": "https://www.energy.gov/sites/default/files/2015/05/f22/EIS-0028-FEIS.pdf#page=21"
+  },
+  {
+    "id": "place-reference-a35e26227e42c1a2",
+    "source_type": "place-reference",
+    "url": "https://www.geonames.org/1957691/sanga-sanga.html"
+  },
+  {
+    "id": "place-reference-36b11da5694f7500",
+    "source_type": "place-reference",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2022-title47-vol4/pdf/CFR-2022-title47-vol4-sec76-53.pdf#page=3"
+  },
+  {
+    "id": "place-reference-be334eaaae09841b",
+    "source_type": "place-reference",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title47-vol4/pdf/CFR-2025-title47-vol4-sec76-53.pdf#page=4"
+  },
+  {
+    "id": "place-reference-6f0ca1f0b5a167dc",
+    "source_type": "place-reference",
+    "url": "https://www.jbab.jb.mil/About/JBAB/"
+  },
+  {
+    "id": "place-reference-a7528213d832d762",
+    "source_type": "place-reference",
+    "url": "https://www.marineregions.org/gazetteer.php?id=19733&p=details"
+  },
+  {
+    "id": "place-reference-2154b783d06e4fc4",
+    "source_type": "place-reference",
+    "url": "https://www.museumoffloridahistory.com/explore/exhibits/permanent-exhibits/world-war-ii/historical-sites/eastcentral-listing/deland-naval-air-station-museum/"
+  },
+  {
+    "id": "place-reference-f43574a2c88513fd",
+    "source_type": "place-reference",
+    "url": "https://www.navfac.navy.mil/Divisions/Environmental/Products-and-Services/Environmental-Restoration/Southeast/Corpus-Christi-NAS/"
+  },
+  {
+    "id": "place-reference-8a10ea45cd25b2f2",
+    "source_type": "place-reference",
+    "url": "https://www.philatlas.com/mindanao/barmm/lanao-del-sur/malabang.html"
+  },
+  {
+    "id": "place-reference-9a8b0cef7ec7823a",
+    "source_type": "place-reference",
+    "url": "https://www.philatlas.com/mindanao/barmm/sulu/jolo.html"
+  }
+]

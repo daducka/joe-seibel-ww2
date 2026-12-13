@@ -1,0 +1,4906 @@
+{
+  "schema_version": 1,
+  "scan_root": "Joe Artifacts",
+  "source_artifacts": [
+    "joe-seibel-transcription-review.json",
+    "joe-seibel-log-review-complete.zip#image_inventory.csv",
+    "joe-seibel-log-review-complete.zip#spread_pairs.csv"
+  ],
+  "records": [
+    {
+      "id": "JSL-livermore-certifications",
+      "book_id": "B01",
+      "date_start": "1943-06-18",
+      "date_end": "1943-09-07",
+      "date_precision": "range",
+      "location_as_written": "US NAS LIVERMORE, CALIFORNIA",
+      "location_name": "NAS Livermore, California",
+      "location_type": "base",
+      "claim_type": "documented",
+      "evidence_type": "certification",
+      "evidence_summary": "Livermore certifications appear on the June opening flight spread and the September spread ending on the 7th.",
+      "source": {
+        "book_id": "B01",
+        "spread_id": "B01-S0008",
+        "scans": [
+          {
+            "asset_id": "B01-P0015",
+            "filename": "IMG_8346.HEIC",
+            "side": "left",
+            "relative_path": "Book 1/IMG_8346.HEIC"
+          },
+          {
+            "asset_id": "B01-P0016",
+            "filename": "IMG_8347.HEIC",
+            "side": "right",
+            "relative_path": "Book 1/IMG_8347.HEIC"
+          }
+        ],
+        "focus_scan": "IMG_8347.HEIC",
+        "row_references": [],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [
+        {
+          "book_id": "B01",
+          "spread_id": "B01-S0002",
+          "scans": [
+            {
+              "asset_id": "B01-P0003",
+              "filename": "IMG_8334.HEIC",
+              "side": "left",
+              "relative_path": "Book 1/IMG_8334.HEIC"
+            },
+            {
+              "asset_id": "B01-P0004",
+              "filename": "IMG_8335.HEIC",
+              "side": "right",
+              "relative_path": "Book 1/IMG_8335.HEIC"
+            }
+          ],
+          "focus_scan": "IMG_8335.HEIC",
+          "row_references": [
+            {
+              "row_number": 1,
+              "entry_id": "B01-S0002-R01",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.18812,
+                  "bottom": 0.22
+                },
+                "right": {
+                  "top": 0.17875,
+                  "bottom": 0.21188
+                }
+              }
+            }
+          ],
+          "verification": "scan_checked"
+        }
+      ],
+      "source_region": {
+        "left": {
+          "top": 0.18812,
+          "bottom": 0.22
+        },
+        "right": {
+          "top": 0.17875,
+          "bottom": 0.21188
+        }
+      },
+      "latitude": null,
+      "longitude": null,
+      "confidence": "high",
+      "uncertainty_notes": "Dates describe the log context. The stamps do not locate every flight in the intervening period.",
+      "related_entry_ids": [
+        "B01-S0002-R01"
+      ],
+      "location_role": "operating_context",
+      "coordinate_source": null,
+      "normalization_sources": [
+        "https://www.energy.gov/sites/default/files/2015/05/f22/EIS-0028-FEIS.pdf#page=21"
+      ]
+    },
+    {
+      "id": "JSL-corpus-christi-certifications",
+      "book_id": "B01",
+      "date_start": "1943-09-27",
+      "date_end": "1944-03-31",
+      "date_precision": "range",
+      "location_as_written": "CORPUS CHRISTI, TEXAS",
+      "location_name": "Corpus Christi, Texas",
+      "location_type": "city",
+      "claim_type": "documented",
+      "evidence_type": "certification",
+      "evidence_summary": "The September 27–30 spread and March 1944 certification name Corpus Christi in the naval training record.",
+      "source": {
+        "book_id": "B01",
+        "spread_id": "B01-S0009",
+        "scans": [
+          {
+            "asset_id": "B01-P0017",
+            "filename": "IMG_8348.HEIC",
+            "side": "left",
+            "relative_path": "Book 1/IMG_8348.HEIC"
+          },
+          {
+            "asset_id": "B01-P0018",
+            "filename": "IMG_8349.HEIC",
+            "side": "right",
+            "relative_path": "Book 1/IMG_8349.HEIC"
+          }
+        ],
+        "focus_scan": "IMG_8349.HEIC",
+        "row_references": [],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [
+        {
+          "book_id": "B01",
+          "spread_id": "B01-S0023",
+          "scans": [
+            {
+              "asset_id": "B01-P0045",
+              "filename": "IMG_8376.HEIC",
+              "side": "left",
+              "relative_path": "Book 1/IMG_8376.HEIC"
+            },
+            {
+              "asset_id": "B01-P0046",
+              "filename": "IMG_8377.HEIC",
+              "side": "right",
+              "relative_path": "Book 1/IMG_8377.HEIC"
+            }
+          ],
+          "focus_scan": "IMG_8377.HEIC",
+          "row_references": [],
+          "verification": "scan_checked"
+        },
+        {
+          "book_id": "B01",
+          "spread_id": "B01-S0022",
+          "scans": [
+            {
+              "asset_id": "B01-P0043",
+              "filename": "IMG_8374.HEIC",
+              "side": "left",
+              "relative_path": "Book 1/IMG_8374.HEIC"
+            },
+            {
+              "asset_id": "B01-P0044",
+              "filename": "IMG_8375.HEIC",
+              "side": "right",
+              "relative_path": "Book 1/IMG_8375.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [],
+          "verification": "scan_checked"
+        }
+      ],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "high",
+      "uncertainty_notes": "March 31 is the outer month bound. March 8 is the last date on the preceding flight spread. The training center name does not identify the particular training strip or transfer date.",
+      "related_entry_ids": [],
+      "location_role": "operating_context",
+      "coordinate_source": null,
+      "normalization_sources": [
+        "https://www.navfac.navy.mil/Divisions/Environmental/Products-and-Services/Environmental-Restoration/Southeast/Corpus-Christi-NAS/"
+      ]
+    },
+    {
+      "id": "JSL-deland-certifications",
+      "book_id": "B01",
+      "date_start": "1944-03-21",
+      "date_end": "1944-05-25",
+      "date_precision": "range",
+      "location_as_written": "U. S. NAVAL AIR STATION\nDeLAND, FLORIDA",
+      "location_name": "NAS DeLand, Florida",
+      "location_type": "base",
+      "claim_type": "documented",
+      "evidence_type": "certification",
+      "evidence_summary": "DeLand stamps appear on the March 21–31 spread, the continuation after April flights, and the May closing spread.",
+      "source": {
+        "book_id": "B01",
+        "spread_id": "B01-S0024",
+        "scans": [
+          {
+            "asset_id": "B01-P0047",
+            "filename": "IMG_8378.HEIC",
+            "side": "left",
+            "relative_path": "Book 1/IMG_8378.HEIC"
+          },
+          {
+            "asset_id": "B01-P0048",
+            "filename": "IMG_8379.HEIC",
+            "side": "right",
+            "relative_path": "Book 1/IMG_8379.HEIC"
+          }
+        ],
+        "focus_scan": "IMG_8379.HEIC",
+        "row_references": [],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [
+        {
+          "book_id": "B01",
+          "spread_id": "B01-S0027",
+          "scans": [
+            {
+              "asset_id": "B01-P0053",
+              "filename": "IMG_8384.HEIC",
+              "side": "left",
+              "relative_path": "Book 1/IMG_8384.HEIC"
+            },
+            {
+              "asset_id": "B01-P0054",
+              "filename": "IMG_8385.HEIC",
+              "side": "right",
+              "relative_path": "Book 1/IMG_8385.HEIC"
+            }
+          ],
+          "focus_scan": "IMG_8385.HEIC",
+          "row_references": [],
+          "verification": "scan_checked"
+        },
+        {
+          "book_id": "B01",
+          "spread_id": "B01-S0030",
+          "scans": [
+            {
+              "asset_id": "B01-P0059",
+              "filename": "IMG_8390.HEIC",
+              "side": "left",
+              "relative_path": "Book 1/IMG_8390.HEIC"
+            },
+            {
+              "asset_id": "B01-P0060",
+              "filename": "IMG_8391.HEIC",
+              "side": "right",
+              "relative_path": "Book 1/IMG_8391.HEIC"
+            }
+          ],
+          "focus_scan": "IMG_8391.HEIC",
+          "row_references": [],
+          "verification": "scan_checked"
+        },
+        {
+          "book_id": "B01",
+          "spread_id": "B01-S0029",
+          "scans": [
+            {
+              "asset_id": "B01-P0057",
+              "filename": "IMG_8388.HEIC",
+              "side": "left",
+              "relative_path": "Book 1/IMG_8388.HEIC"
+            },
+            {
+              "asset_id": "B01-P0058",
+              "filename": "IMG_8389.HEIC",
+              "side": "right",
+              "relative_path": "Book 1/IMG_8389.HEIC"
+            }
+          ],
+          "focus_scan": "IMG_8388.HEIC",
+          "row_references": [],
+          "verification": "scan_checked"
+        }
+      ],
+      "source_region": null,
+      "latitude": 29.067,
+      "longitude": -81.2838,
+      "confidence": "high",
+      "uncertainty_notes": "May 24–25 are on an unheaded continuation following the May spread. The certifications establish station context.",
+      "related_entry_ids": [],
+      "location_role": "operating_context",
+      "coordinate_source": "https://skyvector.com/airport/DED/Deland-Municipal-Sidney-H-Taylor-Field-Airport",
+      "normalization_sources": [
+        "https://skyvector.com/airport/DED/Deland-Municipal-Sidney-H-Taylor-Field-Airport",
+        "https://www.museumoffloridahistory.com/explore/exhibits/permanent-exhibits/world-war-ii/historical-sites/eastcentral-listing/deland-naval-air-station-museum/"
+      ]
+    },
+    {
+      "id": "JSL-june-1944-local",
+      "book_id": "B01",
+      "date_start": "1944-06-21",
+      "date_end": "1944-06-21",
+      "date_precision": "day",
+      "location_as_written": null,
+      "location_name": null,
+      "location_type": "unknown",
+      "claim_type": "unknown",
+      "evidence_type": "other",
+      "evidence_summary": "A local flight is logged with Seibel in the passengers column.",
+      "source": {
+        "book_id": "B01",
+        "spread_id": "B01-S0031",
+        "scans": [
+          {
+            "asset_id": "B01-P0061",
+            "filename": "IMG_8392.HEIC",
+            "side": "left",
+            "relative_path": "Book 1/IMG_8392.HEIC"
+          },
+          {
+            "asset_id": "B01-P0062",
+            "filename": "IMG_8393.HEIC",
+            "side": "right",
+            "relative_path": "Book 1/IMG_8393.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 1,
+            "entry_id": null,
+            "entry_review_state": null,
+            "source_region": null
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "low",
+      "uncertainty_notes": "No field is legible on the row.",
+      "related_entry_ids": [],
+      "location_role": "unnamed_field",
+      "coordinate_source": null,
+      "normalization_sources": []
+    },
+    {
+      "id": "JSL-july-1944-gap",
+      "book_id": "B01",
+      "date_start": "1944-07-01",
+      "date_end": "1944-07-31",
+      "date_precision": "month",
+      "location_as_written": null,
+      "location_name": null,
+      "location_type": "unknown",
+      "claim_type": "unknown",
+      "evidence_type": "other",
+      "evidence_summary": "The available dated flight pages go from June 21 to August 4. The reviewer also confirmed no July logs were found.",
+      "source": {
+        "book_id": "B01",
+        "spread_id": "B01-S0031",
+        "scans": [
+          {
+            "asset_id": "B01-P0061",
+            "filename": "IMG_8392.HEIC",
+            "side": "left",
+            "relative_path": "Book 1/IMG_8392.HEIC"
+          },
+          {
+            "asset_id": "B01-P0062",
+            "filename": "IMG_8393.HEIC",
+            "side": "right",
+            "relative_path": "Book 1/IMG_8393.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [
+        {
+          "book_id": "B01",
+          "spread_id": "B01-S0032",
+          "scans": [
+            {
+              "asset_id": "B01-P0063",
+              "filename": "IMG_8394.HEIC",
+              "side": "left",
+              "relative_path": "Book 1/IMG_8394.HEIC"
+            },
+            {
+              "asset_id": "B01-P0064",
+              "filename": "IMG_8395.HEIC",
+              "side": "right",
+              "relative_path": "Book 1/IMG_8395.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [],
+          "verification": "scan_checked"
+        }
+      ],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "low",
+      "uncertainty_notes": "Joe’s whereabouts in July are unresolved.",
+      "related_entry_ids": [],
+      "location_role": "gap",
+      "coordinate_source": null,
+      "normalization_sources": []
+    },
+    {
+      "id": "JSL-bogue-operating-pattern",
+      "book_id": "B01",
+      "date_start": "1944-09-09",
+      "date_end": "1945-03-17",
+      "date_precision": "range",
+      "location_as_written": "Bogue",
+      "location_name": "Bogue Field, North Carolina",
+      "location_type": "base",
+      "claim_type": "likely",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Repeated departures and returns make Bogue a likely operating point in eastern North Carolina. References span September, October, later November, December, February and March.",
+      "source": {
+        "book_id": "B01",
+        "spread_id": "B01-S0034",
+        "scans": [
+          {
+            "asset_id": "B01-P0067",
+            "filename": "IMG_8398.HEIC",
+            "side": "left",
+            "relative_path": "Book 1/IMG_8398.HEIC"
+          },
+          {
+            "asset_id": "B01-P0068",
+            "filename": "IMG_8399.HEIC",
+            "side": "right",
+            "relative_path": "Book 1/IMG_8399.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 7,
+            "entry_id": null,
+            "entry_review_state": null,
+            "source_region": null
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [
+        {
+          "book_id": "B01",
+          "spread_id": "B01-S0035",
+          "scans": [
+            {
+              "asset_id": "B01-P0069",
+              "filename": "IMG_8400.HEIC",
+              "side": "left",
+              "relative_path": "Book 1/IMG_8400.HEIC"
+            },
+            {
+              "asset_id": "B01-P0070",
+              "filename": "IMG_8401.HEIC",
+              "side": "right",
+              "relative_path": "Book 1/IMG_8401.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [
+            {
+              "row_number": 4,
+              "entry_id": null,
+              "entry_review_state": null,
+              "source_region": null
+            },
+            {
+              "row_number": 5,
+              "entry_id": null,
+              "entry_review_state": null,
+              "source_region": null
+            }
+          ],
+          "verification": "scan_checked"
+        },
+        {
+          "book_id": "B01",
+          "spread_id": "B01-S0037",
+          "scans": [
+            {
+              "asset_id": "B01-P0073",
+              "filename": "IMG_8404.HEIC",
+              "side": "left",
+              "relative_path": "Book 1/IMG_8404.HEIC"
+            },
+            {
+              "asset_id": "B01-P0074",
+              "filename": "IMG_8405.HEIC",
+              "side": "right",
+              "relative_path": "Book 1/IMG_8405.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [
+            {
+              "row_number": 9,
+              "entry_id": null,
+              "entry_review_state": null,
+              "source_region": null
+            },
+            {
+              "row_number": 11,
+              "entry_id": null,
+              "entry_review_state": null,
+              "source_region": null
+            },
+            {
+              "row_number": 12,
+              "entry_id": null,
+              "entry_review_state": null,
+              "source_region": null
+            }
+          ],
+          "verification": "scan_checked"
+        },
+        {
+          "book_id": "B01",
+          "spread_id": "B01-S0039",
+          "scans": [
+            {
+              "asset_id": "B01-P0077",
+              "filename": "IMG_8408.HEIC",
+              "side": "left",
+              "relative_path": "Book 1/IMG_8408.HEIC"
+            },
+            {
+              "asset_id": "B01-P0078",
+              "filename": "IMG_8409.HEIC",
+              "side": "right",
+              "relative_path": "Book 1/IMG_8409.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [
+            {
+              "row_number": 19,
+              "entry_id": null,
+              "entry_review_state": null,
+              "source_region": null
+            },
+            {
+              "row_number": 20,
+              "entry_id": null,
+              "entry_review_state": null,
+              "source_region": null
+            }
+          ],
+          "verification": "scan_checked"
+        },
+        {
+          "book_id": "B01",
+          "spread_id": "B01-S0041",
+          "scans": [
+            {
+              "asset_id": "B01-P0081",
+              "filename": "IMG_8412.HEIC",
+              "side": "left",
+              "relative_path": "Book 1/IMG_8412.HEIC"
+            },
+            {
+              "asset_id": "B01-P0082",
+              "filename": "IMG_8413.HEIC",
+              "side": "right",
+              "relative_path": "Book 1/IMG_8413.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [
+            {
+              "row_number": 2,
+              "entry_id": null,
+              "entry_review_state": null,
+              "source_region": null
+            }
+          ],
+          "verification": "scan_checked"
+        },
+        {
+          "book_id": "B01",
+          "spread_id": "B01-S0043",
+          "scans": [
+            {
+              "asset_id": "B01-P0085",
+              "filename": "IMG_8416.HEIC",
+              "side": "left",
+              "relative_path": "Book 1/IMG_8416.HEIC"
+            },
+            {
+              "asset_id": "B01-P0086",
+              "filename": "IMG_8417.HEIC",
+              "side": "right",
+              "relative_path": "Book 1/IMG_8417.HEIC"
+            }
+          ],
+          "focus_scan": "IMG_8416.HEIC",
+          "row_references": [],
+          "verification": "scan_checked"
+        },
+        {
+          "book_id": "B01",
+          "spread_id": "B01-S0046",
+          "scans": [
+            {
+              "asset_id": "B01-P0091",
+              "filename": "IMG_8422.HEIC",
+              "side": "left",
+              "relative_path": "Book 1/IMG_8422.HEIC"
+            },
+            {
+              "asset_id": "B01-P0092",
+              "filename": "IMG_8423.HEIC",
+              "side": "right",
+              "relative_path": "Book 1/IMG_8423.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [
+            {
+              "row_number": 2,
+              "entry_id": null,
+              "entry_review_state": null,
+              "source_region": null
+            }
+          ],
+          "verification": "scan_checked"
+        }
+      ],
+      "source_region": null,
+      "latitude": 34.6903,
+      "longitude": -77.0288,
+      "confidence": "medium",
+      "uncertainty_notes": "The range brackets evidence. It includes trips elsewhere and does not establish continuous presence or a formal posting. The March 17 row names Bogue as endpoint.",
+      "related_entry_ids": [],
+      "location_role": "operating_context",
+      "coordinate_source": "https://skyvector.com/airport/NJM/Bogue-Field-Mcalf-Airport",
+      "normalization_sources": [
+        "https://skyvector.com/airport/NJM/Bogue-Field-Mcalf-Airport"
+      ]
+    },
+    {
+      "id": "JSL-cherry-point-bogue-sept",
+      "book_id": "B01",
+      "date_start": "1944-09-09",
+      "date_end": "1944-09-09",
+      "date_precision": "day",
+      "location_as_written": "Cherry Pt. to Bogue",
+      "location_name": null,
+      "location_type": "route_stop",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "The September 9 row records a flight to Bogue before the October routes.",
+      "source": {
+        "book_id": "B01",
+        "spread_id": "B01-S0034",
+        "scans": [
+          {
+            "asset_id": "B01-P0067",
+            "filename": "IMG_8398.HEIC",
+            "side": "left",
+            "relative_path": "Book 1/IMG_8398.HEIC"
+          },
+          {
+            "asset_id": "B01-P0068",
+            "filename": "IMG_8399.HEIC",
+            "side": "right",
+            "relative_path": "Book 1/IMG_8399.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 7,
+            "entry_id": null,
+            "entry_review_state": null,
+            "source_region": null
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "high",
+      "uncertainty_notes": "",
+      "related_entry_ids": [],
+      "location_role": "flight_route",
+      "coordinate_source": null,
+      "normalization_sources": [],
+      "route_stops": [
+        {
+          "location_as_written": "Cherry Pt.",
+          "location_name": "Cherry Point, North Carolina",
+          "latitude": 34.9032,
+          "longitude": -76.8808,
+          "coordinate_source": "https://www.airnav.com/airport/NKT",
+          "coordinate_reference": "Modern airfield reference point"
+        },
+        {
+          "location_as_written": "Bogue",
+          "location_name": "Bogue Field, North Carolina",
+          "latitude": 34.6903,
+          "longitude": -77.0288,
+          "coordinate_source": "https://skyvector.com/airport/NJM/Bogue-Field-Mcalf-Airport"
+        }
+      ]
+    },
+    {
+      "id": "JSL-bogue-greenville-sept",
+      "book_id": "B01",
+      "date_start": "1944-09-13",
+      "date_end": "1944-09-14",
+      "date_precision": "range",
+      "location_as_written": "Bogue to Greenville\nGreenville to Bogue",
+      "location_name": null,
+      "location_type": "route_stop",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Two physical rows record the outbound and return legs.",
+      "source": {
+        "book_id": "B01",
+        "spread_id": "B01-S0034",
+        "scans": [
+          {
+            "asset_id": "B01-P0067",
+            "filename": "IMG_8398.HEIC",
+            "side": "left",
+            "relative_path": "Book 1/IMG_8398.HEIC"
+          },
+          {
+            "asset_id": "B01-P0068",
+            "filename": "IMG_8399.HEIC",
+            "side": "right",
+            "relative_path": "Book 1/IMG_8399.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 8,
+            "entry_id": null,
+            "entry_review_state": null,
+            "source_region": null
+          },
+          {
+            "row_number": 9,
+            "entry_id": null,
+            "entry_review_state": null,
+            "source_region": null
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "high",
+      "uncertainty_notes": "The qualifier in parentheses is omitted from the place wording. The Greenville airfield is unspecified.",
+      "related_entry_ids": [],
+      "location_role": "flight_route",
+      "coordinate_source": null,
+      "normalization_sources": [],
+      "route_stops": [
+        {
+          "location_as_written": "Bogue",
+          "location_name": "Bogue Field, North Carolina",
+          "latitude": 34.6903,
+          "longitude": -77.0288,
+          "coordinate_source": "https://skyvector.com/airport/NJM/Bogue-Field-Mcalf-Airport"
+        },
+        {
+          "location_as_written": "Greenville",
+          "location_name": "Greenville, North Carolina",
+          "latitude": 35.5925,
+          "longitude": -77.3727,
+          "coordinate_source": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_incplace_nc.html",
+          "coordinate_reference": "City or town reference point"
+        },
+        {
+          "location_as_written": "Bogue",
+          "location_name": "Bogue Field, North Carolina",
+          "latitude": 34.6903,
+          "longitude": -77.0288,
+          "coordinate_source": "https://skyvector.com/airport/NJM/Bogue-Field-Mcalf-Airport"
+        }
+      ]
+    },
+    {
+      "id": "JSL-bogue-florence-oct",
+      "book_id": "B01",
+      "date_start": "1944-10-04",
+      "date_end": "1944-10-04",
+      "date_precision": "day",
+      "location_as_written": "Bogue to Florence\nFlorence to Bogue.",
+      "location_name": null,
+      "location_type": "route_stop",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Two rows give a Bogue out-and-back through Florence.",
+      "source": {
+        "book_id": "B01",
+        "spread_id": "B01-S0035",
+        "scans": [
+          {
+            "asset_id": "B01-P0069",
+            "filename": "IMG_8400.HEIC",
+            "side": "left",
+            "relative_path": "Book 1/IMG_8400.HEIC"
+          },
+          {
+            "asset_id": "B01-P0070",
+            "filename": "IMG_8401.HEIC",
+            "side": "right",
+            "relative_path": "Book 1/IMG_8401.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 4,
+            "entry_id": null,
+            "entry_review_state": null,
+            "source_region": null
+          },
+          {
+            "row_number": 5,
+            "entry_id": null,
+            "entry_review_state": null,
+            "source_region": null
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "high",
+      "uncertainty_notes": "The log leaves Florence’s state and airfield unspecified.",
+      "related_entry_ids": [],
+      "location_role": "flight_route",
+      "coordinate_source": null,
+      "normalization_sources": [],
+      "route_stops": [
+        {
+          "location_as_written": "Bogue",
+          "location_name": "Bogue Field, North Carolina",
+          "latitude": 34.6903,
+          "longitude": -77.0288,
+          "coordinate_source": "https://skyvector.com/airport/NJM/Bogue-Field-Mcalf-Airport"
+        },
+        {
+          "location_as_written": "Florence",
+          "location_name": null,
+          "latitude": null,
+          "longitude": null,
+          "coordinate_source": null
+        },
+        {
+          "location_as_written": "Bogue",
+          "location_name": "Bogue Field, North Carolina",
+          "latitude": 34.6903,
+          "longitude": -77.0288,
+          "coordinate_source": "https://skyvector.com/airport/NJM/Bogue-Field-Mcalf-Airport"
+        }
+      ]
+    },
+    {
+      "id": "JSL-november-1944-westbound",
+      "book_id": "B01",
+      "date_start": "1944-11-01",
+      "date_end": "1944-11-04",
+      "date_precision": "range",
+      "location_as_written": "COLUMBUS TO ST. LOUIS\nST. LOUIS TO TULSA\nTULSA TO FT. WORTH\nFT. WORTH TO EL PASO\nEL PASO TO COOLIDGE, ARIZ.\nCOOLIDGE TO SAN DIEGO (NORTH IS.)",
+      "location_name": null,
+      "location_type": "route_stop",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Six consecutive rows record westbound flight legs ending at San Diego.",
+      "source": {
+        "book_id": "B01",
+        "spread_id": "B01-S0037",
+        "scans": [
+          {
+            "asset_id": "B01-P0073",
+            "filename": "IMG_8404.HEIC",
+            "side": "left",
+            "relative_path": "Book 1/IMG_8404.HEIC"
+          },
+          {
+            "asset_id": "B01-P0074",
+            "filename": "IMG_8405.HEIC",
+            "side": "right",
+            "relative_path": "Book 1/IMG_8405.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 1,
+            "entry_id": null,
+            "entry_review_state": null,
+            "source_region": null
+          },
+          {
+            "row_number": 2,
+            "entry_id": null,
+            "entry_review_state": null,
+            "source_region": null
+          },
+          {
+            "row_number": 3,
+            "entry_id": null,
+            "entry_review_state": null,
+            "source_region": null
+          },
+          {
+            "row_number": 4,
+            "entry_id": null,
+            "entry_review_state": null,
+            "source_region": null
+          },
+          {
+            "row_number": 5,
+            "entry_id": null,
+            "entry_review_state": null,
+            "source_region": null
+          },
+          {
+            "row_number": 6,
+            "entry_id": null,
+            "entry_review_state": null,
+            "source_region": null
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "high",
+      "uncertainty_notes": "Columbus is ambiguous. The specific airfields at intermediate stops and travel back east remain unestablished.",
+      "related_entry_ids": [],
+      "location_role": "flight_route",
+      "coordinate_source": null,
+      "normalization_sources": [],
+      "route_stops": [
+        {
+          "location_as_written": "Columbus",
+          "location_name": null,
+          "latitude": null,
+          "longitude": null,
+          "coordinate_source": null
+        },
+        {
+          "location_as_written": "St. Louis",
+          "location_name": "St. Louis, Missouri",
+          "latitude": 38.6292,
+          "longitude": -90.2061,
+          "coordinate_source": "https://www.govinfo.gov/content/pkg/CFR-2022-title47-vol4/pdf/CFR-2022-title47-vol4-sec76-53.pdf#page=3",
+          "coordinate_reference": "City or town reference point"
+        },
+        {
+          "location_as_written": "Tulsa",
+          "location_name": "Tulsa, Oklahoma",
+          "latitude": 36.154,
+          "longitude": -95.9928,
+          "coordinate_source": "https://edits.nationalmap.gov/apps/gaz-domestic/public/gaz-record/1100962",
+          "coordinate_reference": "City or town reference point"
+        },
+        {
+          "location_as_written": "Ft. Worth",
+          "location_name": "Fort Worth, Texas",
+          "latitude": 32.7486,
+          "longitude": -97.3289,
+          "coordinate_source": "https://www.govinfo.gov/content/pkg/CFR-2025-title47-vol4/pdf/CFR-2025-title47-vol4-sec76-53.pdf#page=4",
+          "coordinate_reference": "City or town reference point"
+        },
+        {
+          "location_as_written": "El Paso",
+          "location_name": "El Paso, Texas",
+          "latitude": 31.76,
+          "longitude": -106.4864,
+          "coordinate_source": "https://www.govinfo.gov/content/pkg/CFR-2025-title47-vol4/pdf/CFR-2025-title47-vol4-sec76-53.pdf#page=4",
+          "coordinate_reference": "City or town reference point"
+        },
+        {
+          "location_as_written": "Coolidge, Ariz.",
+          "location_name": "Coolidge, Arizona",
+          "latitude": 32.9336,
+          "longitude": -111.5236,
+          "coordinate_source": "https://uscitiesinfo.com/cities/coolidge-az/",
+          "coordinate_reference": "City or town reference point"
+        },
+        {
+          "location_as_written": "San Diego (North Is.)",
+          "location_name": "North Island, San Diego, California",
+          "latitude": 32.6982,
+          "longitude": -117.2131,
+          "coordinate_source": "https://www.airnav.com/airport/NZY",
+          "coordinate_reference": "Modern airfield reference point"
+        }
+      ]
+    },
+    {
+      "id": "JSL-bogue-february-heading",
+      "book_id": "B01",
+      "date_start": "1945-02-01",
+      "date_end": "1945-02-28",
+      "date_precision": "month",
+      "location_as_written": "Bogue Field, N.C.",
+      "location_name": "Bogue Field, North Carolina",
+      "location_type": "base",
+      "claim_type": "documented",
+      "evidence_type": "heading",
+      "evidence_summary": "The February 1945 heading explicitly names Bogue Field.",
+      "source": {
+        "book_id": "B01",
+        "spread_id": "B01-S0043",
+        "scans": [
+          {
+            "asset_id": "B01-P0085",
+            "filename": "IMG_8416.HEIC",
+            "side": "left",
+            "relative_path": "Book 1/IMG_8416.HEIC"
+          },
+          {
+            "asset_id": "B01-P0086",
+            "filename": "IMG_8417.HEIC",
+            "side": "right",
+            "relative_path": "Book 1/IMG_8417.HEIC"
+          }
+        ],
+        "focus_scan": "IMG_8416.HEIC",
+        "row_references": [],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": null,
+      "latitude": 34.6903,
+      "longitude": -77.0288,
+      "confidence": "high",
+      "uncertainty_notes": "Dates are the bounds of the heading month.",
+      "related_entry_ids": [],
+      "location_role": "operating_context",
+      "coordinate_source": "https://skyvector.com/airport/NJM/Bogue-Field-Mcalf-Airport",
+      "normalization_sources": [
+        "https://skyvector.com/airport/NJM/Bogue-Field-Mcalf-Airport"
+      ]
+    },
+    {
+      "id": "JSL-outbound-pacific-gap",
+      "book_id": "B01",
+      "date_start": "1945-03-18",
+      "date_end": "1945-05-22",
+      "date_precision": "range",
+      "location_as_written": null,
+      "location_name": null,
+      "location_type": "unknown",
+      "claim_type": "unknown",
+      "evidence_type": "other",
+      "evidence_summary": "The last March flight page and the May heading bracket the gap before Joe appears at Moret Field.",
+      "source": {
+        "book_id": "B01",
+        "spread_id": "B01-S0046",
+        "scans": [
+          {
+            "asset_id": "B01-P0091",
+            "filename": "IMG_8422.HEIC",
+            "side": "left",
+            "relative_path": "Book 1/IMG_8422.HEIC"
+          },
+          {
+            "asset_id": "B01-P0092",
+            "filename": "IMG_8423.HEIC",
+            "side": "right",
+            "relative_path": "Book 1/IMG_8423.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [
+        {
+          "book_id": "B02",
+          "spread_id": "B02-S0001",
+          "scans": [
+            {
+              "asset_id": "B02-P0002",
+              "filename": "IMG_8291.HEIC",
+              "side": "left",
+              "relative_path": "Book 2/IMG_8291.HEIC"
+            },
+            {
+              "asset_id": "B02-P0003",
+              "filename": "IMG_8292.HEIC",
+              "side": "right",
+              "relative_path": "Book 2/IMG_8292.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [],
+          "verification": "scan_checked"
+        },
+        {
+          "book_id": "B02",
+          "spread_id": "B02-S0002",
+          "scans": [
+            {
+              "asset_id": "B02-P0004",
+              "filename": "IMG_8293.HEIC",
+              "side": "left",
+              "relative_path": "Book 2/IMG_8293.HEIC"
+            },
+            {
+              "asset_id": "B02-P0005",
+              "filename": "IMG_8294.HEIC",
+              "side": "right",
+              "relative_path": "Book 2/IMG_8294.HEIC"
+            }
+          ],
+          "focus_scan": "IMG_8293.HEIC",
+          "row_references": [],
+          "verification": "scan_checked"
+        }
+      ],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "low",
+      "uncertainty_notes": "Dates are bounds from observed pages. Departure, arrival, means of travel, and intermediate stops are unknown.",
+      "related_entry_ids": [],
+      "location_role": "gap",
+      "coordinate_source": null,
+      "normalization_sources": []
+    },
+    {
+      "id": "JSL-moret-joining-heading",
+      "book_id": "B02",
+      "date_start": "1945-05-01",
+      "date_end": "1945-05-22",
+      "date_precision": "approximate",
+      "location_as_written": "JOINED VMSB 243 - ZAMBOANGA\nMORET FIELD",
+      "location_name": "Moret Field, Zamboanga, Philippines",
+      "location_type": "base",
+      "claim_type": "documented",
+      "evidence_type": "heading",
+      "evidence_summary": "The May heading records joining VMSB-243 at Moret Field. The first dated flight beneath it is May 22.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0002",
+        "scans": [
+          {
+            "asset_id": "B02-P0004",
+            "filename": "IMG_8293.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8293.HEIC"
+          },
+          {
+            "asset_id": "B02-P0005",
+            "filename": "IMG_8294.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8294.HEIC"
+          }
+        ],
+        "focus_scan": "IMG_8293.HEIC",
+        "row_references": [
+          {
+            "row_number": 1,
+            "entry_id": "B02-S0002-R01",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.1942,
+                "bottom": 0.2267
+              },
+              "right": {
+                "top": 0.1911,
+                "bottom": 0.2232
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": {
+        "left": {
+          "top": 0.1942,
+          "bottom": 0.2267
+        },
+        "right": {
+          "top": 0.1911,
+          "bottom": 0.2232
+        }
+      },
+      "latitude": 6.9224,
+      "longitude": 122.0596,
+      "confidence": "high",
+      "uncertainty_notes": "The heading gives no exact joining day. May 1 is the outer bound of the heading month.",
+      "related_entry_ids": [
+        "B02-S0002-R01"
+      ],
+      "location_role": "operating_context",
+      "coordinate_source": "https://caap.gov.ph/wp-content/uploads/2025/01/RP-C8612-Incident.pdf#page=10",
+      "normalization_sources": [
+        "https://caap.gov.ph/wp-content/uploads/2025/01/RP-C8612-Incident.pdf#page=10",
+        "https://history.army.mil/portals/143/Images/Publications/catalog/5-10.pdf#page=622",
+        "https://en.wikipedia.org/wiki/Zamboanga_International_Airport"
+      ]
+    },
+    {
+      "id": "JSL-moret-operating-pattern",
+      "book_id": "B02",
+      "date_start": "1945-05-22",
+      "date_end": "1945-08-07",
+      "date_precision": "range",
+      "location_as_written": "MORET FIELD",
+      "location_name": "Moret Field, Zamboanga, Philippines",
+      "location_type": "base",
+      "claim_type": "likely",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Joining heading, June and July return flights, and August local flights establish Moret as a recurring operating point.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0002",
+        "scans": [
+          {
+            "asset_id": "B02-P0004",
+            "filename": "IMG_8293.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8293.HEIC"
+          },
+          {
+            "asset_id": "B02-P0005",
+            "filename": "IMG_8294.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8294.HEIC"
+          }
+        ],
+        "focus_scan": "IMG_8293.HEIC",
+        "row_references": [],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [
+        {
+          "book_id": "B02",
+          "spread_id": "B02-S0004",
+          "scans": [
+            {
+              "asset_id": "B02-P0008",
+              "filename": "IMG_8297.HEIC",
+              "side": "left",
+              "relative_path": "Book 2/IMG_8297.HEIC"
+            },
+            {
+              "asset_id": "B02-P0009",
+              "filename": "IMG_8298.HEIC",
+              "side": "right",
+              "relative_path": "Book 2/IMG_8298.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [
+            {
+              "row_number": 8,
+              "entry_id": "B02-S0004-R08",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.435,
+                  "bottom": 0.46813
+                },
+                "right": {
+                  "top": 0.41875,
+                  "bottom": 0.45563
+                }
+              }
+            },
+            {
+              "row_number": 9,
+              "entry_id": "B02-S0004-R09",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.46813,
+                  "bottom": 0.5025
+                },
+                "right": {
+                  "top": 0.45563,
+                  "bottom": 0.49312
+                }
+              }
+            },
+            {
+              "row_number": 10,
+              "entry_id": "B02-S0004-R10",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.5025,
+                  "bottom": 0.5375
+                },
+                "right": {
+                  "top": 0.49312,
+                  "bottom": 0.53125
+                }
+              }
+            }
+          ],
+          "verification": "scan_checked"
+        },
+        {
+          "book_id": "B02",
+          "spread_id": "B02-S0006",
+          "scans": [
+            {
+              "asset_id": "B02-P0012",
+              "filename": "IMG_8301.HEIC",
+              "side": "left",
+              "relative_path": "Book 2/IMG_8301.HEIC"
+            },
+            {
+              "asset_id": "B02-P0013",
+              "filename": "IMG_8302.HEIC",
+              "side": "right",
+              "relative_path": "Book 2/IMG_8302.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [
+            {
+              "row_number": 3,
+              "entry_id": "B02-S0006-R03",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.24625,
+                  "bottom": 0.28063
+                },
+                "right": {
+                  "top": 0.23688,
+                  "bottom": 0.27187
+                }
+              }
+            },
+            {
+              "row_number": 4,
+              "entry_id": "B02-S0006-R04",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.28063,
+                  "bottom": 0.31562
+                },
+                "right": {
+                  "top": 0.27187,
+                  "bottom": 0.30688
+                }
+              }
+            },
+            {
+              "row_number": 20,
+              "entry_id": "B02-S0006-R20",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.85688,
+                  "bottom": 0.89438
+                },
+                "right": {
+                  "top": 0.86687,
+                  "bottom": 0.90625
+                }
+              }
+            }
+          ],
+          "verification": "scan_checked"
+        },
+        {
+          "book_id": "B02",
+          "spread_id": "B02-S0007",
+          "scans": [
+            {
+              "asset_id": "B02-P0014",
+              "filename": "IMG_8303.HEIC",
+              "side": "left",
+              "relative_path": "Book 2/IMG_8303.HEIC"
+            },
+            {
+              "asset_id": "B02-P0015",
+              "filename": "IMG_8304.HEIC",
+              "side": "right",
+              "relative_path": "Book 2/IMG_8304.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [
+            {
+              "row_number": 1,
+              "entry_id": "B02-S0007-R01",
+              "entry_review_state": "unreviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.18313,
+                  "bottom": 0.2175
+                },
+                "right": {
+                  "top": 0.1825,
+                  "bottom": 0.21813
+                }
+              }
+            }
+          ],
+          "verification": "scan_checked"
+        },
+        {
+          "book_id": "B02",
+          "spread_id": "B02-S0008",
+          "scans": [
+            {
+              "asset_id": "B02-P0016",
+              "filename": "IMG_8305.HEIC",
+              "side": "left",
+              "relative_path": "Book 2/IMG_8305.HEIC"
+            },
+            {
+              "asset_id": "B02-P0017",
+              "filename": "IMG_8306.HEIC",
+              "side": "right",
+              "relative_path": "Book 2/IMG_8306.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [
+            {
+              "row_number": 1,
+              "entry_id": "B02-S0008-R01",
+              "entry_review_state": "unreviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.18625,
+                  "bottom": 0.21937
+                },
+                "right": {
+                  "top": 0.18563,
+                  "bottom": 0.22187
+                }
+              }
+            },
+            {
+              "row_number": 2,
+              "entry_id": "B02-S0008-R02",
+              "entry_review_state": "unreviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.21937,
+                  "bottom": 0.25125
+                },
+                "right": {
+                  "top": 0.22187,
+                  "bottom": 0.25688
+                }
+              }
+            }
+          ],
+          "verification": "scan_checked"
+        }
+      ],
+      "source_region": null,
+      "latitude": 6.9224,
+      "longitude": 122.0596,
+      "confidence": "high",
+      "uncertainty_notes": "August 7 is the last explicit local Moret row. The August 12 ferry names only its destination.",
+      "related_entry_ids": [
+        "B02-S0004-R08",
+        "B02-S0004-R09",
+        "B02-S0004-R10",
+        "B02-S0006-R03",
+        "B02-S0006-R04",
+        "B02-S0006-R20",
+        "B02-S0007-R01",
+        "B02-S0008-R01",
+        "B02-S0008-R02"
+      ],
+      "location_role": "operating_context",
+      "coordinate_source": "https://caap.gov.ph/wp-content/uploads/2025/01/RP-C8612-Incident.pdf#page=10",
+      "normalization_sources": [
+        "https://caap.gov.ph/wp-content/uploads/2025/01/RP-C8612-Incident.pdf#page=10",
+        "https://history.army.mil/portals/143/Images/Publications/catalog/5-10.pdf#page=622",
+        "https://en.wikipedia.org/wiki/Zamboanga_International_Airport"
+      ]
+    },
+    {
+      "id": "JSL-davao-mission-area",
+      "book_id": "B02",
+      "date_start": "1945-05-24",
+      "date_end": "1945-06-13",
+      "date_precision": "range",
+      "location_as_written": "STRIKE - DAVAO AREA",
+      "location_name": "Davao area, Philippines",
+      "location_type": "region",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Several remarks identify the Davao area as a mission area.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0002",
+        "scans": [
+          {
+            "asset_id": "B02-P0004",
+            "filename": "IMG_8293.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8293.HEIC"
+          },
+          {
+            "asset_id": "B02-P0005",
+            "filename": "IMG_8294.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8294.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 2,
+            "entry_id": "B02-S0002-R02",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.2267,
+                "bottom": 0.2593
+              },
+              "right": {
+                "top": 0.2232,
+                "bottom": 0.2542
+              }
+            }
+          },
+          {
+            "row_number": 4,
+            "entry_id": "B02-S0002-R04",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.2926,
+                "bottom": 0.3255
+              },
+              "right": {
+                "top": 0.286,
+                "bottom": 0.3182
+              }
+            }
+          },
+          {
+            "row_number": 5,
+            "entry_id": "B02-S0002-R05",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.3255,
+                "bottom": 0.3584
+              },
+              "right": {
+                "top": 0.3182,
+                "bottom": 0.3507
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [
+        {
+          "book_id": "B02",
+          "spread_id": "B02-S0004",
+          "scans": [
+            {
+              "asset_id": "B02-P0008",
+              "filename": "IMG_8297.HEIC",
+              "side": "left",
+              "relative_path": "Book 2/IMG_8297.HEIC"
+            },
+            {
+              "asset_id": "B02-P0009",
+              "filename": "IMG_8298.HEIC",
+              "side": "right",
+              "relative_path": "Book 2/IMG_8298.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [
+            {
+              "row_number": 2,
+              "entry_id": "B02-S0004-R02",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.23062,
+                  "bottom": 0.26438
+                },
+                "right": {
+                  "top": 0.20187,
+                  "bottom": 0.2375
+                }
+              }
+            },
+            {
+              "row_number": 3,
+              "entry_id": "B02-S0004-R03",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.26438,
+                  "bottom": 0.29812
+                },
+                "right": {
+                  "top": 0.2375,
+                  "bottom": 0.27313
+                }
+              }
+            },
+            {
+              "row_number": 4,
+              "entry_id": "B02-S0004-R04",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.29812,
+                  "bottom": 0.3325
+                },
+                "right": {
+                  "top": 0.27313,
+                  "bottom": 0.31
+                }
+              }
+            },
+            {
+              "row_number": 5,
+              "entry_id": "B02-S0004-R05",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.3325,
+                  "bottom": 0.36625
+                },
+                "right": {
+                  "top": 0.31,
+                  "bottom": 0.34563
+                }
+              }
+            },
+            {
+              "row_number": 7,
+              "entry_id": "B02-S0004-R07",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.40125,
+                  "bottom": 0.435
+                },
+                "right": {
+                  "top": 0.38188,
+                  "bottom": 0.41875
+                }
+              }
+            },
+            {
+              "row_number": 12,
+              "entry_id": "B02-S0004-R12",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.5725,
+                  "bottom": 0.6075
+                },
+                "right": {
+                  "top": 0.56812,
+                  "bottom": 0.60562
+                }
+              }
+            }
+          ],
+          "verification": "scan_checked"
+        }
+      ],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "high",
+      "uncertainty_notes": "This is a broad mission area and establishes neither a landing site nor a base.",
+      "related_entry_ids": [
+        "B02-S0002-R02",
+        "B02-S0002-R04",
+        "B02-S0002-R05",
+        "B02-S0004-R02",
+        "B02-S0004-R03",
+        "B02-S0004-R04",
+        "B02-S0004-R05",
+        "B02-S0004-R07",
+        "B02-S0004-R12"
+      ],
+      "location_role": "mission_area",
+      "coordinate_source": null,
+      "normalization_sources": []
+    },
+    {
+      "id": "JSL-silae",
+      "book_id": "B02",
+      "date_start": "1945-06-01",
+      "date_end": "1945-06-01",
+      "date_precision": "day",
+      "location_as_written": "SILAE, MIN.",
+      "location_name": "Silae area, Mindanao, Philippines",
+      "location_type": "region",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Flight remarks name this mission area.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0004",
+        "scans": [
+          {
+            "asset_id": "B02-P0008",
+            "filename": "IMG_8297.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8297.HEIC"
+          },
+          {
+            "asset_id": "B02-P0009",
+            "filename": "IMG_8298.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8298.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 1,
+            "entry_id": "B02-S0004-R01",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.19625,
+                "bottom": 0.23062
+              },
+              "right": {
+                "top": 0.16687,
+                "bottom": 0.20187
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": {
+        "left": {
+          "top": 0.19625,
+          "bottom": 0.23062
+        },
+        "right": {
+          "top": 0.16687,
+          "bottom": 0.20187
+        }
+      },
+      "latitude": null,
+      "longitude": null,
+      "confidence": "medium",
+      "uncertainty_notes": "The remarks supply an area reference. The precise target or landing field is unresolved.",
+      "related_entry_ids": [
+        "B02-S0004-R01"
+      ],
+      "location_role": "mission_area",
+      "coordinate_source": null,
+      "normalization_sources": []
+    },
+    {
+      "id": "JSL-moret-jolo-sanga-sanga",
+      "book_id": "B02",
+      "date_start": "1945-06-10",
+      "date_end": "1945-06-10",
+      "date_precision": "day",
+      "location_as_written": "MORET TO JOLO\nJOLO TO SANGA SANGA\nSANGA SANGA TO MORET.",
+      "location_name": null,
+      "location_type": "route_stop",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Three June 10 rows record the closed sequence.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0004",
+        "scans": [
+          {
+            "asset_id": "B02-P0008",
+            "filename": "IMG_8297.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8297.HEIC"
+          },
+          {
+            "asset_id": "B02-P0009",
+            "filename": "IMG_8298.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8298.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 8,
+            "entry_id": "B02-S0004-R08",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.435,
+                "bottom": 0.46813
+              },
+              "right": {
+                "top": 0.41875,
+                "bottom": 0.45563
+              }
+            }
+          },
+          {
+            "row_number": 9,
+            "entry_id": "B02-S0004-R09",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.46813,
+                "bottom": 0.5025
+              },
+              "right": {
+                "top": 0.45563,
+                "bottom": 0.49312
+              }
+            }
+          },
+          {
+            "row_number": 10,
+            "entry_id": "B02-S0004-R10",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.5025,
+                "bottom": 0.5375
+              },
+              "right": {
+                "top": 0.49312,
+                "bottom": 0.53125
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "high",
+      "uncertainty_notes": "",
+      "related_entry_ids": [
+        "B02-S0004-R08",
+        "B02-S0004-R09",
+        "B02-S0004-R10"
+      ],
+      "location_role": "flight_route",
+      "coordinate_source": null,
+      "normalization_sources": [],
+      "route_stops": [
+        {
+          "location_as_written": "MORET",
+          "location_name": "Moret Field, Zamboanga, Philippines",
+          "latitude": 6.9224,
+          "longitude": 122.0596,
+          "coordinate_source": "https://caap.gov.ph/wp-content/uploads/2025/01/RP-C8612-Incident.pdf#page=10"
+        },
+        {
+          "location_as_written": "JOLO",
+          "location_name": "Jolo, Philippines",
+          "latitude": 6.0536,
+          "longitude": 121.0002,
+          "coordinate_source": "https://www.philatlas.com/mindanao/barmm/sulu/jolo.html",
+          "coordinate_reference": "City or town reference point"
+        },
+        {
+          "location_as_written": "SANGA SANGA",
+          "location_name": "Sanga-Sanga, Philippines",
+          "latitude": 5.0725,
+          "longitude": 119.7853,
+          "coordinate_source": "https://www.geonames.org/1957691/sanga-sanga.html",
+          "coordinate_reference": "Island reference point"
+        },
+        {
+          "location_as_written": "MORET",
+          "location_name": "Moret Field, Zamboanga, Philippines",
+          "latitude": 6.9224,
+          "longitude": 122.0596,
+          "coordinate_source": "https://caap.gov.ph/wp-content/uploads/2025/01/RP-C8612-Incident.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "id": "JSL-saranganibay",
+      "book_id": "B02",
+      "date_start": "1945-06-19",
+      "date_end": "1945-07-22",
+      "date_precision": "range",
+      "location_as_written": "SARANGANI BAY",
+      "location_name": "Sarangani Bay, Philippines",
+      "location_type": "region",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Flight remarks name this mission area.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0004",
+        "scans": [
+          {
+            "asset_id": "B02-P0008",
+            "filename": "IMG_8297.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8297.HEIC"
+          },
+          {
+            "asset_id": "B02-P0009",
+            "filename": "IMG_8298.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8298.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 13,
+            "entry_id": "B02-S0004-R13",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.6075,
+                "bottom": 0.64312
+              },
+              "right": {
+                "top": 0.60562,
+                "bottom": 0.6425
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [
+        {
+          "book_id": "B02",
+          "spread_id": "B02-S0006",
+          "scans": [
+            {
+              "asset_id": "B02-P0012",
+              "filename": "IMG_8301.HEIC",
+              "side": "left",
+              "relative_path": "Book 2/IMG_8301.HEIC"
+            },
+            {
+              "asset_id": "B02-P0013",
+              "filename": "IMG_8302.HEIC",
+              "side": "right",
+              "relative_path": "Book 2/IMG_8302.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [
+            {
+              "row_number": 2,
+              "entry_id": "B02-S0006-R02",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.21188,
+                  "bottom": 0.24625
+                },
+                "right": {
+                  "top": 0.20125,
+                  "bottom": 0.23688
+                }
+              }
+            },
+            {
+              "row_number": 7,
+              "entry_id": "B02-S0006-R07",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.385,
+                  "bottom": 0.42
+                },
+                "right": {
+                  "top": 0.37812,
+                  "bottom": 0.41437
+                }
+              }
+            },
+            {
+              "row_number": 12,
+              "entry_id": "B02-S0006-R12",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.5625,
+                  "bottom": 0.59875
+                },
+                "right": {
+                  "top": 0.56125,
+                  "bottom": 0.59937
+                }
+              }
+            },
+            {
+              "row_number": 14,
+              "entry_id": "B02-S0006-R14",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.63438,
+                  "bottom": 0.67063
+                },
+                "right": {
+                  "top": 0.63625,
+                  "bottom": 0.67437
+                }
+              }
+            }
+          ],
+          "verification": "scan_checked"
+        }
+      ],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "high",
+      "uncertainty_notes": "The remarks supply an area reference. The precise target or landing field is unresolved.",
+      "related_entry_ids": [
+        "B02-S0004-R13",
+        "B02-S0006-R02",
+        "B02-S0006-R07",
+        "B02-S0006-R12",
+        "B02-S0006-R14"
+      ],
+      "location_role": "mission_area",
+      "coordinate_source": null,
+      "normalization_sources": []
+    },
+    {
+      "id": "JSL-pigduktan",
+      "book_id": "B02",
+      "date_start": "1945-06-22",
+      "date_end": "1945-06-22",
+      "date_precision": "day",
+      "location_as_written": "PIGDUKTAN CAÑON AREA",
+      "location_name": null,
+      "location_type": "region",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Flight remarks name this mission area.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0004",
+        "scans": [
+          {
+            "asset_id": "B02-P0008",
+            "filename": "IMG_8297.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8297.HEIC"
+          },
+          {
+            "asset_id": "B02-P0009",
+            "filename": "IMG_8298.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8298.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 14,
+            "entry_id": "B02-S0004-R14",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.64312,
+                "bottom": 0.67937
+              },
+              "right": {
+                "top": 0.6425,
+                "bottom": 0.68
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": {
+        "left": {
+          "top": 0.64312,
+          "bottom": 0.67937
+        },
+        "right": {
+          "top": 0.6425,
+          "bottom": 0.68
+        }
+      },
+      "latitude": null,
+      "longitude": null,
+      "confidence": "medium",
+      "uncertainty_notes": "The remarks supply an area reference. The precise target or landing field is unresolved.",
+      "related_entry_ids": [
+        "B02-S0004-R14"
+      ],
+      "location_role": "mission_area",
+      "coordinate_source": null,
+      "normalization_sources": []
+    },
+    {
+      "id": "JSL-tupi",
+      "book_id": "B02",
+      "date_start": "1945-06-25",
+      "date_end": "1945-06-25",
+      "date_precision": "day",
+      "location_as_written": "TUPI",
+      "location_name": "Tupi area, Philippines",
+      "location_type": "region",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Flight remarks name this mission area.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0004",
+        "scans": [
+          {
+            "asset_id": "B02-P0008",
+            "filename": "IMG_8297.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8297.HEIC"
+          },
+          {
+            "asset_id": "B02-P0009",
+            "filename": "IMG_8298.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8298.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 15,
+            "entry_id": "B02-S0004-R15",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.67937,
+                "bottom": 0.715
+              },
+              "right": {
+                "top": 0.68,
+                "bottom": 0.71875
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": {
+        "left": {
+          "top": 0.67937,
+          "bottom": 0.715
+        },
+        "right": {
+          "top": 0.68,
+          "bottom": 0.71875
+        }
+      },
+      "latitude": null,
+      "longitude": null,
+      "confidence": "medium",
+      "uncertainty_notes": "The remarks supply an area reference. The precise target or landing field is unresolved.",
+      "related_entry_ids": [
+        "B02-S0004-R15"
+      ],
+      "location_role": "mission_area",
+      "coordinate_source": null,
+      "normalization_sources": []
+    },
+    {
+      "id": "JSL-moret-malabang-july-06",
+      "book_id": "B02",
+      "date_start": "1945-07-06",
+      "date_end": "1945-07-06",
+      "date_precision": "day",
+      "location_as_written": "MORET TO MALABANG\nMALABANG TO MORET",
+      "location_name": null,
+      "location_type": "route_stop",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Outbound and return remarks name Moret and Malabang.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0006",
+        "scans": [
+          {
+            "asset_id": "B02-P0012",
+            "filename": "IMG_8301.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8301.HEIC"
+          },
+          {
+            "asset_id": "B02-P0013",
+            "filename": "IMG_8302.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8302.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 3,
+            "entry_id": "B02-S0006-R03",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.24625,
+                "bottom": 0.28063
+              },
+              "right": {
+                "top": 0.23688,
+                "bottom": 0.27187
+              }
+            }
+          },
+          {
+            "row_number": 4,
+            "entry_id": "B02-S0006-R04",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.28063,
+                "bottom": 0.31562
+              },
+              "right": {
+                "top": 0.27187,
+                "bottom": 0.30688
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "high",
+      "uncertainty_notes": "The remarks do not specify a particular Malabang airstrip.",
+      "related_entry_ids": [
+        "B02-S0006-R03",
+        "B02-S0006-R04"
+      ],
+      "location_role": "flight_route",
+      "coordinate_source": null,
+      "normalization_sources": [],
+      "route_stops": [
+        {
+          "location_as_written": "MORET",
+          "location_name": "Moret Field, Zamboanga, Philippines",
+          "latitude": 6.9224,
+          "longitude": 122.0596,
+          "coordinate_source": "https://caap.gov.ph/wp-content/uploads/2025/01/RP-C8612-Incident.pdf#page=10"
+        },
+        {
+          "location_as_written": "MALABANG",
+          "location_name": "Malabang, Philippines",
+          "latitude": 7.5964,
+          "longitude": 124.0735,
+          "coordinate_source": "https://www.philatlas.com/mindanao/barmm/lanao-del-sur/malabang.html",
+          "coordinate_reference": "City or town reference point"
+        },
+        {
+          "location_as_written": "MORET",
+          "location_name": "Moret Field, Zamboanga, Philippines",
+          "latitude": 6.9224,
+          "longitude": 122.0596,
+          "coordinate_source": "https://caap.gov.ph/wp-content/uploads/2025/01/RP-C8612-Incident.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "id": "JSL-kibawe",
+      "book_id": "B02",
+      "date_start": "1945-07-07",
+      "date_end": "1945-07-25",
+      "date_precision": "range",
+      "location_as_written": "KIBAWE TRAIL AREA",
+      "location_name": "Kibawe Trail area, Philippines",
+      "location_type": "region",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Flight remarks name this mission area.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0006",
+        "scans": [
+          {
+            "asset_id": "B02-P0012",
+            "filename": "IMG_8301.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8301.HEIC"
+          },
+          {
+            "asset_id": "B02-P0013",
+            "filename": "IMG_8302.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8302.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 5,
+            "entry_id": "B02-S0006-R05",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.31562,
+                "bottom": 0.35063
+              },
+              "right": {
+                "top": 0.30688,
+                "bottom": 0.34187
+              }
+            }
+          },
+          {
+            "row_number": 6,
+            "entry_id": "B02-S0006-R06",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.35063,
+                "bottom": 0.385
+              },
+              "right": {
+                "top": 0.34187,
+                "bottom": 0.37812
+              }
+            }
+          },
+          {
+            "row_number": 8,
+            "entry_id": "B02-S0006-R08",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.42,
+                "bottom": 0.455
+              },
+              "right": {
+                "top": 0.41437,
+                "bottom": 0.45125
+              }
+            }
+          },
+          {
+            "row_number": 11,
+            "entry_id": "B02-S0006-R11",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.52625,
+                "bottom": 0.5625
+              },
+              "right": {
+                "top": 0.52438,
+                "bottom": 0.56125
+              }
+            }
+          },
+          {
+            "row_number": 17,
+            "entry_id": "B02-S0006-R17",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.745,
+                "bottom": 0.78125
+              },
+              "right": {
+                "top": 0.75062,
+                "bottom": 0.78938
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "medium",
+      "uncertainty_notes": "The remarks supply an area reference. The precise target or landing field is unresolved.",
+      "related_entry_ids": [
+        "B02-S0006-R05",
+        "B02-S0006-R06",
+        "B02-S0006-R08",
+        "B02-S0006-R11",
+        "B02-S0006-R17"
+      ],
+      "location_role": "mission_area",
+      "coordinate_source": null,
+      "normalization_sources": []
+    },
+    {
+      "id": "JSL-koronadal",
+      "book_id": "B02",
+      "date_start": "1945-07-21",
+      "date_end": "1945-07-21",
+      "date_precision": "day",
+      "location_as_written": "KORONADAL",
+      "location_name": "Koronadal area, Philippines",
+      "location_type": "region",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Flight remarks name this mission area.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0006",
+        "scans": [
+          {
+            "asset_id": "B02-P0012",
+            "filename": "IMG_8301.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8301.HEIC"
+          },
+          {
+            "asset_id": "B02-P0013",
+            "filename": "IMG_8302.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8302.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 13,
+            "entry_id": "B02-S0006-R13",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.59875,
+                "bottom": 0.63438
+              },
+              "right": {
+                "top": 0.59937,
+                "bottom": 0.63625
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": {
+        "left": {
+          "top": 0.59875,
+          "bottom": 0.63438
+        },
+        "right": {
+          "top": 0.59937,
+          "bottom": 0.63625
+        }
+      },
+      "latitude": null,
+      "longitude": null,
+      "confidence": "medium",
+      "uncertainty_notes": "The remarks supply an area reference. The precise target or landing field is unresolved.",
+      "related_entry_ids": [
+        "B02-S0006-R13"
+      ],
+      "location_role": "mission_area",
+      "coordinate_source": null,
+      "normalization_sources": []
+    },
+    {
+      "id": "JSL-jolo-strike",
+      "book_id": "B02",
+      "date_start": "1945-07-23",
+      "date_end": "1945-07-28",
+      "date_precision": "range",
+      "location_as_written": "JOLO",
+      "location_name": "Jolo area, Philippines",
+      "location_type": "region",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Flight remarks name this mission area.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0006",
+        "scans": [
+          {
+            "asset_id": "B02-P0012",
+            "filename": "IMG_8301.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8301.HEIC"
+          },
+          {
+            "asset_id": "B02-P0013",
+            "filename": "IMG_8302.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8302.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 15,
+            "entry_id": "B02-S0006-R15",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.67063,
+                "bottom": 0.7075
+              },
+              "right": {
+                "top": 0.67437,
+                "bottom": 0.7125
+              }
+            }
+          },
+          {
+            "row_number": 19,
+            "entry_id": "B02-S0006-R19",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.81937,
+                "bottom": 0.85688
+              },
+              "right": {
+                "top": 0.82812,
+                "bottom": 0.86687
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "high",
+      "uncertainty_notes": "The remarks supply an area reference. The precise target or landing field is unresolved.",
+      "related_entry_ids": [
+        "B02-S0006-R15",
+        "B02-S0006-R19"
+      ],
+      "location_role": "mission_area",
+      "coordinate_source": null,
+      "normalization_sources": []
+    },
+    {
+      "id": "JSL-licanan",
+      "book_id": "B02",
+      "date_start": "1945-07-24",
+      "date_end": "1945-07-24",
+      "date_precision": "day",
+      "location_as_written": "LICANAN AIRDROME AREA",
+      "location_name": null,
+      "location_type": "region",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Flight remarks name this mission area.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0006",
+        "scans": [
+          {
+            "asset_id": "B02-P0012",
+            "filename": "IMG_8301.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8301.HEIC"
+          },
+          {
+            "asset_id": "B02-P0013",
+            "filename": "IMG_8302.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8302.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 16,
+            "entry_id": "B02-S0006-R16",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.7075,
+                "bottom": 0.745
+              },
+              "right": {
+                "top": 0.7125,
+                "bottom": 0.75062
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": {
+        "left": {
+          "top": 0.7075,
+          "bottom": 0.745
+        },
+        "right": {
+          "top": 0.7125,
+          "bottom": 0.75062
+        }
+      },
+      "latitude": null,
+      "longitude": null,
+      "confidence": "medium",
+      "uncertainty_notes": "The remarks supply an area reference. The precise target or landing field is unresolved.",
+      "related_entry_ids": [
+        "B02-S0006-R16"
+      ],
+      "location_role": "mission_area",
+      "coordinate_source": null,
+      "normalization_sources": []
+    },
+    {
+      "id": "JSL-upian",
+      "book_id": "B02",
+      "date_start": "1945-07-26",
+      "date_end": "1945-07-30",
+      "date_precision": "range",
+      "location_as_written": "UPIAN",
+      "location_name": null,
+      "location_type": "region",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Flight remarks name this mission area.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0006",
+        "scans": [
+          {
+            "asset_id": "B02-P0012",
+            "filename": "IMG_8301.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8301.HEIC"
+          },
+          {
+            "asset_id": "B02-P0013",
+            "filename": "IMG_8302.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8302.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 18,
+            "entry_id": "B02-S0006-R18",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.78125,
+                "bottom": 0.81937
+              },
+              "right": {
+                "top": 0.78938,
+                "bottom": 0.82812
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [
+        {
+          "book_id": "B02",
+          "spread_id": "B02-S0007",
+          "scans": [
+            {
+              "asset_id": "B02-P0014",
+              "filename": "IMG_8303.HEIC",
+              "side": "left",
+              "relative_path": "Book 2/IMG_8303.HEIC"
+            },
+            {
+              "asset_id": "B02-P0015",
+              "filename": "IMG_8304.HEIC",
+              "side": "right",
+              "relative_path": "Book 2/IMG_8304.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [
+            {
+              "row_number": 2,
+              "entry_id": "B02-S0007-R02",
+              "entry_review_state": "unreviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.2175,
+                  "bottom": 0.2525
+                },
+                "right": {
+                  "top": 0.21813,
+                  "bottom": 0.25375
+                }
+              }
+            },
+            {
+              "row_number": 3,
+              "entry_id": "B02-S0007-R03",
+              "entry_review_state": "unreviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.2525,
+                  "bottom": 0.2875
+                },
+                "right": {
+                  "top": 0.25375,
+                  "bottom": 0.29
+                }
+              }
+            }
+          ],
+          "verification": "scan_checked"
+        }
+      ],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "medium",
+      "uncertainty_notes": "The remarks supply an area reference. The precise target or landing field is unresolved.",
+      "related_entry_ids": [
+        "B02-S0006-R18",
+        "B02-S0007-R02",
+        "B02-S0007-R03"
+      ],
+      "location_role": "mission_area",
+      "coordinate_source": null,
+      "normalization_sources": []
+    },
+    {
+      "id": "JSL-moret-malabang-july-28",
+      "book_id": "B02",
+      "date_start": "1945-07-28",
+      "date_end": "1945-07-28",
+      "date_precision": "day",
+      "location_as_written": "MORET TO MALABANG\nMALABANG TO MORET",
+      "location_name": null,
+      "location_type": "route_stop",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Outbound and return remarks name Moret and Malabang.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0006",
+        "scans": [
+          {
+            "asset_id": "B02-P0012",
+            "filename": "IMG_8301.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8301.HEIC"
+          },
+          {
+            "asset_id": "B02-P0013",
+            "filename": "IMG_8302.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8302.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 20,
+            "entry_id": "B02-S0006-R20",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.85688,
+                "bottom": 0.89438
+              },
+              "right": {
+                "top": 0.86687,
+                "bottom": 0.90625
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [
+        {
+          "book_id": "B02",
+          "spread_id": "B02-S0007",
+          "scans": [
+            {
+              "asset_id": "B02-P0014",
+              "filename": "IMG_8303.HEIC",
+              "side": "left",
+              "relative_path": "Book 2/IMG_8303.HEIC"
+            },
+            {
+              "asset_id": "B02-P0015",
+              "filename": "IMG_8304.HEIC",
+              "side": "right",
+              "relative_path": "Book 2/IMG_8304.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [
+            {
+              "row_number": 1,
+              "entry_id": "B02-S0007-R01",
+              "entry_review_state": "unreviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.18313,
+                  "bottom": 0.2175
+                },
+                "right": {
+                  "top": 0.1825,
+                  "bottom": 0.21813
+                }
+              }
+            }
+          ],
+          "verification": "scan_checked"
+        }
+      ],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "high",
+      "uncertainty_notes": "The July 28 return is on the next spread. Joe is recorded as passenger on both July 28 legs.",
+      "related_entry_ids": [
+        "B02-S0006-R20",
+        "B02-S0007-R01"
+      ],
+      "location_role": "flight_route",
+      "coordinate_source": null,
+      "normalization_sources": [],
+      "route_stops": [
+        {
+          "location_as_written": "MORET",
+          "location_name": "Moret Field, Zamboanga, Philippines",
+          "latitude": 6.9224,
+          "longitude": 122.0596,
+          "coordinate_source": "https://caap.gov.ph/wp-content/uploads/2025/01/RP-C8612-Incident.pdf#page=10"
+        },
+        {
+          "location_as_written": "MALABANG",
+          "location_name": "Malabang, Philippines",
+          "latitude": 7.5964,
+          "longitude": 124.0735,
+          "coordinate_source": "https://www.philatlas.com/mindanao/barmm/lanao-del-sur/malabang.html",
+          "coordinate_reference": "City or town reference point"
+        },
+        {
+          "location_as_written": "MORET",
+          "location_name": "Moret Field, Zamboanga, Philippines",
+          "latitude": 6.9224,
+          "longitude": 122.0596,
+          "coordinate_source": "https://caap.gov.ph/wp-content/uploads/2025/01/RP-C8612-Incident.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "id": "JSL-moret-august-locals",
+      "book_id": "B02",
+      "date_start": "1945-08-06",
+      "date_end": "1945-08-07",
+      "date_precision": "range",
+      "location_as_written": "LOCAL - MORET FIELD",
+      "location_name": "Moret Field, Zamboanga, Philippines",
+      "location_type": "airfield",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Two rows explicitly name Moret Field as the local flying location.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0008",
+        "scans": [
+          {
+            "asset_id": "B02-P0016",
+            "filename": "IMG_8305.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8305.HEIC"
+          },
+          {
+            "asset_id": "B02-P0017",
+            "filename": "IMG_8306.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8306.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 1,
+            "entry_id": "B02-S0008-R01",
+            "entry_review_state": "unreviewed",
+            "source_region": {
+              "left": {
+                "top": 0.18625,
+                "bottom": 0.21937
+              },
+              "right": {
+                "top": 0.18563,
+                "bottom": 0.22187
+              }
+            }
+          },
+          {
+            "row_number": 2,
+            "entry_id": "B02-S0008-R02",
+            "entry_review_state": "unreviewed",
+            "source_region": {
+              "left": {
+                "top": 0.21937,
+                "bottom": 0.25125
+              },
+              "right": {
+                "top": 0.22187,
+                "bottom": 0.25688
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": null,
+      "latitude": 6.9224,
+      "longitude": 122.0596,
+      "confidence": "high",
+      "uncertainty_notes": "",
+      "related_entry_ids": [
+        "B02-S0008-R01",
+        "B02-S0008-R02"
+      ],
+      "location_role": "local_flying",
+      "coordinate_source": "https://caap.gov.ph/wp-content/uploads/2025/01/RP-C8612-Incident.pdf#page=10",
+      "normalization_sources": [
+        "https://caap.gov.ph/wp-content/uploads/2025/01/RP-C8612-Incident.pdf#page=10",
+        "https://history.army.mil/portals/143/Images/Publications/catalog/5-10.pdf#page=622",
+        "https://en.wikipedia.org/wiki/Zamboanga_International_Airport"
+      ]
+    },
+    {
+      "id": "JSL-mactan-ferry",
+      "book_id": "B02",
+      "date_start": "1945-08-12",
+      "date_end": "1945-08-12",
+      "date_precision": "day",
+      "location_as_written": "FERRY TO MACTAN",
+      "location_name": null,
+      "location_type": "route_stop",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "The ferry remark gives Mactan as the destination.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0008",
+        "scans": [
+          {
+            "asset_id": "B02-P0016",
+            "filename": "IMG_8305.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8305.HEIC"
+          },
+          {
+            "asset_id": "B02-P0017",
+            "filename": "IMG_8306.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8306.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 3,
+            "entry_id": "B02-S0008-R03",
+            "entry_review_state": "unreviewed",
+            "source_region": {
+              "left": {
+                "top": 0.25125,
+                "bottom": 0.28375
+              },
+              "right": {
+                "top": 0.25688,
+                "bottom": 0.2925
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": {
+        "left": {
+          "top": 0.25125,
+          "bottom": 0.28375
+        },
+        "right": {
+          "top": 0.25688,
+          "bottom": 0.2925
+        }
+      },
+      "latitude": null,
+      "longitude": null,
+      "confidence": "high",
+      "uncertainty_notes": "Origin and particular landing site are unspecified.",
+      "related_entry_ids": [
+        "B02-S0008-R03"
+      ],
+      "location_role": "flight_route",
+      "coordinate_source": null,
+      "normalization_sources": [],
+      "route_stops": [
+        {
+          "location_as_written": "MACTAN",
+          "location_name": "Mactan, near Cebu, Philippines",
+          "latitude": 10.2919,
+          "longitude": 123.9681,
+          "coordinate_source": "https://www.marineregions.org/gazetteer.php?id=19733&p=details",
+          "coordinate_reference": "Island reference point"
+        }
+      ]
+    },
+    {
+      "id": "JSL-return-after-mactan-gap",
+      "book_id": "B02",
+      "date_start": "1945-08-12",
+      "date_end": "1945-10-23",
+      "date_precision": "range",
+      "location_as_written": null,
+      "location_name": null,
+      "location_type": "unknown",
+      "claim_type": "unknown",
+      "evidence_type": "other",
+      "evidence_summary": "The Mactan ferry and the dated Princeton note bracket the unresolved return.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0008",
+        "scans": [
+          {
+            "asset_id": "B02-P0016",
+            "filename": "IMG_8305.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8305.HEIC"
+          },
+          {
+            "asset_id": "B02-P0017",
+            "filename": "IMG_8306.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8306.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 3,
+            "entry_id": "B02-S0008-R03",
+            "entry_review_state": "unreviewed",
+            "source_region": {
+              "left": {
+                "top": 0.25125,
+                "bottom": 0.28375
+              },
+              "right": {
+                "top": 0.25688,
+                "bottom": 0.2925
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [
+        {
+          "book_id": "B02",
+          "spread_id": null,
+          "scans": [
+            {
+              "asset_id": "B02-P0001",
+              "filename": "IMG_8290.HEIC",
+              "side": "right",
+              "relative_path": "Book 2/IMG_8290.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [],
+          "verification": "scan_checked"
+        }
+      ],
+      "source_region": {
+        "left": {
+          "top": 0.25125,
+          "bottom": 0.28375
+        },
+        "right": {
+          "top": 0.25688,
+          "bottom": 0.2925
+        }
+      },
+      "latitude": null,
+      "longitude": null,
+      "confidence": "low",
+      "uncertainty_notes": "The October 21 flight has no explicit field. No return route or intermediate stops are established.",
+      "related_entry_ids": [
+        "B02-S0008-R03"
+      ],
+      "location_role": "gap",
+      "coordinate_source": null,
+      "normalization_sources": []
+    },
+    {
+      "id": "JSL-anacostia-october-stamps",
+      "book_id": "B02",
+      "date_start": "1945-10-21",
+      "date_end": "1945-10-28",
+      "date_precision": "range",
+      "location_as_written": "U. S. NAVAL AIR STATION\nAnacostia, D. C.",
+      "location_name": "NAS Anacostia, Washington, D.C.",
+      "location_type": "base",
+      "claim_type": "likely",
+      "evidence_type": "station_stamp",
+      "evidence_summary": "The right page bears a legible crossed-out Anacostia stamp. A faint signed certification on the left appears to carry the same station name.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0009",
+        "scans": [
+          {
+            "asset_id": "B02-P0018",
+            "filename": "IMG_8307.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8307.HEIC"
+          },
+          {
+            "asset_id": "B02-P0019",
+            "filename": "IMG_8308.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8308.HEIC"
+          }
+        ],
+        "focus_scan": "IMG_8308.HEIC",
+        "row_references": [
+          {
+            "row_number": 1,
+            "entry_id": "B02-S0009-R01",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.19562,
+                "bottom": 0.22937
+              },
+              "right": {
+                "top": 0.18625,
+                "bottom": 0.22
+              }
+            }
+          },
+          {
+            "row_number": 2,
+            "entry_id": "B02-S0009-R02",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.22937,
+                "bottom": 0.2625
+              },
+              "right": {
+                "top": 0.22,
+                "bottom": 0.25312
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "medium",
+      "uncertainty_notes": "The flight rows identify co-pilot instrument flying without naming a field. The stamp may be administrative. The legible stamp is canceled.",
+      "related_entry_ids": [
+        "B02-S0009-R01",
+        "B02-S0009-R02"
+      ],
+      "location_role": "operating_context",
+      "coordinate_source": null,
+      "normalization_sources": [
+        "https://www.jbab.jb.mil/About/JBAB/"
+      ]
+    },
+    {
+      "id": "JSL-princeton-1945-cover-note",
+      "book_id": "B02",
+      "date_start": "1945-10-23",
+      "date_end": "1945-10-23",
+      "date_precision": "day",
+      "location_as_written": "Princeton, Ill.",
+      "location_name": "Princeton, Illinois",
+      "location_type": "city",
+      "claim_type": "documented",
+      "evidence_type": "inside_cover_note",
+      "evidence_summary": "The dated inside-cover note records five takeoffs and landings at Princeton.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": null,
+        "scans": [
+          {
+            "asset_id": "B02-P0001",
+            "filename": "IMG_8290.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8290.HEIC"
+          }
+        ],
+        "focus_scan": "IMG_8290.HEIC",
+        "row_references": [],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": null,
+      "latitude": 41.3731,
+      "longitude": -89.4647,
+      "confidence": "high",
+      "uncertainty_notes": "The specific airfield is unspecified.",
+      "related_entry_ids": [],
+      "location_role": "local_flying",
+      "coordinate_source": "https://en.wikipedia.org/wiki/Princeton%2C_Illinois",
+      "normalization_sources": [
+        "https://en.wikipedia.org/wiki/Princeton%2C_Illinois"
+      ]
+    },
+    {
+      "id": "JSL-nov-dec-1945-field",
+      "book_id": "B02",
+      "date_start": "1945-11-15",
+      "date_end": "1945-12-18",
+      "date_precision": "range",
+      "location_as_written": null,
+      "location_name": null,
+      "location_type": "unknown",
+      "claim_type": "unknown",
+      "evidence_type": "other",
+      "evidence_summary": "November familiarization and December local and tactics entries give no legible station or field.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0010",
+        "scans": [
+          {
+            "asset_id": "B02-P0020",
+            "filename": "IMG_8309.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8309.HEIC"
+          },
+          {
+            "asset_id": "B02-P0021",
+            "filename": "IMG_8310.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8310.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 1,
+            "entry_id": "B02-S0010-R01",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.19187,
+                "bottom": 0.225
+              },
+              "right": {
+                "top": 0.185,
+                "bottom": 0.2175
+              }
+            }
+          },
+          {
+            "row_number": 2,
+            "entry_id": "B02-S0010-R02",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.225,
+                "bottom": 0.2575
+              },
+              "right": {
+                "top": 0.2175,
+                "bottom": 0.25
+              }
+            }
+          },
+          {
+            "row_number": 3,
+            "entry_id": "B02-S0010-R03",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.2575,
+                "bottom": 0.29125
+              },
+              "right": {
+                "top": 0.25,
+                "bottom": 0.28313
+              }
+            }
+          },
+          {
+            "row_number": 4,
+            "entry_id": "B02-S0010-R04",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.29125,
+                "bottom": 0.32562
+              },
+              "right": {
+                "top": 0.28313,
+                "bottom": 0.31688
+              }
+            }
+          },
+          {
+            "row_number": 5,
+            "entry_id": "B02-S0010-R05",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.32562,
+                "bottom": 0.35938
+              },
+              "right": {
+                "top": 0.31688,
+                "bottom": 0.35063
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [
+        {
+          "book_id": "B02",
+          "spread_id": "B02-S0011",
+          "scans": [
+            {
+              "asset_id": "B02-P0022",
+              "filename": "IMG_8311.HEIC",
+              "side": "left",
+              "relative_path": "Book 2/IMG_8311.HEIC"
+            },
+            {
+              "asset_id": "B02-P0023",
+              "filename": "IMG_8312.HEIC",
+              "side": "right",
+              "relative_path": "Book 2/IMG_8312.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [
+            {
+              "row_number": 1,
+              "entry_id": "B02-S0011-R01",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.22937,
+                  "bottom": 0.26062
+                },
+                "right": {
+                  "top": 0.17438,
+                  "bottom": 0.2075
+                }
+              }
+            }
+          ],
+          "verification": "scan_checked"
+        },
+        {
+          "book_id": "B02",
+          "spread_id": "B02-S0012",
+          "scans": [
+            {
+              "asset_id": "B02-P0024",
+              "filename": "IMG_8313.HEIC",
+              "side": "left",
+              "relative_path": "Book 2/IMG_8313.HEIC"
+            },
+            {
+              "asset_id": "B02-P0025",
+              "filename": "IMG_8314.HEIC",
+              "side": "right",
+              "relative_path": "Book 2/IMG_8314.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [
+            {
+              "row_number": 1,
+              "entry_id": "B02-S0012-R01",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.205,
+                  "bottom": 0.2375
+                },
+                "right": {
+                  "top": 0.20125,
+                  "bottom": 0.23438
+                }
+              }
+            },
+            {
+              "row_number": 2,
+              "entry_id": "B02-S0012-R02",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.2375,
+                  "bottom": 0.26875
+                },
+                "right": {
+                  "top": 0.23438,
+                  "bottom": 0.26625
+                }
+              }
+            },
+            {
+              "row_number": 3,
+              "entry_id": "B02-S0012-R03",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.26875,
+                  "bottom": 0.30125
+                },
+                "right": {
+                  "top": 0.26625,
+                  "bottom": 0.29875
+                }
+              }
+            },
+            {
+              "row_number": 4,
+              "entry_id": "B02-S0012-R04",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.30125,
+                  "bottom": 0.33375
+                },
+                "right": {
+                  "top": 0.29875,
+                  "bottom": 0.33125
+                }
+              }
+            },
+            {
+              "row_number": 5,
+              "entry_id": "B02-S0012-R05",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.33375,
+                  "bottom": 0.36562
+                },
+                "right": {
+                  "top": 0.33125,
+                  "bottom": 0.36438
+                }
+              }
+            }
+          ],
+          "verification": "scan_checked"
+        }
+      ],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "low",
+      "uncertainty_notes": "Unit and certification markings do not establish the operating field.",
+      "related_entry_ids": [
+        "B02-S0010-R01",
+        "B02-S0010-R02",
+        "B02-S0010-R03",
+        "B02-S0010-R04",
+        "B02-S0010-R05",
+        "B02-S0011-R01",
+        "B02-S0012-R01",
+        "B02-S0012-R02",
+        "B02-S0012-R03",
+        "B02-S0012-R04",
+        "B02-S0012-R05"
+      ],
+      "location_role": "unnamed_field",
+      "coordinate_source": null,
+      "normalization_sources": []
+    },
+    {
+      "id": "JSL-oak-grove-jacksonville-cherry-point",
+      "book_id": "B02",
+      "date_start": "1946-01-10",
+      "date_end": "1946-01-10",
+      "date_precision": "day",
+      "location_as_written": "Oak Grove to Jacksonville\nJacksonville to Cherry Pt.",
+      "location_name": null,
+      "location_type": "route_stop",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Two January 10 rows record the legs through Jacksonville to Cherry Point.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0013",
+        "scans": [
+          {
+            "asset_id": "B02-P0026",
+            "filename": "IMG_8315.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8315.HEIC"
+          },
+          {
+            "asset_id": "B02-P0027",
+            "filename": "IMG_8316.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8316.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 4,
+            "entry_id": "B02-S0013-R04",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.34687,
+                "bottom": 0.37812
+              },
+              "right": {
+                "top": 0.30375,
+                "bottom": 0.33687
+              }
+            }
+          },
+          {
+            "row_number": 5,
+            "entry_id": "B02-S0013-R05",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.37812,
+                "bottom": 0.41063
+              },
+              "right": {
+                "top": 0.33687,
+                "bottom": 0.37
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "high",
+      "uncertainty_notes": "Jacksonville is resolved at city level by the neighboring North Carolina endpoints. The Jacksonville airfield is unspecified.",
+      "related_entry_ids": [
+        "B02-S0013-R04",
+        "B02-S0013-R05"
+      ],
+      "location_role": "flight_route",
+      "coordinate_source": null,
+      "normalization_sources": [],
+      "route_stops": [
+        {
+          "location_as_written": "Oak Grove",
+          "location_name": "Oak Grove airfield, North Carolina",
+          "latitude": 35.0335,
+          "longitude": -77.2497,
+          "coordinate_source": "https://skyvector.com/airport/13NC/Oak-Grove-Mcolf-Airport"
+        },
+        {
+          "location_as_written": "Jacksonville",
+          "location_name": "Jacksonville, North Carolina",
+          "latitude": 34.7541,
+          "longitude": -77.4302,
+          "coordinate_source": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/987502",
+          "coordinate_reference": "City or town reference point"
+        },
+        {
+          "location_as_written": "Cherry Pt.",
+          "location_name": "Cherry Point, North Carolina",
+          "latitude": 34.9032,
+          "longitude": -76.8808,
+          "coordinate_source": "https://www.airnav.com/airport/NKT",
+          "coordinate_reference": "Modern airfield reference point"
+        }
+      ]
+    },
+    {
+      "id": "JSL-oak-grove-january-operating-point",
+      "book_id": "B02",
+      "date_start": "1946-01-10",
+      "date_end": "1946-01-19",
+      "date_precision": "range",
+      "location_as_written": "Oak Grove",
+      "location_name": "Oak Grove airfield, North Carolina",
+      "location_type": "airfield",
+      "claim_type": "likely",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Repeated departures and a return make Oak Grove a likely operating point for these January entries.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0013",
+        "scans": [
+          {
+            "asset_id": "B02-P0026",
+            "filename": "IMG_8315.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8315.HEIC"
+          },
+          {
+            "asset_id": "B02-P0027",
+            "filename": "IMG_8316.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8316.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 4,
+            "entry_id": "B02-S0013-R04",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.34687,
+                "bottom": 0.37812
+              },
+              "right": {
+                "top": 0.30375,
+                "bottom": 0.33687
+              }
+            }
+          },
+          {
+            "row_number": 8,
+            "entry_id": "B02-S0013-R08",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.475,
+                "bottom": 0.5075
+              },
+              "right": {
+                "top": 0.43625,
+                "bottom": 0.47063
+              }
+            }
+          },
+          {
+            "row_number": 9,
+            "entry_id": "B02-S0013-R09",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.5075,
+                "bottom": 0.54
+              },
+              "right": {
+                "top": 0.47063,
+                "bottom": 0.505
+              }
+            }
+          },
+          {
+            "row_number": 11,
+            "entry_id": "B02-S0013-R11",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.57312,
+                "bottom": 0.60625
+              },
+              "right": {
+                "top": 0.53938,
+                "bottom": 0.57312
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": null,
+      "latitude": 35.0335,
+      "longitude": -77.2497,
+      "confidence": "medium",
+      "uncertainty_notes": "The routes establish visits to Cherry Point and Quantico. A permanent posting is unresolved.",
+      "related_entry_ids": [
+        "B02-S0013-R04",
+        "B02-S0013-R08",
+        "B02-S0013-R09",
+        "B02-S0013-R11"
+      ],
+      "location_role": "operating_context",
+      "coordinate_source": "https://skyvector.com/airport/13NC/Oak-Grove-Mcolf-Airport",
+      "normalization_sources": [
+        "https://skyvector.com/airport/13NC/Oak-Grove-Mcolf-Airport"
+      ]
+    },
+    {
+      "id": "JSL-oak-grove-quantico-jan",
+      "book_id": "B02",
+      "date_start": "1946-01-18",
+      "date_end": "1946-01-19",
+      "date_precision": "range",
+      "location_as_written": "Oak Grove - Quantico\nQuantico - Oak Grove",
+      "location_name": null,
+      "location_type": "route_stop",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Clear January 18 outbound and January 19 return rows name the two endpoints.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0013",
+        "scans": [
+          {
+            "asset_id": "B02-P0026",
+            "filename": "IMG_8315.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8315.HEIC"
+          },
+          {
+            "asset_id": "B02-P0027",
+            "filename": "IMG_8316.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8316.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 9,
+            "entry_id": "B02-S0013-R09",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.5075,
+                "bottom": 0.54
+              },
+              "right": {
+                "top": 0.47063,
+                "bottom": 0.505
+              }
+            }
+          },
+          {
+            "row_number": 11,
+            "entry_id": "B02-S0013-R11",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.57312,
+                "bottom": 0.60625
+              },
+              "right": {
+                "top": 0.53938,
+                "bottom": 0.57312
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "high",
+      "uncertainty_notes": "A January 17 row also appears to name Quantico with a qualifier and is omitted from the stop sequence.",
+      "related_entry_ids": [
+        "B02-S0013-R09",
+        "B02-S0013-R11"
+      ],
+      "location_role": "flight_route",
+      "coordinate_source": null,
+      "normalization_sources": [],
+      "route_stops": [
+        {
+          "location_as_written": "Oak Grove",
+          "location_name": "Oak Grove airfield, North Carolina",
+          "latitude": 35.0335,
+          "longitude": -77.2497,
+          "coordinate_source": "https://skyvector.com/airport/13NC/Oak-Grove-Mcolf-Airport"
+        },
+        {
+          "location_as_written": "Quantico",
+          "location_name": "Quantico, Virginia",
+          "latitude": 38.5224,
+          "longitude": -77.2901,
+          "coordinate_source": "https://tigerweb.geo.census.gov/tigerwebmain/Files/acs25/tigerweb_acs25_incplace_2020_tab20_va.html",
+          "coordinate_reference": "City or town reference point"
+        },
+        {
+          "location_as_written": "Oak Grove",
+          "location_name": "Oak Grove airfield, North Carolina",
+          "latitude": 35.0335,
+          "longitude": -77.2497,
+          "coordinate_source": "https://skyvector.com/airport/13NC/Oak-Grove-Mcolf-Airport"
+        }
+      ]
+    },
+    {
+      "id": "JSL-feb-apr-1946-field",
+      "book_id": "B02",
+      "date_start": "1946-02-21",
+      "date_end": "1946-04-09",
+      "date_precision": "range",
+      "location_as_written": null,
+      "location_name": null,
+      "location_type": "unknown",
+      "claim_type": "unknown",
+      "evidence_type": "other",
+      "evidence_summary": "February, March and April entries mostly say Local or repeat that notation without a named field.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0014",
+        "scans": [
+          {
+            "asset_id": "B02-P0028",
+            "filename": "IMG_8317.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8317.HEIC"
+          },
+          {
+            "asset_id": "B02-P0029",
+            "filename": "IMG_8318.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8318.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 1,
+            "entry_id": "B02-S0014-R01",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.175,
+                "bottom": 0.20813
+              },
+              "right": {
+                "top": 0.19125,
+                "bottom": 0.22437
+              }
+            }
+          },
+          {
+            "row_number": 6,
+            "entry_id": "B02-S0014-R06",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.3425,
+                "bottom": 0.37812
+              },
+              "right": {
+                "top": 0.3575,
+                "bottom": 0.39062
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [
+        {
+          "book_id": "B02",
+          "spread_id": "B02-S0015",
+          "scans": [
+            {
+              "asset_id": "B02-P0030",
+              "filename": "IMG_8319.HEIC",
+              "side": "left",
+              "relative_path": "Book 2/IMG_8319.HEIC"
+            },
+            {
+              "asset_id": "B02-P0031",
+              "filename": "IMG_8320.HEIC",
+              "side": "right",
+              "relative_path": "Book 2/IMG_8320.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [
+            {
+              "row_number": 1,
+              "entry_id": "B02-S0015-R01",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.16125,
+                  "bottom": 0.19375
+                },
+                "right": {
+                  "top": 0.17438,
+                  "bottom": 0.20875
+                }
+              }
+            },
+            {
+              "row_number": 18,
+              "entry_id": "B02-S0015-R18",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.7425,
+                  "bottom": 0.77938
+                },
+                "right": {
+                  "top": 0.79438,
+                  "bottom": 0.83375
+                }
+              }
+            }
+          ],
+          "verification": "scan_checked"
+        },
+        {
+          "book_id": "B02",
+          "spread_id": "B02-S0016",
+          "scans": [
+            {
+              "asset_id": "B02-P0032",
+              "filename": "IMG_8321.HEIC",
+              "side": "left",
+              "relative_path": "Book 2/IMG_8321.HEIC"
+            },
+            {
+              "asset_id": "B02-P0033",
+              "filename": "IMG_8322.HEIC",
+              "side": "right",
+              "relative_path": "Book 2/IMG_8322.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [
+            {
+              "row_number": 1,
+              "entry_id": "B02-S0016-R01",
+              "entry_review_state": "unreviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.1925,
+                  "bottom": 0.22687
+                },
+                "right": {
+                  "top": 0.1425,
+                  "bottom": 0.17688
+                }
+              }
+            },
+            {
+              "row_number": 9,
+              "entry_id": "B02-S0016-R09",
+              "entry_review_state": "unreviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.46687,
+                  "bottom": 0.50187
+                },
+                "right": {
+                  "top": 0.42,
+                  "bottom": 0.455
+                }
+              }
+            }
+          ],
+          "verification": "scan_checked"
+        }
+      ],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "low",
+      "uncertainty_notes": "January routing does not establish the location of these flights.",
+      "related_entry_ids": [
+        "B02-S0014-R01",
+        "B02-S0014-R06",
+        "B02-S0015-R01",
+        "B02-S0015-R18",
+        "B02-S0016-R01",
+        "B02-S0016-R09"
+      ],
+      "location_role": "unnamed_field",
+      "coordinate_source": null,
+      "normalization_sources": []
+    },
+    {
+      "id": "JSL-princeton-1946-local-flights",
+      "book_id": "B03",
+      "date_start": "1946-05-13",
+      "date_end": "1946-11-30",
+      "date_precision": "range",
+      "location_as_written": "Princeton / local",
+      "location_name": "Princeton, Illinois",
+      "location_type": "city",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "Twenty-five Book 3 rows record local civilian flying from Princeton over these dates.",
+      "source": {
+        "book_id": "B03",
+        "spread_id": "B03-S0004",
+        "scans": [
+          {
+            "asset_id": "B03-P0007",
+            "filename": "IMG_8436.HEIC",
+            "side": "left",
+            "relative_path": "Book 3/IMG_8436.HEIC"
+          },
+          {
+            "asset_id": "B03-P0008",
+            "filename": "IMG_8437.HEIC",
+            "side": "right",
+            "relative_path": "Book 3/IMG_8437.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 1,
+            "entry_id": "B03-S0004-R01",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.31583,
+                "bottom": 0.35784
+              },
+              "right": {
+                "top": 0.3643,
+                "bottom": 0.40549
+              }
+            }
+          },
+          {
+            "row_number": 2,
+            "entry_id": "B03-S0004-R02",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.35784,
+                "bottom": 0.39984
+              },
+              "right": {
+                "top": 0.40549,
+                "bottom": 0.4475
+              }
+            }
+          },
+          {
+            "row_number": 3,
+            "entry_id": "B03-S0004-R03",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.39984,
+                "bottom": 0.44265
+              },
+              "right": {
+                "top": 0.4475,
+                "bottom": 0.4895
+              }
+            }
+          },
+          {
+            "row_number": 4,
+            "entry_id": "B03-S0004-R04",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.44265,
+                "bottom": 0.48627
+              },
+              "right": {
+                "top": 0.4895,
+                "bottom": 0.5315
+              }
+            }
+          },
+          {
+            "row_number": 5,
+            "entry_id": "B03-S0004-R05",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.48627,
+                "bottom": 0.52989
+              },
+              "right": {
+                "top": 0.5315,
+                "bottom": 0.57512
+              }
+            }
+          },
+          {
+            "row_number": 7,
+            "entry_id": "B03-S0004-R07",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.57351,
+                "bottom": 0.61793
+              },
+              "right": {
+                "top": 0.61874,
+                "bottom": 0.66317
+              }
+            }
+          },
+          {
+            "row_number": 8,
+            "entry_id": "B03-S0004-R08",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.61793,
+                "bottom": 0.66236
+              },
+              "right": {
+                "top": 0.66317,
+                "bottom": 0.70598
+              }
+            }
+          },
+          {
+            "row_number": 9,
+            "entry_id": "B03-S0004-R09",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.66236,
+                "bottom": 0.70679
+              },
+              "right": {
+                "top": 0.70598,
+                "bottom": 0.7504
+              }
+            }
+          },
+          {
+            "row_number": 10,
+            "entry_id": "B03-S0004-R10",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.70679,
+                "bottom": 0.75121
+              },
+              "right": {
+                "top": 0.7504,
+                "bottom": 0.79402
+              }
+            }
+          },
+          {
+            "row_number": 11,
+            "entry_id": "B03-S0004-R11",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.75121,
+                "bottom": 0.79564
+              },
+              "right": {
+                "top": 0.79402,
+                "bottom": 0.83845
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [
+        {
+          "book_id": "B03",
+          "spread_id": "B03-S0005",
+          "scans": [
+            {
+              "asset_id": "B03-P0009",
+              "filename": "IMG_8438.HEIC",
+              "side": "left",
+              "relative_path": "Book 3/IMG_8438.HEIC"
+            },
+            {
+              "asset_id": "B03-P0010",
+              "filename": "IMG_8439.HEIC",
+              "side": "right",
+              "relative_path": "Book 3/IMG_8439.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [
+            {
+              "row_number": 1,
+              "entry_id": "B03-S0005-R01",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.34895,
+                  "bottom": 0.38934
+                },
+                "right": {
+                  "top": 0.29806,
+                  "bottom": 0.34006
+                }
+              }
+            },
+            {
+              "row_number": 2,
+              "entry_id": "B03-S0005-R02",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.38934,
+                  "bottom": 0.43053
+                },
+                "right": {
+                  "top": 0.34006,
+                  "bottom": 0.38288
+                }
+              }
+            },
+            {
+              "row_number": 3,
+              "entry_id": "B03-S0005-R03",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.43053,
+                  "bottom": 0.47092
+                },
+                "right": {
+                  "top": 0.38288,
+                  "bottom": 0.42569
+                }
+              }
+            },
+            {
+              "row_number": 4,
+              "entry_id": "B03-S0005-R04",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.47092,
+                  "bottom": 0.51131
+                },
+                "right": {
+                  "top": 0.42569,
+                  "bottom": 0.4685
+                }
+              }
+            },
+            {
+              "row_number": 5,
+              "entry_id": "B03-S0005-R05",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.51131,
+                  "bottom": 0.5525
+                },
+                "right": {
+                  "top": 0.4685,
+                  "bottom": 0.51212
+                }
+              }
+            },
+            {
+              "row_number": 6,
+              "entry_id": "B03-S0005-R06",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.5525,
+                  "bottom": 0.59289
+                },
+                "right": {
+                  "top": 0.51212,
+                  "bottom": 0.55574
+                }
+              }
+            },
+            {
+              "row_number": 7,
+              "entry_id": "B03-S0005-R07",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.59289,
+                  "bottom": 0.63409
+                },
+                "right": {
+                  "top": 0.55574,
+                  "bottom": 0.59935
+                }
+              }
+            },
+            {
+              "row_number": 8,
+              "entry_id": "B03-S0005-R08",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.63409,
+                  "bottom": 0.67528
+                },
+                "right": {
+                  "top": 0.59935,
+                  "bottom": 0.64297
+                }
+              }
+            },
+            {
+              "row_number": 9,
+              "entry_id": "B03-S0005-R09",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.67528,
+                  "bottom": 0.71648
+                },
+                "right": {
+                  "top": 0.64297,
+                  "bottom": 0.6874
+                }
+              }
+            },
+            {
+              "row_number": 10,
+              "entry_id": "B03-S0005-R10",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.71648,
+                  "bottom": 0.75848
+                },
+                "right": {
+                  "top": 0.6874,
+                  "bottom": 0.73102
+                }
+              }
+            },
+            {
+              "row_number": 11,
+              "entry_id": "B03-S0005-R11",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.75848,
+                  "bottom": 0.80048
+                },
+                "right": {
+                  "top": 0.73102,
+                  "bottom": 0.77544
+                }
+              }
+            }
+          ],
+          "verification": "scan_checked"
+        },
+        {
+          "book_id": "B03",
+          "spread_id": "B03-S0006",
+          "scans": [
+            {
+              "asset_id": "B03-P0011",
+              "filename": "IMG_8440.HEIC",
+              "side": "left",
+              "relative_path": "Book 3/IMG_8440.HEIC"
+            },
+            {
+              "asset_id": "B03-P0012",
+              "filename": "IMG_8442.HEIC",
+              "side": "right",
+              "relative_path": "Book 3/IMG_8442.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [
+            {
+              "row_number": 1,
+              "entry_id": "B03-S0006-R01",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.34814,
+                  "bottom": 0.38853
+                },
+                "right": {
+                  "top": 0.39015,
+                  "bottom": 0.43053
+                }
+              }
+            },
+            {
+              "row_number": 2,
+              "entry_id": "B03-S0006-R02",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.38853,
+                  "bottom": 0.42892
+                },
+                "right": {
+                  "top": 0.43053,
+                  "bottom": 0.47254
+                }
+              }
+            },
+            {
+              "row_number": 3,
+              "entry_id": "B03-S0006-R03",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.42892,
+                  "bottom": 0.4685
+                },
+                "right": {
+                  "top": 0.47254,
+                  "bottom": 0.51454
+                }
+              }
+            },
+            {
+              "row_number": 4,
+              "entry_id": "B03-S0006-R04",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.4685,
+                  "bottom": 0.50808
+                },
+                "right": {
+                  "top": 0.51454,
+                  "bottom": 0.55574
+                }
+              }
+            }
+          ],
+          "verification": "scan_checked"
+        },
+        {
+          "book_id": "B03",
+          "spread_id": "B03-S0002",
+          "scans": [
+            {
+              "asset_id": "B03-P0003",
+              "filename": "IMG_8431.HEIC",
+              "side": "left",
+              "relative_path": "Book 3/IMG_8431.HEIC"
+            },
+            {
+              "asset_id": "B03-P0004",
+              "filename": "IMG_8432.HEIC",
+              "side": "right",
+              "relative_path": "Book 3/IMG_8432.HEIC"
+            }
+          ],
+          "focus_scan": "IMG_8431.HEIC",
+          "row_references": [],
+          "verification": "scan_checked"
+        }
+      ],
+      "source_region": null,
+      "latitude": 41.3731,
+      "longitude": -89.4647,
+      "confidence": "high",
+      "uncertainty_notes": "Dates bracket recurring flights. The particular airfield and a continuous residence interval are unspecified.",
+      "related_entry_ids": [
+        "B03-S0004-R01",
+        "B03-S0004-R02",
+        "B03-S0004-R03",
+        "B03-S0004-R04",
+        "B03-S0004-R05",
+        "B03-S0004-R07",
+        "B03-S0004-R08",
+        "B03-S0004-R09",
+        "B03-S0004-R10",
+        "B03-S0004-R11",
+        "B03-S0005-R01",
+        "B03-S0005-R02",
+        "B03-S0005-R03",
+        "B03-S0005-R04",
+        "B03-S0005-R05",
+        "B03-S0005-R06",
+        "B03-S0005-R07",
+        "B03-S0005-R08",
+        "B03-S0005-R09",
+        "B03-S0005-R10",
+        "B03-S0005-R11",
+        "B03-S0006-R01",
+        "B03-S0006-R02",
+        "B03-S0006-R03",
+        "B03-S0006-R04"
+      ],
+      "location_role": "local_flying",
+      "coordinate_source": "https://en.wikipedia.org/wiki/Princeton%2C_Illinois",
+      "normalization_sources": [
+        "https://en.wikipedia.org/wiki/Princeton%2C_Illinois"
+      ]
+    },
+    {
+      "id": "JSL-mendota-princeton",
+      "book_id": "B03",
+      "date_start": "1946-05-21",
+      "date_end": "1946-05-21",
+      "date_precision": "day",
+      "location_as_written": "Mendota / Princeton",
+      "location_name": null,
+      "location_type": "route_stop",
+      "claim_type": "documented",
+      "evidence_type": "flight_row",
+      "evidence_summary": "The From and To columns record Mendota to Princeton.",
+      "source": {
+        "book_id": "B03",
+        "spread_id": "B03-S0004",
+        "scans": [
+          {
+            "asset_id": "B03-P0007",
+            "filename": "IMG_8436.HEIC",
+            "side": "left",
+            "relative_path": "Book 3/IMG_8436.HEIC"
+          },
+          {
+            "asset_id": "B03-P0008",
+            "filename": "IMG_8437.HEIC",
+            "side": "right",
+            "relative_path": "Book 3/IMG_8437.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 6,
+            "entry_id": "B03-S0004-R06",
+            "entry_review_state": "fully_reviewed",
+            "source_region": {
+              "left": {
+                "top": 0.52989,
+                "bottom": 0.57351
+              },
+              "right": {
+                "top": 0.57512,
+                "bottom": 0.61874
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [],
+      "source_region": {
+        "left": {
+          "top": 0.52989,
+          "bottom": 0.57351
+        },
+        "right": {
+          "top": 0.57512,
+          "bottom": 0.61874
+        }
+      },
+      "latitude": null,
+      "longitude": null,
+      "confidence": "high",
+      "uncertainty_notes": "The source specifies towns without naming their airfields.",
+      "related_entry_ids": [
+        "B03-S0004-R06"
+      ],
+      "location_role": "flight_route",
+      "coordinate_source": null,
+      "normalization_sources": [],
+      "route_stops": [
+        {
+          "location_as_written": "Mendota",
+          "location_name": "Mendota, Illinois",
+          "latitude": 41.5473,
+          "longitude": -89.1176,
+          "coordinate_source": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/413397"
+        },
+        {
+          "location_as_written": "Princeton",
+          "location_name": "Princeton, Illinois",
+          "latitude": 41.3731,
+          "longitude": -89.4647,
+          "coordinate_source": "https://en.wikipedia.org/wiki/Princeton%2C_Illinois"
+        }
+      ]
+    },
+    {
+      "id": "JSL-june-1946-book-two-field",
+      "book_id": "B02",
+      "date_start": "1946-06-04",
+      "date_end": "1946-06-05",
+      "date_precision": "range",
+      "location_as_written": null,
+      "location_name": null,
+      "location_type": "unknown",
+      "claim_type": "unknown",
+      "evidence_type": "other",
+      "evidence_summary": "The final Book 2 flight rows leave the remarks blank.",
+      "source": {
+        "book_id": "B02",
+        "spread_id": "B02-S0017",
+        "scans": [
+          {
+            "asset_id": "B02-P0034",
+            "filename": "IMG_8323.HEIC",
+            "side": "left",
+            "relative_path": "Book 2/IMG_8323.HEIC"
+          },
+          {
+            "asset_id": "B02-P0035",
+            "filename": "IMG_8324.HEIC",
+            "side": "right",
+            "relative_path": "Book 2/IMG_8324.HEIC"
+          }
+        ],
+        "focus_scan": null,
+        "row_references": [
+          {
+            "row_number": 1,
+            "entry_id": "B02-S0017-R01",
+            "entry_review_state": "unreviewed",
+            "source_region": {
+              "left": {
+                "top": 0.17875,
+                "bottom": 0.21375
+              },
+              "right": {
+                "top": 0.16562,
+                "bottom": 0.19937
+              }
+            }
+          },
+          {
+            "row_number": 2,
+            "entry_id": "B02-S0017-R02",
+            "entry_review_state": "unreviewed",
+            "source_region": {
+              "left": {
+                "top": 0.21375,
+                "bottom": 0.24875
+              },
+              "right": {
+                "top": 0.19937,
+                "bottom": 0.23375
+              }
+            }
+          },
+          {
+            "row_number": 3,
+            "entry_id": "B02-S0017-R03",
+            "entry_review_state": "unreviewed",
+            "source_region": {
+              "left": {
+                "top": 0.24875,
+                "bottom": 0.28375
+              },
+              "right": {
+                "top": 0.23375,
+                "bottom": 0.26875
+              }
+            }
+          }
+        ],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [
+        {
+          "book_id": "B03",
+          "spread_id": "B03-S0004",
+          "scans": [
+            {
+              "asset_id": "B03-P0007",
+              "filename": "IMG_8436.HEIC",
+              "side": "left",
+              "relative_path": "Book 3/IMG_8436.HEIC"
+            },
+            {
+              "asset_id": "B03-P0008",
+              "filename": "IMG_8437.HEIC",
+              "side": "right",
+              "relative_path": "Book 3/IMG_8437.HEIC"
+            }
+          ],
+          "focus_scan": null,
+          "row_references": [
+            {
+              "row_number": 1,
+              "entry_id": "B03-S0004-R01",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.31583,
+                  "bottom": 0.35784
+                },
+                "right": {
+                  "top": 0.3643,
+                  "bottom": 0.40549
+                }
+              }
+            },
+            {
+              "row_number": 11,
+              "entry_id": "B03-S0004-R11",
+              "entry_review_state": "fully_reviewed",
+              "source_region": {
+                "left": {
+                  "top": 0.75121,
+                  "bottom": 0.79564
+                },
+                "right": {
+                  "top": 0.79402,
+                  "bottom": 0.83845
+                }
+              }
+            }
+          ],
+          "verification": "scan_checked"
+        }
+      ],
+      "source_region": null,
+      "latitude": null,
+      "longitude": null,
+      "confidence": "low",
+      "uncertainty_notes": "Book 3 already records civilian flights in the same period. A precise military-to-civilian transition or field for these Book 2 entries is unresolved.",
+      "related_entry_ids": [
+        "B02-S0017-R01",
+        "B02-S0017-R02",
+        "B02-S0017-R03",
+        "B03-S0004-R01",
+        "B03-S0004-R11"
+      ],
+      "location_role": "unnamed_field",
+      "coordinate_source": null,
+      "normalization_sources": []
+    },
+    {
+      "id": "JSL-princeton-address",
+      "book_id": "B03",
+      "date_start": null,
+      "date_end": null,
+      "date_precision": "approximate",
+      "location_as_written": "Princeton, Ill.",
+      "location_name": "Princeton, Illinois",
+      "location_type": "city",
+      "claim_type": "documented",
+      "evidence_type": "other",
+      "evidence_summary": "The identification page lists Princeton as Joe’s address. The title page names a Princeton flying service.",
+      "source": {
+        "book_id": "B03",
+        "spread_id": "B03-S0002",
+        "scans": [
+          {
+            "asset_id": "B03-P0003",
+            "filename": "IMG_8431.HEIC",
+            "side": "left",
+            "relative_path": "Book 3/IMG_8431.HEIC"
+          },
+          {
+            "asset_id": "B03-P0004",
+            "filename": "IMG_8432.HEIC",
+            "side": "right",
+            "relative_path": "Book 3/IMG_8432.HEIC"
+          }
+        ],
+        "focus_scan": "IMG_8431.HEIC",
+        "row_references": [],
+        "verification": "scan_checked"
+      },
+      "supporting_sources": [
+        {
+          "book_id": "B03",
+          "spread_id": "B03-S0001",
+          "scans": [
+            {
+              "asset_id": "B03-P0001",
+              "filename": "IMG_8429.HEIC",
+              "side": "left",
+              "relative_path": "Book 3/IMG_8429.HEIC"
+            },
+            {
+              "asset_id": "B03-P0002",
+              "filename": "IMG_8430.HEIC",
+              "side": "right",
+              "relative_path": "Book 3/IMG_8430.HEIC"
+            }
+          ],
+          "focus_scan": "IMG_8430.HEIC",
+          "row_references": [],
+          "verification": "scan_checked"
+        }
+      ],
+      "source_region": null,
+      "latitude": 41.3731,
+      "longitude": -89.4647,
+      "confidence": "high",
+      "uncertainty_notes": "The address line has no date. The location wording is the city portion of the address.",
+      "related_entry_ids": [],
+      "location_role": "address",
+      "coordinate_source": "https://en.wikipedia.org/wiki/Princeton%2C_Illinois",
+      "normalization_sources": [
+        "https://en.wikipedia.org/wiki/Princeton%2C_Illinois"
+      ]
+    }
+  ],
+  "validation": {
+    "json_parses": true,
+    "record_count": 41,
+    "records_with_stable_source_references": 41,
+    "unique_scan_files": 77,
+    "scan_hashes_matching_inventory": 77,
+    "unmatched_scan_files": [],
+    "claim_type_counts": {
+      "documented": 30,
+      "unknown": 7,
+      "likely": 4
+    },
+    "confidence_counts": {
+      "high": 24,
+      "low": 7,
+      "medium": 10
+    },
+    "claim_type_by_confidence_counts": {
+      "documented": {
+        "high": 23,
+        "medium": 7
+      },
+      "likely": {
+        "high": 1,
+        "medium": 3
+      },
+      "unknown": {
+        "low": 7
+      }
+    },
+    "route_stop_counts": {
+      "total": 34,
+      "geocoded": 32,
+      "unresolved": 2
+    },
+    "all_populated_coordinates_have_sources": true
+  }
+}

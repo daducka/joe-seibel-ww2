@@ -1,0 +1,125 @@
+[
+  {
+    "id": "mindanao-davao-cleared-1945-05-04",
+    "date": "1945-05-04",
+    "region_ids": [
+      "mindanao",
+      "davao"
+    ],
+    "title": "Davao city cleared; operations continued nearby",
+    "summary": "The Army chronology reports that the 3rd Battalion, 19th Infantry, 24th Division, cleared Davao and patrolled to Santa Ana. Other units continued operations elsewhere on Mindanao.",
+    "sources": [
+      "army-chronology-1941-1945",
+      "us-navy-at-war-final-report"
+    ],
+    "geographic_precision": "city-and-island",
+    "relationship_to_joe": "Regional context; not evidence of Joe’s participation.",
+    "status": "research-draft"
+  },
+  {
+    "id": "mindanao-davao-approaches-1945-05-22",
+    "date": "1945-05-22",
+    "region_ids": [
+      "mindanao",
+      "davao",
+      "talomo-valley"
+    ],
+    "title": "Operations around the Davao approaches",
+    "summary": "The Army chronology describes 24th Division units advancing near Bunawan and across the Talomo River area, while efforts continued around Hill 550. The same entry records the 31st Division’s advance along the Sayre Highway.",
+    "sources": [
+      "army-chronology-1941-1945"
+    ],
+    "geographic_precision": "multiple-areas-on-mindanao",
+    "relationship_to_joe": "Regional context; the event covers several areas and units, not one flight location.",
+    "status": "research-draft"
+  },
+  {
+    "id": "mindanao-sayre-and-talomo-1945-05-23",
+    "date": "1945-05-23",
+    "region_ids": [
+      "mindanao",
+      "davao",
+      "talomo-valley",
+      "sayre-highway"
+    ],
+    "title": "Sayre Highway opened; fighting continued near Davao",
+    "summary": "The chronology reports the Sayre Highway open, the 19th Infantry reaching Ising and contacting Filipino guerrillas, and 21st Infantry troops taking a road junction north of the Talomo bridge.",
+    "sources": [
+      "army-chronology-1941-1945"
+    ],
+    "geographic_precision": "multiple-areas-on-mindanao",
+    "relationship_to_joe": "Regional context; does not establish Joe’s participation.",
+    "status": "research-draft"
+  },
+  {
+    "id": "mindanao-tagum-talomo-1945-05-24",
+    "date": "1945-05-24",
+    "region_ids": [
+      "mindanao",
+      "davao",
+      "tagum-river",
+      "talomo-valley"
+    ],
+    "title": "Army and Filipino guerrilla forces made contact",
+    "summary": "The 2nd Battalion, 19th Infantry, 24th Division, linked up with Filipino guerrillas near the Tagum River. The 21st and 34th Infantry continued efforts to link up while clearing the Talomo River Valley.",
+    "sources": [
+      "army-chronology-1941-1945"
+    ],
+    "geographic_precision": "multiple-areas-on-mindanao",
+    "relationship_to_joe": "Regional context; does not establish Joe’s participation.",
+    "status": "research-draft"
+  },
+  {
+    "id": "mindanao-talomo-valley-1945-05-25",
+    "date": "1945-05-25",
+    "region_ids": [
+      "mindanao",
+      "davao",
+      "talomo-valley"
+    ],
+    "title": "Talomo River Valley clearing continued",
+    "summary": "The 24th Division’s 21st and 34th Infantry Regiments continued clearing the Talomo River Valley. A hill strongpoint that had delayed the 34th Infantry was found undefended.",
+    "sources": [
+      "army-chronology-1941-1945"
+    ],
+    "geographic_precision": "area-level",
+    "relationship_to_joe": "Regional context; does not establish Joe’s participation.",
+    "status": "research-draft"
+  },
+  {
+    "id": "mindanao-pulangi-talomo-1945-05-27",
+    "date": "1945-05-27",
+    "region_ids": [
+      "mindanao",
+      "davao",
+      "talomo-valley",
+      "pulangi-river"
+    ],
+    "title": "Talomo Valley action concluded as operations shifted north",
+    "summary": "The chronology reports Filipino guerrillas and elements of the 167th Infantry establishing a bridgehead near Sanipon, while the 91st and 34th Regiments established contact and concluded the action to clear the Talomo River Valley.",
+    "sources": [
+      "army-chronology-1941-1945"
+    ],
+    "geographic_precision": "multiple-areas-on-mindanao",
+    "relationship_to_joe": "Regional context; does not establish Joe’s participation.",
+    "status": "research-draft"
+  },
+  {
+    "id": "mindanao-mandog-drive-1945-05-29",
+    "date": "1945-05-29",
+    "region_ids": [
+      "mindanao",
+      "davao",
+      "davao-plain",
+      "mandog"
+    ],
+    "title": "Drive toward Mandog began",
+    "summary": "The 19th Infantry, 24th Division, opened a westward drive on Mandog, described in the chronology as the last enemy defensive position on the north edge of the Davao Plain; aircraft supported the advance.",
+    "sources": [
+      "army-chronology-1941-1945"
+    ],
+    "geographic_precision": "Davao-Plain-area",
+    "relationship_to_joe": "Regional context only. The chronology does not identify Joe or his squadron as the aircraft support.",
+    "status": "research-draft"
+  }
+]

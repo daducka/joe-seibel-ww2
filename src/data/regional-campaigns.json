@@ -1,0 +1,23 @@
+[
+  {
+    "id": "southern-philippines-1945",
+    "name": "Southern Philippines Campaign",
+    "start_date": "1945-02-27",
+    "end_date": "1945-07-04",
+    "region_ids": [
+      "southern-philippines",
+      "mindanao",
+      "zamboanga",
+      "davao"
+    ],
+    "summary": "U.S. and Filipino forces conducted a series of operations across the southern Philippines. On Mindanao, operations included the Zamboanga landing and the advance toward Davao; organized and local resistance continued in parts of the island after Davao city was cleared.",
+    "sources": [
+      "army-campaign-streamers",
+      "southern-philippines-campaign-brochure",
+      "us-navy-at-war-final-report"
+    ],
+    "geographic_precision": "campaign-wide",
+    "relationship_to_joe": "Not established by this campaign record. Display as regional context only.",
+    "status": "research-draft"
+  }
+]
