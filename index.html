@@ -98,17 +98,6 @@
     </div>
     <div id="location-detail-content" class="location-detail-content"></div>
   </dialog>
-  <dialog id="source-dialog" aria-labelledby="source-title">
-    <div class="dialog-header">
-      <div><p class="kicker">Logbook scans</p><h2 id="source-title">Source scans</h2></div>
-      <div class="dialog-actions">
-        <button id="scan-zoom-out" type="button" aria-label="Reduce scan size">−</button>
-        <button id="scan-zoom-in" type="button" aria-label="Enlarge scans">+</button>
-        <form method="dialog"><button type="submit">Close</button></form>
-      </div>
-    </div>
-    <div class="scan-scroll"><div id="scan-pages"></div></div>
-  </dialog>
   <script>
     if (location.protocol === "file:") {
       document.getElementById("local-file-help").hidden = false;

@@ -1,3 +1,4 @@
+import { createScanViewer } from "./logbook-scans.js";
 import { describeFlightCharacter, resolveRepeatedReadings } from "./aviation-reference.js";
 
 const purposes = ["Combat", "Training", "Other flying", "Unclear"];
@@ -60,7 +61,7 @@ export function groupFlightTypes(entries, book = "") {
   return [...groups.values()].sort((a, b) => b.rows.length - a.rows.length || a.activity.localeCompare(b.activity));
 }
 
-function showRows(title, rows) {
+function showRows(title, rows, showEntryScans) {
   const dialog = byId("type-dialog");
   byId("type-dialog-title").textContent = title;
   const list = document.createElement("ul");
@@ -73,13 +74,12 @@ function showRows(title, rows) {
     reading.textContent = [written.flight_character_as_written, written.remarks_as_written].filter(Boolean).join(" · ") || "No flight character or remarks recorded";
     const reason = document.createElement("small");
     reason.textContent = basis;
-    const source = document.createElement("a");
-    const query = new URLSearchParams({ entry: entry.entry_id, source: "1" });
-    source.href = "index.html?" + query;
-    source.target = "_blank";
-    source.rel = "noopener noreferrer";
+    const source = document.createElement("button");
+    source.type = "button";
+    source.className = "type-scan-button";
     source.textContent = "View logbook row";
-    source.setAttribute("aria-label", "View highlighted logbook row " + entry.entry_id + " (opens in a new tab)");
+    source.setAttribute("aria-label", "View highlighted logbook row " + entry.entry_id);
+    source.addEventListener("click", () => showEntryScans(entry));
     const header = document.createElement("div");
     header.className = "type-source-row-header";
     header.append(heading, source);
@@ -90,7 +90,7 @@ function showRows(title, rows) {
   dialog.showModal();
 }
 
-function render(entries, book) {
+function render(entries, book, showEntryScans) {
   const groups = groupFlightTypes(entries, book);
   const table = byId("type-table");
   const body = table.tBodies[0];
@@ -121,7 +121,7 @@ function render(entries, book) {
         control.type = "button";
         control.textContent = count.length;
         control.setAttribute("aria-label", title + ", " + count.length + " log entries");
-        control.addEventListener("click", () => showRows(title, count));
+        control.addEventListener("click", () => showRows(title, count, showEntryScans));
         cell.append(control);
       } else {
         cell.textContent = "0";
@@ -134,11 +134,16 @@ function render(entries, book) {
 if (typeof document !== "undefined") {
   const selector = byId("type-book");
   try {
-    const response = await fetch(new URL("../data/flight-entries.json", import.meta.url));
+    const [response, manifest] = await Promise.all([
+      fetch(new URL("../data/flight-entries.json", import.meta.url)),
+      fetch(new URL("../assets/logbook-scans/manifest.json", import.meta.url))
+        .then(result => result.ok ? result.json() : {}).catch(() => ({}))
+    ]);
     if (!response.ok) throw Error("Flight entries could not be loaded.");
     const { entries } = await response.json();
-    render(entries, selector.value);
-    selector.addEventListener("change", () => render(entries, selector.value));
+    const { showEntryScans } = createScanViewer(manifest);
+    render(entries, selector.value, showEntryScans);
+    selector.addEventListener("change", () => render(entries, selector.value, showEntryScans));
     selector.disabled = false;
   } catch {
     byId("type-status").textContent = "Flight entries couldn’t be loaded. Open this page through the archive’s web server.";
