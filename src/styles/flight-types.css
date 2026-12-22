@@ -1,0 +1,12 @@
+.flight-types-page { max-width: 1050px; }
+.type-highlight { padding: .75rem 1rem; border-left: 3px solid var(--olive); background: var(--panel); }
+#type-table { width: 100%; min-width: 570px; border-collapse: collapse; background: var(--panel); }
+#type-table caption { text-align: left; padding: 0 0 .4rem; color: var(--muted); font-size: .85rem; }
+#type-table th, #type-table td { padding: .25rem .6rem; border-bottom: 1px solid var(--line); text-align: right; font-variant-numeric: tabular-nums; }
+#type-table th:first-child { text-align: left; }
+#type-table thead th { background: #e8eadf; padding-block: .55rem; }
+#type-table button { min-width: 2.3rem; color: #3d5a45; padding: .3rem .4rem; text-decoration: underline; text-underline-offset: .18em; }
+#type-dialog { width: min(640px, calc(100% - 22px)); }
+.type-source-rows { list-style: none; padding: 0; margin: 0; }
+.type-source-rows li { border-bottom: 1px solid var(--line); padding: .55rem 0; }
+.type-source-rows small { color: var(--muted); }

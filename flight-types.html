@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#26362e">
+  <title>Flight types · The Flight Log of Joe Seibel</title>
+  <link rel="stylesheet" href="src/styles/flight-log.css">
+  <link rel="stylesheet" href="src/styles/aircraft-hours.css">
+  <link rel="stylesheet" href="src/styles/flight-types.css">
+  <script type="module" src="src/components/flight-types.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark" aria-hidden="true">✦</div>
+    <div><div class="brand-name">The Flight Log of Joe Seibel</div><div class="kicker">A family archive</div></div>
+    <nav class="archive-nav" aria-label="Archive">
+      <a href="index.html">Flight log</a><a href="aircraft-hours.html">Aircraft hours</a><a href="flight-types.html" aria-current="page">Flight types</a>
+    </nav>
+  </header>
+  <main class="aircraft-hours flight-types-page">
+    <h1>Flights by type</h1>
+    <p id="type-highlight" class="type-highlight" hidden></p>
+    <div class="hours-summary">
+      <label for="type-book">Logbook
+        <select id="type-book" disabled>
+          <option value="">All logbooks</option>
+          <option value="B01">Book 1</option>
+          <option value="B02">Book 2</option>
+          <option value="B03">Book 3</option>
+        </select>
+      </label>
+    </div>
+    <p id="type-status" role="status">Loading reviewed flight entries…</p>
+    <div class="hours-table-wrap">
+      <table id="type-table" hidden>
+        <caption>Flight entries by activity and purpose</caption>
+        <thead><tr>
+          <th scope="col">Activity</th><th scope="col">Combat</th><th scope="col">Training</th>
+          <th scope="col">Other flying</th><th scope="col">Unclear</th><th scope="col">Total</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <details class="hours-note">
+      <summary>How flights were counted</summary>
+      <p>Each reviewed logbook row counts once. Select any count to see the entries and what supported their classification. Two possibly canceled or erased rows are excluded.</p>
+      <p>Combat counts use wartime strike remarks in the Philippines and retain the log’s “ATT. STRIKE” wording. The bombing code gives the activity, while specific dive, glide, or low-level technique requires wording in the remarks. Training includes explicit instruction and practice as well as likely practice flights from the domestic training period.</p>
+    </details>
+  </main>
+  <dialog id="type-dialog" aria-labelledby="type-dialog-title">
+    <div class="dialog-header">
+      <h2 id="type-dialog-title"></h2>
+      <form method="dialog"><button type="submit" autofocus>Close</button></form>
+    </div>
+    <div id="type-dialog-content" class="location-detail-content"></div>
+  </dialog>
+</body>
+</html>
