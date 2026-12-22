@@ -838,5 +838,8 @@ if (moments.length) {
     byId("archive-range").textContent = `${first.slice(0, 4)}–${last.slice(0, 4)}`;
     byId("archive-range").hidden = false;
   }
-  render(0);
+  const requested = new URLSearchParams(window.location.search);
+  const entryIndex = moments.findIndex(moment => moment.entry?.entry_id === requested.get("entry"));
+  render(entryIndex >= 0 ? entryIndex : 0);
+  if (entryIndex >= 0 && requested.get("source") === "1") showEntryScans(moments[entryIndex].entry);
 }

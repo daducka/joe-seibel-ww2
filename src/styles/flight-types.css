@@ -10,3 +10,5 @@
 .type-source-rows { list-style: none; padding: 0; margin: 0; }
 .type-source-rows li { border-bottom: 1px solid var(--line); padding: .55rem 0; }
 .type-source-rows small { color: var(--muted); }
+.type-source-row-header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 12px; }
+.type-source-row-header a { font-size: .8rem; }

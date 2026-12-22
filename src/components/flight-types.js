@@ -73,7 +73,17 @@ function showRows(title, rows) {
     reading.textContent = [written.flight_character_as_written, written.remarks_as_written].filter(Boolean).join(" · ") || "No flight character or remarks recorded";
     const reason = document.createElement("small");
     reason.textContent = basis;
-    item.append(heading, reading, reason);
+    const source = document.createElement("a");
+    const query = new URLSearchParams({ entry: entry.entry_id, source: "1" });
+    source.href = "index.html?" + query;
+    source.target = "_blank";
+    source.rel = "noopener noreferrer";
+    source.textContent = "View logbook row";
+    source.setAttribute("aria-label", "View highlighted logbook row " + entry.entry_id + " (opens in a new tab)");
+    const header = document.createElement("div");
+    header.className = "type-source-row-header";
+    header.append(heading, source);
+    item.append(header, reading, reason);
     list.append(item);
   }
   byId("type-dialog-content").replaceChildren(list);
