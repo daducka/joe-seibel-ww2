@@ -13,14 +13,15 @@ function flightSeconds(entry, duration) {
     ? Math.round(Number(duration) * 3600) : null;
 }
 
-function aircraftName(entry, values) {
+function aircraftDetails(entry, values) {
   const field = entry.book_id === "B03" ? "aircraft_make_model_as_written" : "machine_type_as_written";
   const designation = values[field]?.trim();
-  if (entry.fields?.[field]?.state === "unresolved") return "Aircraft unidentified";
+  if (entry.fields?.[field]?.state === "unresolved") return { name: "Aircraft unidentified" };
   const model = describeAircraft(designation);
-  if (model) return model.name;
-  return designation && /[a-z]/i.test(designation) && !designation.includes("[")
+  if (model) return model;
+  const name = designation && /[a-z]/i.test(designation) && !designation.includes("[")
     ? designation.toUpperCase().replace(/\s+/g, " ") : "Aircraft unidentified";
+  return { name };
 }
 
 export function summarizeAircraftHours(entries, book = "") {
@@ -41,8 +42,8 @@ export function summarizeAircraftHours(entries, book = "") {
       skipped++;
       continue;
     }
-    const name = aircraftName(entry, values);
-    const group = groups.get(name) || { name, seconds: 0, count: 0 };
+    const { name, url } = aircraftDetails(entry, values);
+    const group = groups.get(name) || { name, url, seconds: 0, count: 0 };
     group.seconds += duration;
     group.count++;
     groups.set(name, group);
@@ -66,11 +67,21 @@ function display(entries, book) {
   const count = groups.reduce((sum, group) => sum + group.count, 0);
   status.textContent = count + " log entries counted" + (notes.length ? " · Excluded " + notes.join(" and ") : "") + ".";
   body.replaceChildren();
-  for (const { name, seconds: duration, count: flights } of groups) {
+  for (const { name, url, seconds: duration, count: flights } of groups) {
     const row = body.insertRow();
     const heading = document.createElement("th");
     heading.scope = "row";
-    heading.textContent = name;
+    if (url) {
+      const reference = document.createElement("a");
+      reference.href = url;
+      reference.target = "_blank";
+      reference.rel = "noopener noreferrer";
+      reference.textContent = name;
+      reference.setAttribute("aria-label", name + " aircraft details (opens in a new tab)");
+      heading.append(reference);
+    } else {
+      heading.textContent = name;
+    }
     row.append(heading);
     const hours = row.insertCell();
     const meter = document.createElement("span");
