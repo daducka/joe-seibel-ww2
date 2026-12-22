@@ -3,7 +3,7 @@ const areas = {
   "Contiguous United States": [-125, 24, -66, 50],
   "Southeastern United States": [-91, 28, -75, 39.5],
   Philippines: [116.8, 4.5, 127, 21.2],
-  California: [-124.5, 32.5, -114, 42.1],
+  "Livermore area, California": [-122.1, 37.45, -121.5, 38],
   "Corpus Christi area, Texas": [-97.65, 27.55, -97.1, 28],
   "Eastern North Carolina": [-79, 33.8, -75.3, 36.6],
   "Oak Grove area, North Carolina": [-77.65, 34.8, -77, 35.27],
@@ -14,7 +14,7 @@ const areas = {
 function namedArea(name) {
   if (areas[name]) return name;
   if (name.includes("Philippines")) return "Philippines";
-  if (name.includes("Livermore")) return "California";
+  if (name.includes("Livermore")) return "Livermore area, California";
   if (name.includes("Corpus Christi")) return "Corpus Christi area, Texas";
   if (name.includes("Anacostia")) return "Washington, D.C. area";
   if (name.includes("North Carolina")) return "Eastern North Carolina";
@@ -31,52 +31,120 @@ function boundsFor(points) {
 
 const hasPoint = record => Number.isFinite(record.latitude) && Number.isFinite(record.longitude);
 
-export function assessLocation(entry, day, linked, evidence, findings) {
-  const source = {book_id: entry.book_id, entry_id: entry.entry_id, spread_id: entry.spread_id,
-    row_number: entry.row_number, pages: entry.source?.pages || null};
-  const make = (name, confidence, basis, explanation, records, bounds, citations = [], researchIds = []) => ({
-    name, confidence, basis, explanation, bounds, source, evidence_ids: records.map(record => record.id), citations, research_ids: researchIds
+function inPeriod(record, day) {
+  return day && record.date_start && record.date_end && day >= record.date_start && day <= record.date_end;
+}
+
+function onSpread(record, entry) {
+  return [record.source, ...(record.supporting_sources || [])].some(reference => reference.spread_id === entry.spread_id);
+}
+
+function textKey(value) {
+  return value.toLowerCase().replace(/[^a-z0-9]/g, "");
+}
+
+function matchStop(value, stops) {
+  const key = textKey(value);
+  if (!key) return null;
+  return stops.find(stop => textKey(stop.location_as_written) === key)
+    || stops.find(stop => [stop.location_as_written, stop.location_name?.split(",")[0]].some(name => {
+      const alias = textKey(name || "");
+      return alias && Math.min(key.length, alias.length) >= 6 && (key.startsWith(alias) || alias.startsWith(key));
+    }));
+}
+
+function rowStops(written, route) {
+  if (route.route_stops.length === 1) return route.route_stops;
+  const remarks = written.remarks_as_written || "";
+  const stated = written.flight_from_as_written && written.flight_to_as_written
+    ? [written.flight_from_as_written, written.flight_to_as_written]
+    : remarks.split(/\s+(?:to|[-–—])\s+/i);
+  if (stated.length !== 2) return [];
+  return stated.map(place => {
+    const label = place.replace(/\s*\(\?\)\s*$/, "").replace(/\s*\+\s*(?:ret\.?|return)\s*$/i, "").trim();
+    return matchStop(label, route.route_stops) || { location_as_written: label };
   });
-  const route = linked.find(record => record.route_stops?.length && record.route_stops.every(hasPoint));
-  if (route) {
-    return make(route.route_stops.map(stop => stop.location_name || stop.location_as_written).join(" → "),
-      route.confidence, "Recorded stops", "The shaded area frames the recorded stops.",
-      [route], boundsFor(route.route_stops));
+}
+
+export function assessLocation(entry, day, linked, evidence, findings, written = entry.display_values || {}) {
+  const source = { book_id: entry.book_id, entry_id: entry.entry_id, spread_id: entry.spread_id,
+    row_number: entry.row_number, pages: entry.source?.pages || null };
+  const make = (name, confidence, basis, explanation, records, bounds, extras = {}) => ({
+    name, confidence, basis, explanation, bounds, source, evidence_ids: records.map(record => record.id),
+    citations: [], stops: [], ...extras
+  });
+  if (entry.entry_id === "B01-S0046-R03") {
+    return make("Eastern North Carolina", "low", "Likely operating area",
+      "This entry records a return trip to RW. The March 8 entry links RW to Bogue, and the March 17 entry ends at Bogue. The identity of RW remains open.",
+      [], areas["Eastern North Carolina"], { related_rows: ["B01-S0045-R14", "B01-S0046-R02"] });
   }
-  const direct = linked.find(record => record.location_name && hasPoint(record)
-    && ["local_flying", "mission_area"].includes(record.location_role));
-  if (direct) {
-    return make(direct.location_name, direct.confidence, "Linked location evidence",
-      direct.evidence_summary, [direct], boundsFor([direct]));
+
+  if (["B01-S0032-R11", "B01-S0032-R18"].includes(entry.entry_id)) {
+    const later = entry.entry_id === "B01-S0032-R11" ? "B01-S0034-R01" : "B01-S0034-R03";
+    return make("Eastern North Carolina", "low", "Likely operating area",
+      "Joe flew the same aircraft in early September, shortly before logging the Cherry Point to Bogue flight. This is a clue to the operating area for this earlier flight.",
+      [], areas["Eastern North Carolina"], { related_rows: [later, "B01-S0034-R07"] });
   }
+
   const research = findings.find(finding => finding.location && (finding.map_area || namedArea(finding.location)));
   if (research) {
     return make(research.location, research.confidence, research.basis || "Likely operating area", research.summary,
-      linked, areas[research.map_area || namedArea(research.location)], research.citations, [research.id]);
+      [], areas[research.map_area || namedArea(research.location)], { citations: research.citations, research_id: research.id });
   }
-  const context = evidence.filter(record => record.book_id === entry.book_id && record.location_name
-    && record.location_role === "operating_context" && day && record.date_start <= day && day <= record.date_end);
-  const station = context.find(record => [record.source, ...(record.supporting_sources || [])]
-    .some(reference => reference.spread_id === entry.spread_id)) || context[0];
-  const needsWideArea = linked.some(record => ["flight_route", "mission_area"].includes(record.location_role));
-  if (station && !needsWideArea) {
-    const sameSpread = [station.source, ...(station.supporting_sources || [])]
-      .some(reference => reference.spread_id === entry.spread_id);
-    const area = namedArea(station.location_name);
-    if (sameSpread && hasPoint(station)) {
-      return make(station.location_name + " area", "medium", "Likely operating area",
-        station.evidence_summary, [station], boundsFor([station]));
+
+  const route = linked.find(record => record.location_role === "flight_route" && record.route_stops?.length);
+  if (route) {
+    const stops = rowStops(written, route);
+    if (stops.length) {
+      const points = stops.filter(hasPoint);
+      const unknown = points.length !== stops.length;
+      const area = entry.book_id === "B02" && day >= "1945-05-22" && day <= "1945-08-12"
+        ? "Philippines" : points.some(point => point.location_name?.includes("North Carolina"))
+          ? "Southeastern United States" : "Contiguous United States";
+      const bounds = unknown ? areas[area] : boundsFor(points);
+      const name = stops.map(stop => stop.location_name || stop.location_as_written).join(" → ");
+      return make(name, unknown ? "low" : route.confidence, stops.length > 1 ? "Recorded endpoints" : "Recorded destination",
+        unknown ? "The log names these places. The map covers a broader area because a stop has no verified coordinates."
+          : "The bounds frame the places recorded on this row.", [route], bounds,
+        { stops, unresolvedStops: unknown });
     }
-    if (area) return make(area, "low", "Operating-period context", station.evidence_summary, [station], areas[area]);
   }
+
+  const local = linked.find(record => record.location_role === "local_flying" && record.location_name && hasPoint(record));
+  if (local) return make(local.location_name, local.confidence, "Recorded local flying", local.evidence_summary,
+    [local], boundsFor([local]));
+
+  const mission = linked.find(record => record.location_role === "mission_area" && record.location_name);
+  if (mission) {
+    const area = namedArea(mission.location_name);
+    if (hasPoint(mission) || area) return make(mission.location_name, mission.confidence, "Recorded mission area",
+      mission.evidence_summary + (hasPoint(mission) ? "" : " The map shows the wider country because the mission area has no verified bounds."),
+      [mission], hasPoint(mission) ? boundsFor([mission]) : areas[area]);
+  }
+
+  const stations = evidence.filter(record => record.book_id === entry.book_id && record.location_name
+    && record.location_role === "operating_context" && inPeriod(record, day));
+  stations.sort((a, b) => Number(onSpread(b, entry)) - Number(onSpread(a, entry))
+    || b.date_start.localeCompare(a.date_start));
+  const station = stations[0];
+  if (station) {
+    const area = namedArea(station.location_name);
+    const description = station.id === "JSL-bogue-operating-pattern"
+      ? "Bogue is the recurring operating point in this period. This row leaves the individual flight location open."
+      : "The dated station evidence supports the operating area for this flight.";
+    if (hasPoint(station)) {
+      return make(station.location_name + " area", onSpread(station, entry) ? "medium" : "low",
+        "Likely operating area", description, [station], boundsFor([station]));
+    }
+    if (area) return make(area, "low", "Likely operating area", description, [station], areas[area]);
+  }
+
   const philippines = entry.book_id === "B02" && day >= "1945-05-22" && day <= "1945-08-12";
   const area = philippines ? "Philippines" : "Contiguous United States";
-  const anchorIds = philippines ? ["JSL-moret-operating-pattern"]
-    : ({ B01: ["JSL-deland-certifications", "JSL-cherry-point-bogue-sept"],
-      B02: ["JSL-princeton-1945-cover-note", "JSL-oak-grove-jacksonville-cherry-point"],
-      B03: ["JSL-princeton-1946-local-flights"] })[entry.book_id] || [];
-  const anchors = evidence.filter(record => anchorIds.includes(record.id));
-  return make(area, "low", "Broad geographic estimate",
-    "The logbook and associated location evidence support this broad area. The specific field or flight location remains open.",
-    [...new Set([...linked, ...context, ...anchors])], areas[area]);
+  const dated = linked.filter(record => record.location_role !== "gap");
+  const clue = findings.find(finding => !finding.location);
+  return make(area, "low", "Broad estimate",
+    clue?.summary || (philippines ? "The row falls within the Philippine logbook period."
+      : "The domestic logbook sequence supports this broad location. The row leaves the airfield open."),
+    dated, areas[area], { citations: clue?.citations || [] });
 }

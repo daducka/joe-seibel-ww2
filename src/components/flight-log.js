@@ -108,7 +108,14 @@ function flightCharacterDetail(entry) {
 function flightSection(entry) {
   const wrapper = section("Flight details");
   const written = { ...entry.display_values, ...displayReadings.get(entry.entry_id) };
+  const location = entry.location_assessment;
+  const locationLine = node("span", null, "flight-location-line");
+  locationLine.append(node("span", location.name),
+    node("small", location.confidence + " confidence", "muted"),
+    button("Details", () => showLocationDetails(entry), "location-details-button"));
+  locationLine.lastElementChild.setAttribute("aria-label", "Location details");
   const fields = [
+    ["Location", locationLine],
     ["Aircraft", aircraftDetail(entry)],
     ["Aircraft number", written.machine_number_as_written || written.certificate_number_as_written],
     ["Pilot", written.pilot_as_written],
@@ -140,54 +147,68 @@ function flightSection(entry) {
 }
 
 function linkedEvidence(entry) {
-  return evidence.filter((record) => record.id === entry.location_context_id || record.related_entry_ids?.includes(entry.entry_id)
-    || (record.location_role === "operating_context"
-      && record.date_start <= entryDate(entry) && entryDate(entry) <= record.date_end
-      && [record.source, ...(record.supporting_sources || [])].some((source) =>
-        source.book_id === entry.book_id && source.spread_id === entry.spread_id)));
+  const day = entryDate(entry);
+  return evidence.filter(record => {
+    if (record.book_id !== entry.book_id || record.location_role === "gap") return false;
+    if (record.related_entry_ids?.includes(entry.entry_id)) return true;
+    if (!day || !record.date_start || !record.date_end || day < record.date_start || day > record.date_end) return false;
+    return [record.source, ...(record.supporting_sources || [])].some(reference =>
+      reference.spread_id === entry.spread_id && reference.row_references?.some(row =>
+        row.entry_id ? row.entry_id === entry.entry_id : row.row_number === entry.row_number));
+  });
+}
+
+function showLocationDetails(entry) {
+  const assessment = entry.location_assessment;
+  const dialog = byId("location-dialog");
+  byId("location-title").textContent = assessment.name;
+  const body = byId("location-detail-content");
+  body.replaceChildren(node("p", assessment.basis + " · " + assessment.confidence + " confidence", "muted"),
+    node("p", assessment.explanation),
+    button("View this flight’s logbook row", () => {
+      dialog.close();
+      showEntryScans(entry);
+    }));
+  for (const id of assessment.related_rows || []) {
+    const related = entries.find(item => item.entry_id === id);
+    if (related) body.append(button("View " + displayDate(entryDate(related)) + " logbook row", () => {
+      dialog.close();
+      showEntryScans(related);
+    }));
+  }
+  for (const record of evidence.filter(item => assessment.evidence_ids.includes(item.id))) {
+    const references = scanGroups(record);
+    if (!references.length) continue;
+    const group = node("details");
+    group.append(node("summary", "Logbook evidence · " + evidenceDate(record)));
+    if (record.uncertainty_notes) group.append(node("p", record.uncertainty_notes));
+    for (const source of references) {
+      group.append(button("View " + (source.spread_id || source.book_id), () => {
+        dialog.close();
+        showEvidenceScans(source);
+      }));
+    }
+    body.append(group);
+  }
+  const citations = new Map(assessment.citations.map(citation => [citation.url, citation.title]));
+  for (const stop of assessment.stops) {
+    if (stop.coordinate_source) citations.set(stop.coordinate_source,
+      stop.coordinate_reference || (stop.location_name + " coordinate reference"));
+  }
+  for (const [url, title] of citations) {
+    const line = node("p");
+    line.append(link(title, url));
+    body.append(line);
+  }
+  dialog.showModal();
 }
 
 function scanGroups(record) {
   return [record.source, ...(record.supporting_sources || [])].filter((source) => source?.scans?.length);
 }
 
-function evidenceSection(records, entry) {
-  const assessment = entry?.location_assessment;
-  const wrapper = section("Location");
-  const findings = locationResearch.get(entry?.entry_id) || [];
-  if (assessment) {
-    const summary = node("article", null, "evidence-card");
-    summary.id = "flight-location-assessment";
-    summary.tabIndex = -1;
-    summary.append(node("h4", assessment.name),
-      node("small", assessment.basis + " · " + assessment.confidence + " confidence"),
-      node("p", assessment.explanation));
-    wrapper.append(summary);
-  }
-  if (!assessment && !records.length && !findings.length) {
-    wrapper.append(node("p", "Location unknown", "muted"));
-  }
-  for (const finding of findings) {
-    const card = node("article", null, "evidence-card");
-    card.append(
-      node("h4", finding.location || "Location unresolved"),
-      node("small", finding.location ? `${finding.basis || "Likely operating area"} · ${finding.confidence} confidence` : "Research note"),
-      node("p", finding.summary)
-    );
-    if (finding.citations.length) {
-      const references = node("details");
-      references.append(node("summary", "Research sources"));
-      const list = node("ul");
-      for (const citation of finding.citations) {
-        const item = node("li");
-        item.append(link(citation.title, citation.url));
-        list.append(item);
-      }
-      references.append(list);
-      card.append(references);
-    }
-    wrapper.append(card);
-  }
+function evidenceSection(records) {
+  const wrapper = section("Location evidence");
   for (const record of records) {
     const card = node("article", null, "evidence-card");
     card.id = `evidence-${record.id}`;
@@ -378,6 +399,7 @@ const map = byId("map");
 const markerLayer = byId("map-markers");
 let pins = [];
 let mapArea = null;
+let mapEntry = null;
 let mapZoom = 1;
 let panX = 0;
 let panY = 0;
@@ -436,9 +458,7 @@ function redrawMap() {
     const y = (-(south + north) / 2 - top) / span;
     if (x >= 0 && y >= 0 && x <= 1 && y <= 1) {
       const aircraft = button("✈", () => {
-        togglePanel(true);
-        byId("flight-location-assessment")?.focus();
-        byId("flight-location-assessment")?.scrollIntoView({ block: "nearest" });
+        showLocationDetails(mapEntry);
       }, "map-pin flight-aircraft");
       aircraft.setAttribute("aria-label", "Center of " + mapArea.name + ", " + mapArea.confidence + " confidence");
       aircraft.style.left = x * 100 + "%";
@@ -453,6 +473,10 @@ function redrawMap() {
     const name = pin.labels.join(" / ");
     const order = [...new Set(pin.order)].join("·");
     const control = button(order || "•", () => {
+      if (mapEntry) {
+        showLocationDetails(mapEntry);
+        return;
+      }
       togglePanel(true);
       byId(`evidence-${pin.record.id}`)?.focus();
       byId(`evidence-${pin.record.id}`)?.scrollIntoView({ block: "nearest" });
@@ -565,11 +589,7 @@ function render(index, day = null, location = null) {
   }
   const panel = byId("moment-content");
   panel.replaceChildren(head);
-  if (entry || moment.evidence) {
-    const supporting = entry?.location_assessment.evidence_ids || [];
-    const allRecords = [...new Set([...records, ...evidence.filter(record => supporting.includes(record.id))])];
-    panel.append(evidenceSection(allRecords, entry));
-  }
+  if (moment.evidence) panel.append(evidenceSection(records));
   if (entry) {
     if (entry.flight_record_status === "possibly_canceled") {
       panel.append(node("p", "The logbook row appears canceled or erased.", "muted"));
@@ -580,10 +600,13 @@ function render(index, day = null, location = null) {
   const context = contextSection(moment, records);
   if (context) panel.append(context);
   panel.scrollTop = 0;
-  pins = pointList(records);
+  mapEntry = entry || null;
   mapArea = entry?.location_assessment || null;
+  pins = pointList(mapArea
+    ? [{ claim_type: mapArea.confidence === "low" ? "likely" : "documented", route_stops: mapArea.stops }]
+    : records);
   const status = byId("map-status");
-  const hasMissingStops = records.some((r) => r.route_stops?.some((s) => s.latitude == null));
+  const hasMissingStops = mapArea?.unresolvedStops || (!entry && records.some((r) => r.route_stops?.some((s) => s.latitude == null)));
   status.textContent = mapArea
     ? "Airplane marks the center of the displayed area. " + (hasMissingStops ? "Some stops have no map point." : "")
     : pins.length
@@ -645,7 +668,7 @@ const entries = flights.entries || [];
 const displayReadings = resolveRepeatedReadings(entries);
 for (const entry of entries) {
   entry.location_assessment = assessLocation(entry, entryDate(entry), linkedEvidence(entry), evidence,
-    locationResearch.get(entry.entry_id) || []);
+    locationResearch.get(entry.entry_id) || [], { ...entry.display_values, ...displayReadings.get(entry.entry_id) });
 }
 const moments = [
   ...entries.map((entry) => ({ entry, date: entryDate(entry), identity: entry.entry_id })),
