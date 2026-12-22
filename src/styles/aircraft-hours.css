@@ -1,0 +1,14 @@
+.aircraft-hours { max-width: 900px; }
+.hours-summary { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem; margin: 1.15rem 0; }
+.hours-summary p { margin: 0; }
+.hours-summary strong { font: 2rem var(--serif); font-variant-numeric: lining-nums tabular-nums; }
+.hours-summary label { display: grid; gap: .3rem; color: var(--muted); }
+.hours-summary select { min-width: 9rem; padding: .45rem; background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 4px; font: inherit; }
+.hours-table-wrap { overflow: auto; }
+#hours-table { width: 100%; border-collapse: collapse; background: var(--panel); }
+#hours-table th, #hours-table td { text-align: left; border-bottom: 1px solid var(--line); padding: .65rem .8rem; }
+#hours-table thead th { background: #e8eadf; }
+#hours-table th:first-child { width: 52%; }
+#hours-table td, #hours-table thead th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
+.hours-bar { display: block; width: var(--hours-share); height: 4px; background: var(--olive); margin: 0 0 .2rem auto; border-radius: 2px; }
+.hours-note, #hours-status { color: var(--muted); font-size: .85rem; }

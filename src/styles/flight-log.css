@@ -147,3 +147,6 @@ dialog::backdrop { background: #172820b9; }
 .flight-hop { stroke: #604923; stroke-width: 3; vector-effect: non-scaling-stroke; }
 .candidate-hop { stroke: #8a642e; stroke-width: 2; stroke-dasharray: 6 5; opacity: .8; }
 .hop-stop .pin-label { display: block; }
+
+.archive-nav { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin-left: auto; font-size: .85rem; }
+.archive-nav [aria-current="page"] { color: var(--ink); font-weight: 650; text-decoration: none; }
