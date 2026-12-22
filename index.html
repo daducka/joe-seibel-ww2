@@ -33,6 +33,7 @@
           </defs>
           <image x="-180" y="-90" width="360" height="180" href="src/assets/world-land.svg"/>
           <rect x="-180" y="-90" width="360" height="180" fill="url(#grid)"/>
+          <g id="flight-map-legs" aria-hidden="true"></g>
           <rect id="flight-map-area" class="flight-map-area" visibility="hidden"/>
         </svg>
         <div id="map-markers" class="map-markers"></div>
@@ -47,7 +48,8 @@
           <div class="map-zoom" aria-label="Map controls">
             <button id="map-in" type="button" aria-label="Zoom map in">+</button>
             <button id="map-out" type="button" aria-label="Zoom map out">−</button>
-            <button id="map-reset" type="button">Fit</button>
+            <button id="map-reset" type="button" title="Fit selected flight">Fit flight</button>
+            <button id="map-world" type="button">World</button>
           </div>
           <ul class="map-legend" aria-label="Location evidence legend">
             <li><i class="documented"></i> Documented</li>

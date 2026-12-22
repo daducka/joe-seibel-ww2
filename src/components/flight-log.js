@@ -401,6 +401,8 @@ let pins = [];
 let mapArea = null;
 let mapEntry = null;
 let mapZoom = 1;
+let mapFitSpan = 180;
+const worldSpan = aspect => Math.max(375 / aspect, 190);
 let panX = 0;
 let panY = 0;
 
@@ -438,24 +440,48 @@ function redrawMap() {
   const highX = xs.length ? Math.max(...xs) : 180;
   const lowY = ys.length ? Math.min(...ys) : -85;
   const highY = ys.length ? Math.max(...ys) : 85;
-  const span = (xs.length
+  mapFitSpan = xs.length
     ? Math.max((highX - lowX) * 1.45 / aspect, (highY - lowY) * 1.75, mapArea ? 0.8 : 4)
-    : Math.max(375 / aspect, 180)) / mapZoom;
+    : worldSpan(aspect);
+  const span = mapFitSpan / mapZoom;
   const mapWidth = span * aspect;
   const left = (lowX + highX - mapWidth) / 2 + panX;
   const top = (lowY + highY - span) / 2 + panY;
   map.setAttribute("viewBox", `${left} ${top} ${mapWidth} ${span}`);
   markerLayer.replaceChildren();
   const outline = byId("flight-map-area");
-  outline.setAttribute("visibility", mapArea ? "visible" : "hidden");
+  const legs = byId("flight-map-legs");
+  legs.replaceChildren();
+  const stops = mapArea?.stops || [];
+  const candidates = mapArea?.candidates || [];
+  const isHop = stops.length > 1 && (stops.every(stop => Number.isFinite(stop.longitude)) || candidates.length);
+  outline.setAttribute("visibility", mapArea && !isHop ? "visible" : "hidden");
+  function drawLeg(from, to, uncertainty) {
+    const line = document.createElementNS(map.namespaceURI, "line");
+    for (const [key, value] of Object.entries({
+      x1: from.longitude, y1: -from.latitude, x2: to.longitude, y2: -to.latitude
+    })) line.setAttribute(key, value);
+    line.setAttribute("class", uncertainty ? "flight-hop candidate-hop" : "flight-hop");
+    legs.append(line);
+  }
+  if (isHop) {
+    if (candidates.length) {
+      for (const from of candidates) drawLeg(from, stops.at(-1), true);
+    } else {
+      for (let i = 1; i < stops.length; i++) drawLeg(stops[i - 1], stops[i], false);
+    }
+  }
   if (mapArea) {
     const [west, south, east, north] = mapArea.bounds;
     outline.setAttribute("x", west);
     outline.setAttribute("y", -north);
     outline.setAttribute("width", east - west);
     outline.setAttribute("height", north - south);
-    const x = ((west + east) / 2 - left) / mapWidth;
-    const y = (-(south + north) / 2 - top) / span;
+    const pair = isHop && !candidates.length ? stops.slice(0, 2) : [];
+    const longitude = pair.length ? (pair[0].longitude + pair[1].longitude) / 2 : (west + east) / 2;
+    const latitude = pair.length ? (pair[0].latitude + pair[1].latitude) / 2 : (south + north) / 2;
+    const x = (longitude - left) / mapWidth;
+    const y = (-latitude - top) / span;
     if (x >= 0 && y >= 0 && x <= 1 && y <= 1) {
       const aircraft = button("✈", () => {
         showLocationDetails(mapEntry);
@@ -466,13 +492,18 @@ function redrawMap() {
       markerLayer.append(aircraft);
     }
   }
-  for (const pin of pins) {
+  const candidatePins = candidates.map(stop => ({
+    lat: stop.latitude, lon: stop.longitude, labels: [stop.location_name + "?"], order: [],
+    record: { claim_type: "likely" }
+  }));
+  for (const pin of [...pins, ...candidatePins]) {
     const x = (pin.lon - left) / mapWidth;
     const y = (-pin.lat - top) / span;
     if (x < 0 || y < 0 || x > 1 || y > 1) continue;
     const name = pin.labels.join(" / ");
     const order = [...new Set(pin.order)].join("·");
-    const control = button(order || "•", () => {
+    const endpoint = mapEntry && order ? (order === "1" ? "A" : order === String(stops.length) ? "B" : order) : order;
+    const control = button(endpoint || (candidatePins.includes(pin) ? "?" : "•"), () => {
       if (mapEntry) {
         showLocationDetails(mapEntry);
         return;
@@ -480,7 +511,7 @@ function redrawMap() {
       togglePanel(true);
       byId(`evidence-${pin.record.id}`)?.focus();
       byId(`evidence-${pin.record.id}`)?.scrollIntoView({ block: "nearest" });
-    }, `map-pin ${pin.record.claim_type}`);
+    }, `map-pin ${pin.record.claim_type}${isHop ? " hop-stop" : ""}`);
     control.setAttribute("aria-label", `${name}, ${pin.record.claim_type}${order ? `, route stop ${order}` : ""}`);
     control.style.left = `${x * 100}%`;
     control.style.top = `${y * 100}%`;
@@ -489,41 +520,72 @@ function redrawMap() {
   }
 }
 
+function zoomLimits() {
+  const aspect = map.clientWidth / map.clientHeight || 1;
+  return [mapFitSpan / worldSpan(aspect), mapFitSpan / 0.08];
+}
+
 function setMapZoom(value, anchorX = 0.5, anchorY = 0.5) {
-  const zoom = Math.max(0.5, Math.min(12, value));
+  const [min, max] = zoomLimits();
+  const zoom = Math.max(min, Math.min(max, value));
   const { width, height } = map.viewBox.baseVal;
   const delta = 1 - mapZoom / zoom;
   panX += (anchorX - 0.5) * width * delta;
   panY += (anchorY - 0.5) * height * delta;
   mapZoom = zoom;
-  byId("map-in").disabled = mapZoom >= 12;
-  byId("map-out").disabled = mapZoom <= 0.5;
+  if (mapZoom === min) {
+    redrawMap();
+    const view = map.viewBox.baseVal;
+    panX -= view.x + view.width / 2;
+    panY -= view.y + view.height / 2;
+  }
+  byId("map-in").disabled = mapZoom >= max;
+  byId("map-out").disabled = mapZoom <= min;
   redrawMap();
 }
 
 function fitMap() {
   panX = panY = 0;
+  mapZoom = 1;
+  redrawMap();
   setMapZoom(1);
 }
 
-let drag;
+function showWorld() {
+  panX = panY = 0;
+  setMapZoom(zoomLimits()[0]);
+}
+
+const pointers = new Map();
+const pointerPosition = event => ({ x: event.clientX, y: event.clientY });
 map.addEventListener("pointerdown", (event) => {
-  if (event.button !== 0 || drag) return;
-  drag = { id: event.pointerId, x: event.clientX, y: event.clientY };
+  if (event.button !== 0 || pointers.size === 2) return;
+  pointers.set(event.pointerId, pointerPosition(event));
   map.setPointerCapture(event.pointerId);
   map.classList.add("dragging");
 });
 map.addEventListener("pointermove", (event) => {
-  if (drag?.id !== event.pointerId) return;
-  panX -= (event.clientX - drag.x) * map.viewBox.baseVal.width / map.clientWidth;
-  panY -= (event.clientY - drag.y) * map.viewBox.baseVal.height / map.clientHeight;
-  drag.x = event.clientX;
-  drag.y = event.clientY;
+  const previous = pointers.get(event.pointerId);
+  if (!previous) return;
+  const current = pointerPosition(event);
+  const rect = map.getBoundingClientRect();
+  pointers.set(event.pointerId, current);
+  if (pointers.size === 2) {
+    const other = [...pointers].find(([id]) => id !== event.pointerId)[1];
+    const before = Math.hypot(previous.x - other.x, previous.y - other.y);
+    const after = Math.hypot(current.x - other.x, current.y - other.y);
+    if (before > 0 && after > 0) setMapZoom(mapZoom * after / before,
+      ((current.x + other.x) / 2 - rect.left) / rect.width,
+      ((current.y + other.y) / 2 - rect.top) / rect.height);
+  }
+  const movementScale = pointers.size === 2 ? 0.5 : 1;
+  panX -= movementScale * (current.x - previous.x) * map.viewBox.baseVal.width / rect.width;
+  panY -= movementScale * (current.y - previous.y) * map.viewBox.baseVal.height / rect.height;
   redrawMap();
 });
-map.addEventListener("lostpointercapture", () => {
-  drag = null;
-  map.classList.remove("dragging");
+map.addEventListener("lostpointercapture", (event) => {
+  pointers.delete(event.pointerId);
+  if (!pointers.size) map.classList.remove("dragging");
 });
 map.parentElement.addEventListener("wheel", (event) => {
   if (event.target.closest("button, a")) return;
@@ -608,7 +670,9 @@ function render(index, day = null, location = null) {
   const status = byId("map-status");
   const hasMissingStops = mapArea?.unresolvedStops || (!entry && records.some((r) => r.route_stops?.some((s) => s.latitude == null)));
   status.textContent = mapArea
-    ? "Airplane marks the center of the displayed area. " + (hasMissingStops ? "Some stops have no map point." : "")
+    ? mapArea.candidates?.length ? "Possible Columbus departures → recorded St. Louis arrival."
+      : mapArea.stops.length > 1 && !hasMissingStops ? "A → B connects the recorded endpoints."
+      : hasMissingStops ? "A recorded stop still needs a verified map location." : ""
     : pins.length
     ? (hasMissingStops ? "Some recorded stops have no map point." : "")
     : (records.some((r) => r.claim_type === "unknown") || !records.length
@@ -749,6 +813,7 @@ byId("scan-zoom-out").onclick = () => setScanZoom(scanZoom / 1.5);
 byId("map-in").onclick = () => setMapZoom(mapZoom * 1.5);
 byId("map-out").onclick = () => setMapZoom(mapZoom / 1.5);
 byId("map-reset").onclick = fitMap;
+byId("map-world").onclick = showWorld;
 byId("panel-close").onclick = () => {
   togglePanel(false);
   byId("panel-open").focus();

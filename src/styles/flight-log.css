@@ -143,3 +143,7 @@ dialog::backdrop { background: #172820b9; }
 #location-dialog { width: min(520px, calc(100% - 22px)); }
 .location-detail-content { overflow: auto; padding: 6px 14px 14px; }
 .location-detail-content button, .location-detail-content details { margin: 4px 6px 4px 0; }
+
+.flight-hop { stroke: #604923; stroke-width: 3; vector-effect: non-scaling-stroke; }
+.candidate-hop { stroke: #8a642e; stroke-width: 2; stroke-dasharray: 6 5; opacity: .8; }
+.hop-stop .pin-label { display: block; }

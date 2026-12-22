@@ -31,6 +31,14 @@ function boundsFor(points) {
 
 const hasPoint = record => Number.isFinite(record.latitude) && Number.isFinite(record.longitude);
 
+// City reference points for wartime airfield locations named Columbus. The log gives no state.
+const columbusCandidates = [
+  { location_name: "Columbus, Ohio", latitude: 39.96, longitude: -83.0 },
+  { location_name: "Columbus, Indiana", latitude: 39.20, longitude: -85.92 },
+  { location_name: "Columbus, Mississippi", latitude: 33.50, longitude: -88.43 },
+  { location_name: "Columbus, Georgia", latitude: 32.46, longitude: -84.99 }
+];
+
 function inPeriod(record, day) {
   return day && record.date_start && record.date_end && day >= record.date_start && day <= record.date_end;
 }
@@ -97,16 +105,27 @@ export function assessLocation(entry, day, linked, evidence, findings, written =
     const stops = rowStops(written, route);
     if (stops.length) {
       const points = stops.filter(hasPoint);
+      const columbus = entry.entry_id === "B01-S0037-R01";
+      const candidates = columbus ? columbusCandidates : [];
+      const citations = columbus ? [
+        { title: "1944 Army and Navy directory of airfields", url: "https://www.airforcebase.net/uploads/directories/Dir_Aflds_19440401.pdf#page=12" },
+        { title: "October 1944 War Department listings for Ohio and Indiana", url: "https://www.govinfo.gov/content/pkg/FR-1944-10-10/pdf/FR-1944-10-10.pdf#page=17" }
+      ] : [];
       const unknown = points.length !== stops.length;
       const area = entry.book_id === "B02" && day >= "1945-05-22" && day <= "1945-08-12"
         ? "Philippines" : points.some(point => point.location_name?.includes("North Carolina"))
           ? "Southeastern United States" : "Contiguous United States";
-      const bounds = unknown ? areas[area] : boundsFor(points);
+      const bounds = candidates.length ? boundsFor([...points, ...candidates])
+        : unknown ? areas[area] : boundsFor(points);
       const name = stops.map(stop => stop.location_name || stop.location_as_written).join(" → ");
-      return make(name, unknown ? "low" : route.confidence, stops.length > 1 ? "Recorded endpoints" : "Recorded destination",
-        unknown ? "The log names these places. The map covers a broader area because a stop has no verified coordinates."
-          : "The bounds frame the places recorded on this row.", [route], bounds,
-        { stops, unresolvedStops: unknown });
+      const explicit = stops.every(stop => stop.location_as_written && !stop.location_as_written.includes("?"));
+      const confidence = explicit ? "high" : route.confidence;
+      const explanation = columbus
+        ? "The log explicitly records Columbus to St. Louis. The departure state and airfield are unspecified. Dashed lines show possible departures from cities named Columbus with wartime aviation facilities."
+        : unknown ? "The log records the named leg. A stop still needs a verified map location."
+          : "The line connects the recorded places as a visual guide.";
+      return make(name, confidence, stops.length > 1 ? "Recorded endpoints" : "Recorded destination",
+        explanation, [route], bounds, { stops, unresolvedStops: unknown, candidates, citations });
     }
   }
 
