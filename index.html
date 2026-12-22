@@ -1,104 +1,116 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#152322">
-<title>Joe Seibel · Flight Log</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap');
-:root{--ink:#182522;--muted:#77827a;--paper:#f4f1e8;--panel:#fbfaf5;--line:#deddd2;--olive:#647457;--gold:#c69b55;--red:#a94936;--shadow:0 12px 36px #1b2c2420}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;min-height:100vh}
-.topbar{height:66px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px;background:#f9f7f0}
-.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#24332d;color:#e9dfc5;font-size:17px}.brand-name{font-family:'Playfair Display',serif;font-size:18px;letter-spacing:.01em}.brand-sub{font:10px 'DM Mono',monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin-top:3px}
-.top-right{display:flex;gap:10px;align-items:center;font:11px 'DM Mono',monospace;color:#59665c}.status-dot{width:7px;height:7px;border-radius:50%;background:#81916c;display:inline-block;margin-right:7px}.icon-btn{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:50%;height:35px;width:35px;cursor:pointer}
-main{padding:24px 28px 28px;max-width:1600px;margin:auto}.eyebrow{font:10px 'DM Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--olive);margin:0 0 7px}.heading-row{display:flex;justify-content:space-between;align-items:end;margin-bottom:17px}.heading-row h1{font:500 31px 'Playfair Display',serif;margin:0;letter-spacing:-.02em}.heading-row .deck{font-size:12px;color:var(--muted);margin:7px 0 0}.period-chip{border:1px solid var(--line);border-radius:20px;padding:8px 12px;font:10px 'DM Mono',monospace;color:#536151;white-space:nowrap}
-.workspace{height:min(67vh,650px);min-height:450px;display:flex;position:relative;border:1px solid #d1d0c5;border-radius:8px;overflow:hidden;background:#dbe4dc;box-shadow:var(--shadow)}
-.map-wrap{flex:1;position:relative;min-width:0;overflow:hidden;background:#dbe5df}.map-svg{position:absolute;width:100%;height:100%;inset:0}.map-water{fill:#dbe5df}.land{fill:#e9e7d9;stroke:#b9c4b7;stroke-width:1.3}.land-alt{fill:#e3e4d6;stroke:#b9c4b7;stroke-width:1.2}.border{fill:none;stroke:#c5cbbd;stroke-width:.9;stroke-dasharray:4 3}.river{fill:none;stroke:#b7d0d0;stroke-width:2}.gridline{stroke:#cdd5cc;stroke-width:.5;opacity:.7}.map-label{font:11px 'DM Mono',monospace;fill:#66766d;letter-spacing:.04em}.map-label.small{font-size:9px;fill:#8a958b}.water-label{font:italic 15px 'Playfair Display',serif;fill:#8ca8a7;letter-spacing:.12em}.location{font:11px 'DM Sans',sans-serif;font-weight:600;fill:#435148}
-.map-toolbar{position:absolute;top:17px;left:18px;display:flex;gap:8px}.map-pill{background:#fbfaf0e8;border:1px solid #cdd2c9;border-radius:4px;padding:8px 11px;color:#405046;font:10px 'DM Mono',monospace;box-shadow:0 2px 8px #31463812}
-.map-zoom{position:absolute;left:18px;bottom:20px;display:grid;gap:5px}.map-zoom button{height:32px;width:32px;background:#fbfaf0ed;border:1px solid #cdd2c9;border-radius:4px;font-size:17px;color:#435148;cursor:pointer}
-.map-credit{position:absolute;right:9px;bottom:7px;font:9px 'DM Mono',monospace;color:#77847a;background:#f7f6ecb0;padding:3px 5px}
-.map-legend{position:absolute;left:63px;bottom:22px;background:#fbfaf0e8;border:1px solid #cdd2c9;border-radius:4px;padding:9px 12px;font-size:10px;color:#566158;display:flex;gap:14px}.legend-item{display:flex;align-items:center;gap:6px}.legend-line{height:2px;width:19px;background:var(--olive)}.legend-dot{height:8px;width:8px;border-radius:50%;background:var(--gold);border:1px solid white}
-.plane-marker{position:absolute;left:51%;top:46%;z-index:2;transform:translate(-50%,-50%);transition:left .4s ease,top .4s ease}.plane-badge{width:43px;height:43px;border-radius:50%;background:#fbfaf0;border:1px solid #d4ccba;box-shadow:0 4px 14px #2d413033;display:grid;place-items:center;color:#293b33;font-size:23px;transform:rotate(-18deg)}.plane-caption{position:absolute;left:50px;top:5px;white-space:nowrap;background:#25342e;color:#fbf8ed;border-radius:3px;padding:6px 9px;font:9px 'DM Mono',monospace;letter-spacing:.04em}
-.callout{position:absolute;left:calc(51% + 31px);top:calc(46% + 33px);border:1px solid #b2b7aa;background:#f8f6eb;padding:8px 10px;border-radius:3px;font-size:10px;box-shadow:0 3px 10px #24372b19;transition:left .4s ease,top .4s ease}.callout strong{display:block;font-weight:600}.callout span{color:var(--muted);font:9px 'DM Mono',monospace;margin-top:3px;display:block}
-.detail-panel{width:350px;flex:0 0 350px;background:var(--panel);border-left:1px solid #d5d4ca;position:relative;transition:width .3s ease,flex-basis .3s ease;overflow:hidden}.detail-panel.collapsed{width:0;flex-basis:0;border:0}.detail-inner{width:350px;height:100%;overflow:auto;padding:24px 23px}.panel-toggle{position:absolute;z-index:5;top:16px;right:16px;background:#f8f6ee;border:1px solid #d4d3c8;width:30px;height:30px;border-radius:4px;cursor:pointer;color:#4d5a50}
-.detail-head{padding-right:25px;border-bottom:1px solid var(--line);padding-bottom:19px}.date-line{font:10px 'DM Mono',monospace;letter-spacing:.1em;color:var(--olive);text-transform:uppercase}.detail-head h2{font:500 25px 'Playfair Display',serif;margin:8px 0 6px}.place{font-size:12px;color:#67746a}
-.meta-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:17px 0;border-bottom:1px solid var(--line)}.meta-label{font:9px 'DM Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#8a9288;margin-bottom:5px}.meta-value{font-size:12px;color:#34433a}
-.section{padding:17px 0;border-bottom:1px solid var(--line)}.section-title{font:10px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#778276;margin-bottom:10px;display:flex;align-items:center;gap:8px}.section-title:before{content:"";width:14px;height:1px;background:var(--gold)}
-.log-quote{font:italic 15px 'Playfair Display',serif;line-height:1.55;color:#33433a;margin:0}.log-cite{font:9px 'DM Mono',monospace;color:#92978e;margin-top:10px}.sample-tag{display:inline-block;font:8px 'DM Mono',monospace;letter-spacing:.09em;text-transform:uppercase;color:#925e3a;background:#f3e9d7;padding:4px 6px;border-radius:2px;margin-top:10px}
-.event{border-left:2px solid #bbc5b6;padding:0 0 12px 12px;margin-left:3px;position:relative}.event:last-child{padding-bottom:0;border-color:transparent}.event:before{content:"";position:absolute;width:6px;height:6px;border-radius:50%;background:#87967a;left:-4px;top:4px;border:1px solid var(--panel)}.event-date{font:9px 'DM Mono',monospace;color:#8b9287}.event-text{font-size:11px;line-height:1.5;color:#465248;margin-top:3px}
-.timeline{margin-top:17px;border:1px solid #d5d4ca;background:#f9f7f0;border-radius:7px;padding:17px 20px 14px;box-shadow:0 4px 15px #1b2c2410}.timeline-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.timeline-label{font:10px 'DM Mono',monospace;letter-spacing:.13em;text-transform:uppercase;color:#677568}.current-date{font:12px 'DM Mono',monospace;color:#293b32}.slider-wrap{position:relative;padding:4px 0 13px}.slider-track{height:4px;background:#d9d9cf;border-radius:5px;position:relative}.slider-progress{height:100%;width:36%;background:#758267;border-radius:5px;transition:width .3s}.slider-input{position:absolute;inset:-8px 0 auto;width:100%;height:20px;opacity:0;cursor:pointer;margin:0;z-index:3}.slider-thumb{position:absolute;left:36%;top:50%;transform:translate(-50%,-50%);width:17px;height:17px;border-radius:50%;background:#f9f7f0;border:4px solid #65765a;box-shadow:0 1px 5px #26372b40;pointer-events:none;transition:left .3s}.timeline-dots{position:absolute;top:-3px;left:0;width:100%;display:flex;justify-content:space-between;pointer-events:none}.timeline-dots i{width:10px;height:10px;border-radius:50%;background:#b9beb0;border:2px solid #f9f7f0}.timeline-dots i.past{background:#879478}.ticks{display:flex;justify-content:space-between;font:9px 'DM Mono',monospace;color:#858c81;margin-top:5px}
-.timeline-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:8px}.transport{display:flex;gap:7px}.transport button{height:31px;width:34px;border:1px solid #d6d5ca;border-radius:4px;background:#fdfbf5;color:#445248;cursor:pointer;font-size:13px}.transport .play{width:74px;font:10px 'DM Mono',monospace;letter-spacing:.07em}.timeline-hint{font-size:10px;color:#8a9086}.collapsed-hint{position:absolute;right:0;top:55px;display:none;writing-mode:vertical-rl;background:#fbfaf5;border:1px solid #d5d4ca;border-right:0;border-radius:4px 0 0 4px;padding:12px 7px;font:9px 'DM Mono',monospace;letter-spacing:.1em;color:#62705f;cursor:pointer}.detail-panel.collapsed .collapsed-hint{display:block;right:-31px}
-@media(max-width:900px){main{padding:18px 16px}.workspace{height:62vh;min-height:400px}.detail-panel{width:310px;flex-basis:310px}.detail-inner{width:310px;padding:20px 17px}.map-label{font-size:9px}}
-@media(max-width:650px){.topbar{padding:0 15px;height:58px}.top-right .status-text{display:none}main{padding:15px 11px}.heading-row{align-items:start}.heading-row h1{font-size:26px}.heading-row .deck{max-width:240px;line-height:1.4}.period-chip{font-size:8px;padding:7px}.workspace{height:68vh;min-height:510px;display:block}.map-wrap{position:absolute;inset:0}.detail-panel{position:absolute;bottom:0;left:0;right:0;width:100%;height:46%;border:0;border-top:1px solid #d5d4ca;transition:height .3s ease}.detail-inner{width:100%;padding:16px 18px}.detail-panel.collapsed{height:0;width:100%;border:0}.detail-panel.collapsed .collapsed-hint{display:block;writing-mode:horizontal-tb;right:13px;top:-35px;border-radius:4px 4px 0 0;border-bottom:0;padding:8px 10px}.panel-toggle{top:11px;right:12px}.detail-head h2{font-size:22px}.meta-grid{padding:12px 0}.section{padding:12px 0}.map-legend{left:57px;bottom:17px;padding:8px}.map-toolbar{left:12px;top:12px}.map-zoom{left:12px;bottom:78px}.callout{font-size:9px}.timeline{padding:13px 13px 12px;margin-top:10px}.timeline-hint{display:none}.ticks{font-size:8px}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#26362e">
+  <title>Joe Seibel · Flight Log</title>
+  <link rel="stylesheet" href="src/styles/flight-log.css">
 </head>
 <body>
-<header class="topbar">
-  <div class="brand"><div class="brand-mark">✦</div><div><div class="brand-name">The Flight Log of Joe Seibel</div><div class="brand-sub">A family archive · World War II</div></div></div>
-  <div class="top-right"><span><i class="status-dot"></i><span class="status-text">ARCHIVE IN PROGRESS</span></span><button class="icon-btn" title="About this project" aria-label="About this project">i</button></div>
-</header>
-<main>
-  <div class="heading-row"><div><p class="eyebrow">Follow the flight</p><h1>One moment in Joe’s war</h1><p class="deck">Move through the dates to see where he was and what was happening around him.</p></div><div class="period-chip">EUROPEAN THEATER · 1944</div></div>
-  <section class="workspace" aria-label="Map and selected moment">
-    <div class="map-wrap">
-      <svg class="map-svg" viewBox="0 0 1000 620" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustrative map of the English Channel and Western Europe">
-        <rect class="map-water" width="1000" height="620"/>
-        <g opacity=".62"><path class="gridline" d="M0 100H1000M0 200H1000M0 300H1000M0 400H1000M0 500H1000"/><path class="gridline" d="M100 0V620M200 0V620M300 0V620M400 0V620M500 0V620M600 0V620M700 0V620M800 0V620M900 0V620"/></g>
-        <path class="land" d="M0 0H448L437 34 410 58 398 91 374 105 360 138 339 153 328 183 302 200 290 237 270 249 249 281 224 295 205 326 180 339 157 375 137 384 121 419 90 438 64 468 43 474 0 461Z"/>
-        <path class="land-alt" d="M657 620L666 574 688 548 685 522 708 491 716 455 738 434 741 407 765 385 774 355 801 338 812 305 843 287 853 254 880 232 890 198 918 174 927 134 951 106 968 65 1000 44V620Z"/>
-        <path class="land" d="M1000 0H635L620 24 600 46 590 78 570 93 563 125 541 141 527 171 499 184 482 211 453 226 440 250 412 264 394 291 374 306 360 339 339 354 325 384 301 400 290 430 268 447 252 481 225 497 213 530 194 552 188 586 162 620H1000Z"/>
-        <path class="land-alt" d="M605 0H1000V49L968 65 951 106 927 134 918 174 890 198 880 232 853 254 843 287 812 305 801 338 774 355 765 385 741 407 738 434 716 455 708 491 685 522 688 548 666 574 657 620 610 620 617 582 601 556 614 523 599 497 613 464 596 437 611 404 594 376 610 344 592 317 610 286 591 258 607 226 589 197 606 164 590 137 610 104 594 77 613 44 594 19Z"/>
-        <path class="border" d="M337 180L375 202 410 229 438 250M270 248L315 275 360 300M351 355L395 370 440 393M760 381L806 393 845 415M733 452L779 470 820 492M610 165L654 185 700 207"/>
-        <path class="river" d="M746 340C724 355 734 376 713 389S695 418 672 428"/>
-        <path class="river" d="M878 398C853 415 865 437 844 451S829 480 804 491"/>
-        <text class="water-label" x="388" y="410">ENGLISH CHANNEL</text><text class="water-label" x="553" y="531">BAY OF BISCAY</text>
-        <text class="map-label" x="116" y="187">ENGLAND</text><text class="map-label" x="753" y="145">BELGIUM</text><text class="map-label" x="870" y="340">GERMANY</text><text class="map-label" x="597" y="455">FRANCE</text><text class="map-label" x="114" y="514">WALES</text>
-        <text class="location" x="194" y="296">London</text><circle cx="186" cy="289" r="3" fill="#78866f"/>
-        <text class="location" x="520" y="295">Paris</text><circle cx="513" cy="288" r="3" fill="#78866f"/>
-        <text class="location" x="810" y="255">Brussels</text><circle cx="804" cy="248" r="3" fill="#78866f"/>
-        <text class="location" x="225" y="392">Portsmouth</text><circle cx="218" cy="385" r="3" fill="#78866f"/>
-        <text class="map-label small" x="726" y="100">NETHERLANDS</text><text class="map-label small" x="883" y="553">SWITZERLAND</text>
-      </svg>
-      <div class="map-toolbar"><span class="map-pill">✦ &nbsp; FLIGHT PATH</span><span class="map-pill">1944</span></div>
-      <div class="plane-marker" id="plane"><div class="plane-badge">✈</div><div class="plane-caption" id="planeCaption">JOE’S POSITION · DEMO</div></div>
-      <div class="callout" id="placeCallout"><strong id="placeName">English Channel</strong><span id="placeMeta">SAMPLE LOCATION</span></div>
-      <div class="map-zoom"><button aria-label="Zoom in">+</button><button aria-label="Zoom out">−</button></div>
-      <div class="map-legend"><span class="legend-item"><i class="legend-line"></i> Illustrative route</span><span class="legend-item"><i class="legend-dot"></i> Logbook moment</span></div>
-      <div class="map-credit">ILLUSTRATIVE MAP · SAMPLE DATA</div>
+  <header class="topbar">
+    <div class="brand-mark" aria-hidden="true">✦</div>
+    <div><div class="brand-name">The Flight Log of Joe Seibel</div><div class="kicker">A family archive</div></div>
+  </header>
+  <main>
+    <div class="heading-row">
+      <div><p class="kicker">Joe Seibel’s logbooks</p><h1>Explore the flight log</h1></div>
+      <p id="archive-range" class="period-chip" hidden></p>
     </div>
-    <aside class="detail-panel" id="detailPanel">
-      <button class="panel-toggle" id="panelToggle" aria-label="Collapse information panel" title="Collapse panel">›</button>
-      <button class="collapsed-hint" id="openPanel">MOMENT DETAILS +</button>
-      <div class="detail-inner">
-        <div class="detail-head"><div class="date-line" id="detailDate">JUNE 1944 · SAMPLE ENTRY 02</div><h2 id="detailTitle">Across the Channel</h2><div class="place" id="detailPlace">English Channel · approximate position</div><span class="sample-tag">Mockup content · not Joe’s record</span></div>
-        <div class="meta-grid"><div><div class="meta-label">Activity</div><div class="meta-value" id="activity">Training flight</div></div><div><div class="meta-label">Aircraft</div><div class="meta-value" id="aircraft">To be confirmed</div></div><div><div class="meta-label">Unit / base</div><div class="meta-value" id="unit">Awaiting logbook</div></div><div><div class="meta-label">Position confidence</div><div class="meta-value" id="confidence">Illustrative</div></div></div>
-        <section class="section"><div class="section-title">From Joe’s logbook</div><blockquote class="log-quote" id="quote">“Sample text will appear here once the page is transcribed and checked.”</blockquote><div class="log-cite" id="citation">LOGBOOK PAGE · NOT YET SCANNED</div></section>
-        <section class="section"><div class="section-title">Around this date</div><div id="events"><div class="event"><div class="event-date">CONTEXT TO BE RESEARCHED</div><div class="event-text">Historical notes will be added with sources after Joe’s dates and locations are established.</div></div></div></section>
+    <p id="local-file-help" hidden>
+      Open the site through a local server to load the logbook data.
+      Run <code>python3 -m http.server --bind 127.0.0.1 8000</code>
+      in the repository folder, then open <a href="http://127.0.0.1:8000/">the flight log</a>.
+    </p>
+    <p id="data-status" role="status">Loading logbook data…</p>
+    <section class="workspace" aria-label="Map and selected moment">
+      <div class="map-wrap" role="region" aria-label="Map of location evidence">
+        <svg id="map" tabindex="0" role="img" aria-label="Map. Arrow keys pan, plus and minus zoom." preserveAspectRatio="none">
+          <defs>
+            <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+              <path d="M0 10V0H10" fill="none" stroke="#8fa597" stroke-opacity=".43" stroke-width="1" vector-effect="non-scaling-stroke"/>
+            </pattern>
+          </defs>
+          <image x="-180" y="-90" width="360" height="180" href="src/assets/world-land.svg"/>
+          <rect x="-180" y="-90" width="360" height="180" fill="url(#grid)"/>
+          <rect id="flight-map-area" class="flight-map-area" visibility="hidden"/>
+        </svg>
+        <div id="map-markers" class="map-markers"></div>
+        <div class="map-toolbar">
+          <select id="evidence-select" aria-label="Browse location evidence" hidden>
+            <option value="">Location evidence</option>
+          </select>
+          <button id="panel-open" type="button" aria-controls="moment-panel" aria-expanded="false" hidden>Show moment</button>
+        </div>
+        <p id="map-status" class="map-status"></p>
+        <div class="map-footer">
+          <div class="map-zoom" aria-label="Map controls">
+            <button id="map-in" type="button" aria-label="Zoom map in">+</button>
+            <button id="map-out" type="button" aria-label="Zoom map out">−</button>
+            <button id="map-reset" type="button">Fit</button>
+          </div>
+          <ul class="map-legend" aria-label="Location evidence legend">
+            <li><i class="documented"></i> Documented</li>
+            <li><i class="likely"></i> Likely</li>
+            <li><i class="unknown"></i> Unknown · no pin</li>
+          </ul>
+          <a class="map-credit" href="https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/">Natural Earth</a>
+        </div>
       </div>
-    </aside>
-  </section>
-  <section class="timeline" aria-label="Timeline controls">
-    <div class="timeline-top"><div class="timeline-label">Timeline <span style="color:#a0a397">/</span> European theater</div><div class="current-date" id="timelineDate">06 JUN 1944</div></div>
-    <div class="slider-wrap"><div class="slider-track"><div class="slider-progress" id="progress"></div><div class="slider-thumb" id="thumb"></div></div><input class="slider-input" id="timeline" type="range" min="0" max="4" value="1" step="1" aria-label="Choose a moment on the timeline"><div class="timeline-dots" id="dots"><i></i><i class="past"></i><i></i><i></i><i></i></div></div>
-    <div class="ticks"><span>1943</span><span>JAN 1944</span><span>JUN 1944</span><span>DEC 1944</span><span>1945</span></div>
-    <div class="timeline-bottom"><div class="transport"><button id="prev" aria-label="Previous moment">‹</button><button class="play" id="play">▶ &nbsp; PLAY</button><button id="next" aria-label="Next moment">›</button></div><div class="timeline-hint">Drag the marker or use ← → keys to explore</div><div class="timeline-hint">5 illustrative moments</div></div>
-  </section>
-</main>
-<script>
-const moments=[
-{date:"18 MAR 1943",dateLabel:"MARCH 1943 · SAMPLE ENTRY 01",title:"A first entry",place:"United Kingdom · sample location",activity:"Ground training",aircraft:"To be confirmed",unit:"Awaiting logbook",confidence:"Illustrative",quote:"“Sample text will appear here once the page is transcribed and checked.”",citation:"LOGBOOK PAGE · NOT YET SCANNED",event:"Historical notes will be added with sources after Joe’s dates and locations are established.",coords:[27,57],city:"United Kingdom"},
-{date:"06 JUN 1944",dateLabel:"JUNE 1944 · SAMPLE ENTRY 02",title:"Across the Channel",place:"English Channel · approximate position",activity:"Training flight",aircraft:"To be confirmed",unit:"Awaiting logbook",confidence:"Illustrative",quote:"“Sample text will appear here once the page is transcribed and checked.”",citation:"LOGBOOK PAGE · NOT YET SCANNED",event:"Historical notes will be added with sources after Joe’s dates and locations are established.",coords:[51,46],city:"English Channel"},
-{date:"15 AUG 1944",dateLabel:"AUGUST 1944 · SAMPLE ENTRY 03",title:"A day in the air",place:"Northern France · sample location",activity:"Mission details pending",aircraft:"To be confirmed",unit:"Awaiting logbook",confidence:"Illustrative",quote:"“Sample text will appear here once the page is transcribed and checked.”",citation:"LOGBOOK PAGE · NOT YET SCANNED",event:"Historical notes will be added with sources after Joe’s dates and locations are established.",coords:[61,60],city:"Northern France"},
-{date:"02 JAN 1945",dateLabel:"JANUARY 1945 · SAMPLE ENTRY 04",title:"Winter operations",place:"Western Europe · sample location",activity:"Mission details pending",aircraft:"To be confirmed",unit:"Awaiting logbook",confidence:"Illustrative",quote:"“Sample text will appear here once the page is transcribed and checked.”",citation:"LOGBOOK PAGE · NOT YET SCANNED",event:"Historical notes will be added with sources after Joe’s dates and locations are established.",coords:[74,48],city:"Western Europe"},
-{date:"08 MAY 1945",dateLabel:"MAY 1945 · SAMPLE ENTRY 05",title:"The war in Europe ends",place:"Location to be established from logbook",activity:"Awaiting logbook",aircraft:"To be confirmed",unit:"Awaiting logbook",confidence:"Illustrative",quote:"“Sample text will appear here once the page is transcribed and checked.”",citation:"LOGBOOK PAGE · NOT YET SCANNED",event:"Context will be researched and sourced once Joe’s logbook chronology is transcribed.",coords:[83,42],city:"Location pending"}
-];
-const $=id=>document.getElementById(id), slider=$("timeline"), panel=$("detailPanel");let playTimer=null;
-function show(i){const m=moments[i];$("timelineDate").textContent=m.date;$("detailDate").textContent=m.dateLabel;$("detailTitle").textContent=m.title;$("detailPlace").textContent=m.place;$("activity").textContent=m.activity;$("aircraft").textContent=m.aircraft;$("unit").textContent=m.unit;$("confidence").textContent=m.confidence;$("quote").textContent=m.quote;$("citation").textContent=m.citation;$("events").innerHTML='<div class="event"><div class="event-date">CONTEXT TO BE RESEARCHED</div><div class="event-text">'+m.event+'</div></div>';$("placeName").textContent=m.city;$("placeMeta").textContent="SAMPLE LOCATION";$("plane").style.left=m.coords[0]+"%";$("plane").style.top=m.coords[1]+"%";$("placeCallout").style.left="calc("+m.coords[0]+"% + 31px)";$("placeCallout").style.top="calc("+m.coords[1]+"% + 33px)";const pct=(i/(moments.length-1))*100;$("progress").style.width=pct+"%";$("thumb").style.left=pct+"%";[...$("dots").children].forEach((d,j)=>d.classList.toggle("past",j<=i))}
-slider.addEventListener("input",()=>show(+slider.value));$("prev").onclick=()=>{slider.value=Math.max(0,+slider.value-1);show(+slider.value)};$("next").onclick=()=>{slider.value=Math.min(4,+slider.value+1);show(+slider.value)};document.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")$("prev").click();if(e.key==="ArrowRight")$("next").click()});
-$("play").onclick=()=>{if(playTimer){clearInterval(playTimer);playTimer=null;$("play").innerHTML="▶ &nbsp; PLAY";return}$("play").innerHTML="Ⅱ &nbsp; PAUSE";playTimer=setInterval(()=>{if(+slider.value>=4){clearInterval(playTimer);playTimer=null;$("play").innerHTML="▶ &nbsp; PLAY";return}slider.value=+slider.value+1;show(+slider.value)},1800)};
-$("panelToggle").onclick=()=>{panel.classList.add("collapsed");$("panelToggle").style.display="none"};$("openPanel").onclick=()=>{panel.classList.remove("collapsed");$("panelToggle").style.display="block"};
-show(+slider.value);
-</script>
+      <aside class="detail-panel" id="moment-panel" aria-labelledby="moment-title">
+        <button class="panel-toggle" id="panel-close" type="button" aria-label="Collapse moment panel" aria-controls="moment-panel" aria-expanded="true">›</button>
+        <div class="detail-inner" id="moment-content">
+          <h2 id="moment-title">Selected moment</h2>
+        </div>
+      </aside>
+    </section>
+    <section class="timeline" aria-label="Timeline controls">
+      <div class="timeline-top">
+        <label class="kicker" for="timeline">Timeline</label>
+        <output id="timeline-date" for="timeline"></output>
+      </div>
+      <div class="calendar-track">
+        <div id="timeline-events" class="timeline-events" aria-label="Timeline event markers"></div>
+        <input id="timeline" type="range" min="0" max="0" value="0" step="1" disabled>
+      </div>
+      <div class="timeline-key"><span>│ Flight dates</span><span>◆ Regional events</span></div>
+      <div class="ticks"><span id="start-date"></span><span id="end-date"></span></div>
+      <div class="timeline-bottom">
+        <div class="transport">
+          <button id="prev" type="button" disabled>‹ Previous</button>
+          <button id="next" type="button" disabled>Next ›</button>
+        </div>
+        <span id="timeline-position"></span>
+        <label id="event-picker" hidden>
+          <span class="kicker">Jump to</span>
+          <select id="event-select" aria-label="Choose a regional event"><option value="">Regional events</option></select>
+        </label>
+      </div>
+    </section>
+  </main>
+  <dialog id="source-dialog" aria-labelledby="source-title">
+    <div class="dialog-header">
+      <div><p class="kicker">Logbook scans</p><h2 id="source-title">Source scans</h2></div>
+      <div class="dialog-actions">
+        <button id="scan-zoom-out" type="button" aria-label="Reduce scan size">−</button>
+        <button id="scan-zoom-in" type="button" aria-label="Enlarge scans">+</button>
+        <form method="dialog"><button type="submit">Close</button></form>
+      </div>
+    </div>
+    <div class="scan-scroll"><div id="scan-pages"></div></div>
+  </dialog>
+  <script>
+    if (location.protocol === "file:") {
+      document.getElementById("local-file-help").hidden = false;
+      document.getElementById("data-status").hidden = true;
+      document.querySelector(".workspace").hidden = true;
+      document.querySelector(".timeline").hidden = true;
+    } else {
+      const module = document.createElement("script");
+      module.type = "module";
+      module.src = "src/components/flight-log.js";
+      document.head.append(module);
+    }
+  </script>
 </body>
 </html>

@@ -23,6 +23,8 @@ Each row crop uses `top` and `bottom` fractions of the height of its own full, c
 
 Date bounds bracket the documented or inferred evidence. Treat unknown bounds as unknown, and display month or approximate dates at their stated precision. A range alone establishes neither continuous presence nor dates of arrival and departure. Route stops are recorded endpoints in source order. Display them as points or as an ordered list. An exact flight path cannot be reconstructed from those endpoints. A coordinate can represent a locality or island reference point even when the airfield is unknown.
 
+The website computes an assessment for each flight using its source reference, named endpoints, geographic evidence, and research citations. The display bounds frame an approximate area. The airplane icon marks the center of that display area.
+
 ## Regional campaign context and citations
 
 `src/data/regional-campaigns.json` and `src/data/regional-events.json` are separate research-draft datasets from PR #1. Campaigns describe broad time windows and regions. Events describe dated regional activity. A date or geography match alone establishes no personal connection or participation. Joe's individual activity comes from his logbook evidence.
@@ -31,4 +33,4 @@ Date bounds bracket the documented or inferred evidence. Treat unknown bounds as
 
 ## Input snapshot
 
-The flight dataset uses the current local review database and its loaded transcription batches. A read-only database snapshot contained 206 fully reviewed entries, superseding the older saved JSON that had 18 unreviewed rows. The location dataset uses the top-level export in Joe Artifacts, including its route coordinate follow-up. Its companion report remains with the project deliverables. The historical datasets are byte-for-byte copies of the draft PR's campaign and event files, and the original source-register records are carried into the shared registry.
+The flight dataset uses the current local review database and its loaded transcription batches. The full read-only reconstruction joins 601 rows from the pilot and transcription batches with 7,694 field review decisions. Two possibly canceled or erased rows retain their source references and are labeled on the site. The location dataset uses the top-level export in Joe Artifacts, including its route coordinate follow-up. Its companion report remains with the project deliverables. The historical datasets are byte-for-byte copies of the draft PR's campaign and event files, and the original source-register records are carried into the shared registry.

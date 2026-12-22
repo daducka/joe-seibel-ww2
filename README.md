@@ -1,15 +1,21 @@
 # Joe Seibel WWII Flight Log
 
-A family archive project exploring Joe Seibel's flight records through a map, timeline, source scans, and carefully sourced historical context.
+A family archive exploring Joe Seibel’s flight records through a map, timeline, paired source scans, and sourced regional context.
 
-## Current repository state
+## Run locally
 
-- `index.html` is the initial visual mockup and contains illustrative sample content.
-- `data/` is reserved for supplemental historical context.
-- `src/` is the planned application source and web-asset area.
+From the repository root, run:
+
+```sh
+python3 -m http.server --bind 127.0.0.1 8000
+```
+
+Open [the local site](http://127.0.0.1:8000/). The site runs as static HTML, CSS, and JavaScript. The local server lets the browser load the JSON and images.
+
+Data lives in `src/data/`. See [the data model](docs/data-model.md) for review states, citations, and scan references. The offline basemap uses public-domain [Natural Earth 1:50m land polygons](https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/).
 
 ## Source scan handling
 
-Keep original scans and archive bundles outside the public website repository. Put browser-ready derivatives under `src/assets/logbook-scans/book-01/`, `book-02/`, and `book-03/`.
+Keep original scans and archive bundles outside the public website repository. Browser-ready derivatives belong in `src/assets/logbook-scans/book-01/`, `book-02/`, and `book-03/`.
 
-The committed `src/assets/logbook-scans/manifest.json` maps stable scan asset IDs to those web paths and records the original source filenames. Preserve original filenames in the manifest; use the asset ID for the derivative filename. Do not commit source archives or unconverted originals.
+The scan manifest maps stable asset IDs to local image paths and original filenames. Use the asset ID for derivative filenames and retain the original scan filename in the manifest.

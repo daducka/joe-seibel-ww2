@@ -1,0 +1,521 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "JSL-R-sept-B01-S0034-R06",
+      "title": "Likely operating area",
+      "location": "Eastern North Carolina",
+      "confidence": "medium",
+      "summary": "Aircraft 28770 and 28671 recur from late August into the early September rows. The same spread records Cherry Point to Bogue on September 9. Eastern North Carolina is a likely operating area for this block. The earlier exact field remains open.",
+      "citations": [],
+      "role": "operating_context",
+      "entry_ids": [
+        "B01-S0034-R06"
+      ],
+      "basis": "Likely operating area"
+    },
+    {
+      "id": "JSL-R-sept-B01-S0034-R05",
+      "title": "Likely operating area",
+      "location": "Eastern North Carolina",
+      "confidence": "medium",
+      "summary": "Aircraft 28770 and 28671 recur from late August into the early September rows. The same spread records Cherry Point to Bogue on September 9. Eastern North Carolina is a likely operating area for this block. The earlier exact field remains open.",
+      "citations": [],
+      "role": "operating_context",
+      "entry_ids": [
+        "B01-S0034-R05"
+      ],
+      "basis": "Likely operating area"
+    },
+    {
+      "id": "JSL-R-sept-B01-S0034-R04",
+      "title": "Likely operating area",
+      "location": "Eastern North Carolina",
+      "confidence": "medium",
+      "summary": "Aircraft 28770 and 28671 recur from late August into the early September rows. The same spread records Cherry Point to Bogue on September 9. Eastern North Carolina is a likely operating area for this block. The earlier exact field remains open.",
+      "citations": [],
+      "role": "operating_context",
+      "entry_ids": [
+        "B01-S0034-R04"
+      ],
+      "basis": "Likely operating area"
+    },
+    {
+      "id": "JSL-R-sept-B01-S0034-R03",
+      "title": "Likely operating area",
+      "location": "Eastern North Carolina",
+      "confidence": "medium",
+      "summary": "Aircraft 28770 and 28671 recur from late August into the early September rows. The same spread records Cherry Point to Bogue on September 9. Eastern North Carolina is a likely operating area for this block. The earlier exact field remains open.",
+      "citations": [],
+      "role": "operating_context",
+      "entry_ids": [
+        "B01-S0034-R03"
+      ],
+      "basis": "Likely operating area"
+    },
+    {
+      "id": "JSL-R-sept-B01-S0034-R02",
+      "title": "Likely operating area",
+      "location": "Eastern North Carolina",
+      "confidence": "medium",
+      "summary": "Aircraft 28770 and 28671 recur from late August into the early September rows. The same spread records Cherry Point to Bogue on September 9. Eastern North Carolina is a likely operating area for this block. The earlier exact field remains open.",
+      "citations": [],
+      "role": "operating_context",
+      "entry_ids": [
+        "B01-S0034-R02"
+      ],
+      "basis": "Likely operating area"
+    },
+    {
+      "id": "JSL-R-sept-B01-S0034-R01",
+      "title": "Likely operating area",
+      "location": "Eastern North Carolina",
+      "confidence": "medium",
+      "summary": "Aircraft 28770 and 28671 recur from late August into the early September rows. The same spread records Cherry Point to Bogue on September 9. Eastern North Carolina is a likely operating area for this block. The earlier exact field remains open.",
+      "citations": [],
+      "role": "operating_context",
+      "entry_ids": [
+        "B01-S0034-R01"
+      ],
+      "basis": "Likely operating area"
+    },
+    {
+      "id": "JSL-R-winston-B01-S0042-R03",
+      "title": "Recorded departure",
+      "location": "Winston-Salem, North Carolina · departure",
+      "confidence": "medium",
+      "summary": "The reviewed wording identifies Winston-Salem as the departure point. The destination remains open, so the earlier Parris Island interpretation is unverified.",
+      "citations": [],
+      "role": "flight_route",
+      "entry_ids": [
+        "B01-S0042-R03"
+      ],
+      "basis": "Recorded departure"
+    },
+    {
+      "id": "JSL-R-atlantic-B01-S0045-R02",
+      "title": "Likely expansion of ATL.",
+      "location": "Bogue Field → likely Atlantic Field → Bogue Field, North Carolina",
+      "confidence": "medium",
+      "summary": "The abbreviation ATL. occurs on separate flights from the route that spells out Atlanta. The local Bogue round trips support Atlantic Field, a wartime Cherry Point auxiliary field. This expansion is likely. The February 20 row leaves its departure field unstated.",
+      "citations": [
+        {
+          "title": "Marine Corps · History of Atlantic Field",
+          "url": "https://www.cherrypoint.marines.mil/News/Story/Article/3034077/history-of-marine-corps-outlying-landing-field-atlantic-nc/"
+        }
+      ],
+      "role": "flight_route",
+      "entry_ids": [
+        "B01-S0045-R02"
+      ],
+      "basis": "Likely expansion of ATL.",
+      "map_area": "Eastern North Carolina"
+    },
+    {
+      "id": "JSL-R-atlantic-B01-S0043-R18",
+      "title": "Likely expansion of ATL.",
+      "location": "Likely Atlantic Field, North Carolina · return recorded",
+      "confidence": "medium",
+      "summary": "The abbreviation ATL. occurs on separate flights from the route that spells out Atlanta. The local Bogue round trips support Atlantic Field, a wartime Cherry Point auxiliary field. This expansion is likely. The February 20 row leaves its departure field unstated.",
+      "citations": [
+        {
+          "title": "Marine Corps · History of Atlantic Field",
+          "url": "https://www.cherrypoint.marines.mil/News/Story/Article/3034077/history-of-marine-corps-outlying-landing-field-atlantic-nc/"
+        }
+      ],
+      "role": "flight_route",
+      "entry_ids": [
+        "B01-S0043-R18"
+      ],
+      "basis": "Likely expansion of ATL.",
+      "map_area": "Eastern North Carolina"
+    },
+    {
+      "id": "JSL-R-atlantic-B01-S0040-R02",
+      "title": "Likely expansion of ATL.",
+      "location": "Likely Atlantic Field → Bogue Field, North Carolina",
+      "confidence": "medium",
+      "summary": "The abbreviation ATL. occurs on separate flights from the route that spells out Atlanta. The local Bogue round trips support Atlantic Field, a wartime Cherry Point auxiliary field. This expansion is likely. The February 20 row leaves its departure field unstated.",
+      "citations": [
+        {
+          "title": "Marine Corps · History of Atlantic Field",
+          "url": "https://www.cherrypoint.marines.mil/News/Story/Article/3034077/history-of-marine-corps-outlying-landing-field-atlantic-nc/"
+        }
+      ],
+      "role": "flight_route",
+      "entry_ids": [
+        "B01-S0040-R02"
+      ],
+      "basis": "Likely expansion of ATL.",
+      "map_area": "Eastern North Carolina"
+    },
+    {
+      "id": "JSL-R-atlantic-B01-S0039-R20",
+      "title": "Likely expansion of ATL.",
+      "location": "Likely Atlantic Field → Bogue Field, North Carolina",
+      "confidence": "medium",
+      "summary": "The abbreviation ATL. occurs on separate flights from the route that spells out Atlanta. The local Bogue round trips support Atlantic Field, a wartime Cherry Point auxiliary field. This expansion is likely. The February 20 row leaves its departure field unstated.",
+      "citations": [
+        {
+          "title": "Marine Corps · History of Atlantic Field",
+          "url": "https://www.cherrypoint.marines.mil/News/Story/Article/3034077/history-of-marine-corps-outlying-landing-field-atlantic-nc/"
+        }
+      ],
+      "role": "flight_route",
+      "entry_ids": [
+        "B01-S0039-R20"
+      ],
+      "basis": "Likely expansion of ATL.",
+      "map_area": "Eastern North Carolina"
+    },
+    {
+      "id": "JSL-R-atlantic-B01-S0039-R19",
+      "title": "Likely expansion of ATL.",
+      "location": "Bogue Field → likely Atlantic Field, North Carolina",
+      "confidence": "medium",
+      "summary": "The abbreviation ATL. occurs on separate flights from the route that spells out Atlanta. The local Bogue round trips support Atlantic Field, a wartime Cherry Point auxiliary field. This expansion is likely. The February 20 row leaves its departure field unstated.",
+      "citations": [
+        {
+          "title": "Marine Corps · History of Atlantic Field",
+          "url": "https://www.cherrypoint.marines.mil/News/Story/Article/3034077/history-of-marine-corps-outlying-landing-field-atlantic-nc/"
+        }
+      ],
+      "role": "flight_route",
+      "entry_ids": [
+        "B01-S0039-R19"
+      ],
+      "basis": "Likely expansion of ATL.",
+      "map_area": "Eastern North Carolina"
+    },
+    {
+      "id": "JSL-R-volk-B01-S0040-R13",
+      "title": "Recorded stops · place identifications",
+      "location": "Camp Campbell, Kentucky–Tennessee → Atlanta, Georgia",
+      "confidence": "medium",
+      "summary": "The reviewed remarks name this leg. The repeated aircraft 31669 and passenger Volk link the legs across December 14–20. Army histories support Godman at Fort Knox and a wartime airfield at Camp Campbell. The Atlanta, Charlotte and Nashville entries identify cities; their airfields remain open.",
+      "citations": [
+        {
+          "title": "U.S. Army · Fort Knox historic map",
+          "url": "https://home.army.mil/knox/1915/6399/1644/Historic_Map.pdf"
+        },
+        {
+          "title": "U.S. Army · Camp Campbell in World War II",
+          "url": "https://home.army.mil/campbell/5415/5665/9605/Historic_Context_for_WWII_2006.pdf#page=58"
+        }
+      ],
+      "role": "flight_route",
+      "entry_ids": [
+        "B01-S0040-R13"
+      ],
+      "basis": "Recorded stops · place identifications",
+      "map_area": "Southeastern United States"
+    },
+    {
+      "id": "JSL-R-volk-B01-S0040-R09",
+      "title": "Recorded stops · place identifications",
+      "location": "Nashville, Tennessee → Camp Campbell, Kentucky–Tennessee",
+      "confidence": "medium",
+      "summary": "The reviewed remarks name this leg. The repeated aircraft 31669 and passenger Volk link the legs across December 14–20. Army histories support Godman at Fort Knox and a wartime airfield at Camp Campbell. The Atlanta, Charlotte and Nashville entries identify cities; their airfields remain open.",
+      "citations": [
+        {
+          "title": "U.S. Army · Fort Knox historic map",
+          "url": "https://home.army.mil/knox/1915/6399/1644/Historic_Map.pdf"
+        },
+        {
+          "title": "U.S. Army · Camp Campbell in World War II",
+          "url": "https://home.army.mil/campbell/5415/5665/9605/Historic_Context_for_WWII_2006.pdf#page=58"
+        }
+      ],
+      "role": "flight_route",
+      "entry_ids": [
+        "B01-S0040-R09"
+      ],
+      "basis": "Recorded stops · place identifications",
+      "map_area": "Southeastern United States"
+    },
+    {
+      "id": "JSL-R-volk-B01-S0040-R08",
+      "title": "Recorded stops · place identifications",
+      "location": "Godman Army Airfield, Kentucky → Nashville, Tennessee",
+      "confidence": "medium",
+      "summary": "The reviewed remarks name this leg. The repeated aircraft 31669 and passenger Volk link the legs across December 14–20. Army histories support Godman at Fort Knox and a wartime airfield at Camp Campbell. The Atlanta, Charlotte and Nashville entries identify cities; their airfields remain open.",
+      "citations": [
+        {
+          "title": "U.S. Army · Fort Knox historic map",
+          "url": "https://home.army.mil/knox/1915/6399/1644/Historic_Map.pdf"
+        },
+        {
+          "title": "U.S. Army · Camp Campbell in World War II",
+          "url": "https://home.army.mil/campbell/5415/5665/9605/Historic_Context_for_WWII_2006.pdf#page=58"
+        }
+      ],
+      "role": "flight_route",
+      "entry_ids": [
+        "B01-S0040-R08"
+      ],
+      "basis": "Recorded stops · place identifications",
+      "map_area": "Southeastern United States"
+    },
+    {
+      "id": "JSL-R-volk-B01-S0040-R07",
+      "title": "Recorded stops · place identifications",
+      "location": "Atlanta, Georgia → Godman Army Airfield, Kentucky",
+      "confidence": "medium",
+      "summary": "The reviewed remarks name this leg. The repeated aircraft 31669 and passenger Volk link the legs across December 14–20. Army histories support Godman at Fort Knox and a wartime airfield at Camp Campbell. The Atlanta, Charlotte and Nashville entries identify cities; their airfields remain open.",
+      "citations": [
+        {
+          "title": "U.S. Army · Fort Knox historic map",
+          "url": "https://home.army.mil/knox/1915/6399/1644/Historic_Map.pdf"
+        },
+        {
+          "title": "U.S. Army · Camp Campbell in World War II",
+          "url": "https://home.army.mil/campbell/5415/5665/9605/Historic_Context_for_WWII_2006.pdf#page=58"
+        }
+      ],
+      "role": "flight_route",
+      "entry_ids": [
+        "B01-S0040-R07"
+      ],
+      "basis": "Recorded stops · place identifications",
+      "map_area": "Southeastern United States"
+    },
+    {
+      "id": "JSL-R-volk-B01-S0040-R06",
+      "title": "Recorded stops · place identifications",
+      "location": "Charlotte, North Carolina → Atlanta, Georgia",
+      "confidence": "medium",
+      "summary": "The reviewed remarks name this leg. The repeated aircraft 31669 and passenger Volk link the legs across December 14–20. Army histories support Godman at Fort Knox and a wartime airfield at Camp Campbell. The Atlanta, Charlotte and Nashville entries identify cities; their airfields remain open.",
+      "citations": [
+        {
+          "title": "U.S. Army · Fort Knox historic map",
+          "url": "https://home.army.mil/knox/1915/6399/1644/Historic_Map.pdf"
+        },
+        {
+          "title": "U.S. Army · Camp Campbell in World War II",
+          "url": "https://home.army.mil/campbell/5415/5665/9605/Historic_Context_for_WWII_2006.pdf#page=58"
+        }
+      ],
+      "role": "flight_route",
+      "entry_ids": [
+        "B01-S0040-R06"
+      ],
+      "basis": "Recorded stops · place identifications",
+      "map_area": "Southeastern United States"
+    },
+    {
+      "id": "JSL-R-oak-nov",
+      "title": "November 1945 · VMSB-931 at Oak Grove",
+      "location": "Oak Grove area, North Carolina",
+      "confidence": "medium",
+      "citations": [
+        {
+          "title": "Ninth Marine Aircraft Wing unit history · Oak Grove roster",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/9th_MAW_-_19450901-19460331_-_Unit_History.pdf#page=8"
+        },
+        {
+          "title": "VMSB-231 aircraft action report · Henry W. Schwendiman",
+          "url": "https://pacific-data.sprep.org/system/files/1ea04bda-02df-48cf-86e7-b8f1ff4df289/Underwater-Archaeological-Survey-of-Wotje-Atoll.pdf#page=151"
+        }
+      ],
+      "summary": "Joe’s November log carries a VMSB-931 certification. The Ninth Marine Aircraft Wing lists that squadron at Oak Grove. The familiarization flights give no departure field.",
+      "entry_ids": [
+        "B02-S0010-R01",
+        "B02-S0010-R02",
+        "B02-S0010-R03",
+        "B02-S0010-R04",
+        "B02-S0010-R05"
+      ]
+    },
+    {
+      "id": "JSL-R-oak-dec",
+      "title": "December 1945 · Oak Grove continuity",
+      "location": "Oak Grove area, North Carolina",
+      "confidence": "medium",
+      "citations": [
+        {
+          "title": "Ninth Marine Aircraft Wing unit history · Oak Grove roster",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/9th_MAW_-_19450901-19460331_-_Unit_History.pdf#page=8"
+        },
+        {
+          "title": "VMSB-231 aircraft action report · Henry W. Schwendiman",
+          "url": "https://pacific-data.sprep.org/system/files/1ea04bda-02df-48cf-86e7-b8f1ff4df289/Underwater-Archaeological-Survey-of-Wotje-Atoll.pdf#page=151"
+        }
+      ],
+      "summary": "The December certification appears to have the same flight officer’s signature as November and January. Aircraft 83031 also appears in January, when Joe recorded flights from Oak Grove. The December flights give no departure field.",
+      "entry_ids": [
+        "B02-S0012-R01",
+        "B02-S0012-R02",
+        "B02-S0012-R03",
+        "B02-S0012-R04",
+        "B02-S0012-R05"
+      ]
+    },
+    {
+      "id": "JSL-R-oak-jan",
+      "title": "Early January 1946 · VMSB-932 at Oak Grove",
+      "location": "Oak Grove area, North Carolina",
+      "confidence": "medium",
+      "citations": [
+        {
+          "title": "Ninth Marine Aircraft Wing unit history · Oak Grove roster",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/9th_MAW_-_19450901-19460331_-_Unit_History.pdf#page=8"
+        }
+      ],
+      "summary": "Joe’s January log carries a VMSB-932 certification. The Ninth Marine Aircraft Wing lists that squadron at Oak Grove, which Joe names in later flights on the same page.",
+      "entry_ids": [
+        "B02-S0013-R01",
+        "B02-S0013-R02",
+        "B02-S0013-R03"
+      ]
+    },
+    {
+      "id": "JSL-R-mag53",
+      "title": "February–April 1946 · Cherry Point and MAG-53",
+      "location": "Cherry Point area, North Carolina",
+      "confidence": "medium",
+      "citations": [
+        {
+          "title": "Cherry Point Windsock · April 27, 1946, front page",
+          "url": "https://www.cherrypoint.marines.mil/Portals/86/Windsock/1946/19460427.pdf#page=1"
+        },
+        {
+          "title": "Ninth Marine Aircraft Wing unit history · February 6 transfer",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/9th_MAW_-_19450901-19460331_-_Unit_History.pdf#page=4"
+        },
+        {
+          "title": "Marine Corps history of VMFA-531 · postwar relocation",
+          "url": "https://www.usmcu.edu/Portals/218/A%20History%20of%20Marine%20Fighter%20Attack%20Squadron%20531%20PCN%2019000319600.pdf#page=33"
+        }
+      ],
+      "summary": "The Ninth Marine Aircraft Wing records MAG-53’s move to Cherry Point on February 6, 1946. The April 27 station newspaper names Joe with MAG-53. Together these records support the Cherry Point area for this block of local flights. The log leaves the exact airfield open.",
+      "entry_ids": [
+        "B02-S0014-R01",
+        "B02-S0014-R02",
+        "B02-S0014-R03",
+        "B02-S0014-R04",
+        "B02-S0014-R05",
+        "B02-S0014-R06",
+        "B02-S0015-R01",
+        "B02-S0015-R02",
+        "B02-S0015-R03",
+        "B02-S0015-R04",
+        "B02-S0015-R05",
+        "B02-S0015-R06",
+        "B02-S0015-R07",
+        "B02-S0015-R08",
+        "B02-S0015-R09",
+        "B02-S0015-R10",
+        "B02-S0015-R11",
+        "B02-S0015-R12",
+        "B02-S0015-R13",
+        "B02-S0015-R15",
+        "B02-S0015-R16",
+        "B02-S0015-R17",
+        "B02-S0015-R18",
+        "B02-S0016-R01",
+        "B02-S0016-R02",
+        "B02-S0016-R03",
+        "B02-S0016-R04",
+        "B02-S0016-R05",
+        "B02-S0016-R06",
+        "B02-S0016-R07",
+        "B02-S0016-R08",
+        "B02-S0016-R09"
+      ]
+    },
+    {
+      "id": "JSL-R-petkas",
+      "title": "June 21, 1944 · Petkas lead",
+      "location": null,
+      "confidence": null,
+      "citations": [
+        {
+          "title": "Houston Chronicle obituary · Nick Petkas",
+          "url": "https://www.legacy.com/us/obituaries/houstonchronicle/name/nick-petkas-obituary?id=24925688"
+        },
+        {
+          "title": "VMB-611 squadron chronology",
+          "url": "https://en.wikipedia.org/wiki/VMA-611"
+        }
+      ],
+      "summary": "Nick Petkas is a plausible match for the pilot surname and aircraft family. His obituary dates his receipt of Pacific orders to April and describes later B-25 flying with VMB-611. Neither his June assignment nor the airfield for this flight is established. Key West and Cherry Point are leads from VMB-611’s itinerary, contingent on establishing when he joined that unit.",
+      "entry_ids": [
+        "B01-S0031-R01"
+      ]
+    },
+    {
+      "id": "JSL-R-aug",
+      "title": "August–early September 1944 · Aircraft continuity",
+      "location": null,
+      "confidence": null,
+      "citations": [],
+      "summary": "Perini, Barndollar, Copeland, Patterson, McCormick, Donstad and Pero produced no dated station match. Aircraft 28770 and 28671 recur from August into early September. The September 9 row names Cherry Point and Bogue. This makes eastern North Carolina a lead for the late-August and early-September training sequence. The earlier August base and any movement before September 9 remain open.",
+      "entry_ids": [
+        "B01-S0032-R01",
+        "B01-S0032-R02",
+        "B01-S0032-R03",
+        "B01-S0032-R04",
+        "B01-S0032-R05",
+        "B01-S0032-R06",
+        "B01-S0032-R07",
+        "B01-S0032-R08",
+        "B01-S0032-R09",
+        "B01-S0032-R10",
+        "B01-S0032-R11",
+        "B01-S0032-R12",
+        "B01-S0032-R13",
+        "B01-S0032-R14",
+        "B01-S0032-R15",
+        "B01-S0032-R16",
+        "B01-S0032-R17",
+        "B01-S0032-R18",
+        "B01-S0034-R01",
+        "B01-S0034-R02",
+        "B01-S0034-R03",
+        "B01-S0034-R04",
+        "B01-S0034-R05",
+        "B01-S0034-R06"
+      ]
+    },
+    {
+      "id": "JSL-R-barvoets",
+      "title": "January 1945 · Barvoets lead",
+      "location": null,
+      "confidence": null,
+      "citations": [
+        {
+          "title": "Dartmouth Alumni Magazine · Robert Richard Barvoets",
+          "url": "https://archive.dartmouthalumnimagazine.com/article/1942/8/1/dartmouth-war-directory"
+        },
+        {
+          "title": "Dartmouth Alumni Magazine · August 1944 service update",
+          "url": "https://archive.dartmouthalumnimagazine.com/article/1944/8/1/1939"
+        }
+      ],
+      "summary": "Robert Richard Barvoets is a strong candidate for the surname in this spread. Dartmouth’s wartime reports establish that he was a Marine dive-bomber pilot and describe his earlier Pacific tour. A dated posting for January 1945 is still needed. C.P. + Ret. remains a candidate for Cherry Point, with the departure point unknown.",
+      "entry_ids": [
+        "B01-S0042-R04",
+        "B01-S0042-R05",
+        "B01-S0042-R06",
+        "B01-S0042-R07",
+        "B01-S0042-R08",
+        "B01-S0042-R09",
+        "B01-S0042-R10"
+      ]
+    },
+    {
+      "id": "JSL-R-isolated",
+      "title": "December 1945 and June 1946 · Isolated rows",
+      "location": null,
+      "confidence": null,
+      "citations": [],
+      "summary": "The December 7 N2S row has a separate certification and gives only Local. The June 4–5 SNJ rows name no field. Book 3’s civilian flying in Illinois overlaps these military entries and cannot establish the military field.",
+      "entry_ids": [
+        "B02-S0011-R01",
+        "B02-S0017-R01",
+        "B02-S0017-R02",
+        "B02-S0017-R03"
+      ]
+    }
+  ]
+}

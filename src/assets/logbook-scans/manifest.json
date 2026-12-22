@@ -104,6 +104,54 @@
       "source_sha256": "b7dae220948fc268ea4146cfef4d7a5572fcc25a33c0590692ba7d70f2d4cebb"
     },
     {
+      "asset_id": "B01-P0011",
+      "book_id": "B01",
+      "source_filename": "IMG_8342.HEIC",
+      "source_relative_path": "Book 1/IMG_8342.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0011.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1355269,
+      "source_sha256": "83fd918cbb540d5c855b650ea363b32ce529175332616b5cf7732059d2c79dc4"
+    },
+    {
+      "asset_id": "B01-P0012",
+      "book_id": "B01",
+      "source_filename": "IMG_8343.HEIC",
+      "source_relative_path": "Book 1/IMG_8343.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0012.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1124575,
+      "source_sha256": "93a966f4774d7c99f193ff9cfd560bfffacfea1928abc51d13fee140083a05ad"
+    },
+    {
+      "asset_id": "B01-P0013",
+      "book_id": "B01",
+      "source_filename": "IMG_8344.HEIC",
+      "source_relative_path": "Book 1/IMG_8344.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0013.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1036316,
+      "source_sha256": "56d4b453bad4859bffd0ab329a653a36c0b70692bb93487d509345065c64a979"
+    },
+    {
+      "asset_id": "B01-P0014",
+      "book_id": "B01",
+      "source_filename": "IMG_8345.HEIC",
+      "source_relative_path": "Book 1/IMG_8345.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0014.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1110803,
+      "source_sha256": "3e8f0c0b33d6321b47115f1489a2d7eec33da6f9b807dcfc8d299dbc43d4ba89"
+    },
+    {
       "asset_id": "B01-P0015",
       "book_id": "B01",
       "source_filename": "IMG_8346.HEIC",
@@ -150,6 +198,174 @@
       "height": 3000,
       "byte_size": 1261429,
       "source_sha256": "6b82c32779b4f8e02d8dff60d0566b7e58e99343f201a2b406d7434f3d4c11ae"
+    },
+    {
+      "asset_id": "B01-P0019",
+      "book_id": "B01",
+      "source_filename": "IMG_8350.HEIC",
+      "source_relative_path": "Book 1/IMG_8350.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0019.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1362195,
+      "source_sha256": "16487fb38546efc2379d74587a468cea36fd877a5e5652bff24de89bea997a96"
+    },
+    {
+      "asset_id": "B01-P0020",
+      "book_id": "B01",
+      "source_filename": "IMG_8351.HEIC",
+      "source_relative_path": "Book 1/IMG_8351.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0020.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1199003,
+      "source_sha256": "e0ae3bc20033ff629d387c37193d0584a254679d1ff5dcfba5fa560780883f18"
+    },
+    {
+      "asset_id": "B01-P0023",
+      "book_id": "B01",
+      "source_filename": "IMG_8354.HEIC",
+      "source_relative_path": "Book 1/IMG_8354.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0023.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1191152,
+      "source_sha256": "21cd635bd9bb24d668225c039312d34525f9d26808272096324778fe882a2ace"
+    },
+    {
+      "asset_id": "B01-P0024",
+      "book_id": "B01",
+      "source_filename": "IMG_8355.HEIC",
+      "source_relative_path": "Book 1/IMG_8355.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0024.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1060487,
+      "source_sha256": "c3d2993bdc8562afd27f0fed7f043f4de815014f9de9f8b3fe5e574330060df5"
+    },
+    {
+      "asset_id": "B01-P0027",
+      "book_id": "B01",
+      "source_filename": "IMG_8358.HEIC",
+      "source_relative_path": "Book 1/IMG_8358.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0027.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1224163,
+      "source_sha256": "c29c94d0d70dc5dca66ac3e2dd6b88efcf8db1fea4336681c04a4212b895f610"
+    },
+    {
+      "asset_id": "B01-P0028",
+      "book_id": "B01",
+      "source_filename": "IMG_8359.HEIC",
+      "source_relative_path": "Book 1/IMG_8359.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0028.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1046161,
+      "source_sha256": "40aebbb5b24a1887e757b80eff1f15e468850cd5f8b6e1a56eefe90975c47e4e"
+    },
+    {
+      "asset_id": "B01-P0031",
+      "book_id": "B01",
+      "source_filename": "IMG_8362.HEIC",
+      "source_relative_path": "Book 1/IMG_8362.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0031.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1283643,
+      "source_sha256": "67e06c73fe8395b8e924551e075f00183713acfea828d5f92fe5c9bff6d4d45d"
+    },
+    {
+      "asset_id": "B01-P0032",
+      "book_id": "B01",
+      "source_filename": "IMG_8363.HEIC",
+      "source_relative_path": "Book 1/IMG_8363.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0032.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1163904,
+      "source_sha256": "7190dd03e050374d2f44ebcfc5dd7fd64e73a109e884301533d462c71664b9af"
+    },
+    {
+      "asset_id": "B01-P0033",
+      "book_id": "B01",
+      "source_filename": "IMG_8364.HEIC",
+      "source_relative_path": "Book 1/IMG_8364.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0033.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1271926,
+      "source_sha256": "98ac686fd9740c27547fcca63e7f2cbecf71aa8a4a4fa226f9ac1de2f20b8ea8"
+    },
+    {
+      "asset_id": "B01-P0034",
+      "book_id": "B01",
+      "source_filename": "IMG_8365.HEIC",
+      "source_relative_path": "Book 1/IMG_8365.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0034.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1135382,
+      "source_sha256": "a22e5c1b56026cbc53e43139d65cdc1de80d8f9e1c74b3fb4e105084230f2ed5"
+    },
+    {
+      "asset_id": "B01-P0037",
+      "book_id": "B01",
+      "source_filename": "IMG_8368.HEIC",
+      "source_relative_path": "Book 1/IMG_8368.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0037.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1283198,
+      "source_sha256": "7d5d0cd4a118750669061f3d17ae2c524ad17e2c22bafcf7980feaf83925bffb"
+    },
+    {
+      "asset_id": "B01-P0038",
+      "book_id": "B01",
+      "source_filename": "IMG_8369.HEIC",
+      "source_relative_path": "Book 1/IMG_8369.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0038.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1080684,
+      "source_sha256": "03da6f1a0f6403a980b23dd085c1a8097b1b21985ab0777e885a3076189b6666"
+    },
+    {
+      "asset_id": "B01-P0039",
+      "book_id": "B01",
+      "source_filename": "IMG_8370.HEIC",
+      "source_relative_path": "Book 1/IMG_8370.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0039.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1291566,
+      "source_sha256": "0a2dfc28043ff09cbdd170186e6848f1323ba93ea96535a41afd26d44598f222"
+    },
+    {
+      "asset_id": "B01-P0040",
+      "book_id": "B01",
+      "source_filename": "IMG_8371.HEIC",
+      "source_relative_path": "Book 1/IMG_8371.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0040.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1158873,
+      "source_sha256": "0fba89d53b2ac9bc5b9d0d2a698ddda5fe333cb1c22029f28a436929f5e9495a"
     },
     {
       "asset_id": "B01-P0043",
@@ -224,6 +440,54 @@
       "source_sha256": "bd94af8e10680083d8937475be76d2b95ce0184d86ef3d0ce16eb2463a220c61"
     },
     {
+      "asset_id": "B01-P0049",
+      "book_id": "B01",
+      "source_filename": "IMG_8380.HEIC",
+      "source_relative_path": "Book 1/IMG_8380.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0049.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1262955,
+      "source_sha256": "3dd96c6cb56a5a6bd9d260960f1b6210c61e7e8305cf0f8343a59d2dea872387"
+    },
+    {
+      "asset_id": "B01-P0050",
+      "book_id": "B01",
+      "source_filename": "IMG_8381.HEIC",
+      "source_relative_path": "Book 1/IMG_8381.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0050.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1191375,
+      "source_sha256": "ba77c746feabb4e2e8a7781dd6434e51cfcd951a7323ef0df0aa87bc7a7900d0"
+    },
+    {
+      "asset_id": "B01-P0051",
+      "book_id": "B01",
+      "source_filename": "IMG_8382.HEIC",
+      "source_relative_path": "Book 1/IMG_8382.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0051.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1253580,
+      "source_sha256": "b24969741b657888a61d9e4ff2b87f0daaf8294040e07fb276a6f076ee983543"
+    },
+    {
+      "asset_id": "B01-P0052",
+      "book_id": "B01",
+      "source_filename": "IMG_8383.HEIC",
+      "source_relative_path": "Book 1/IMG_8383.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0052.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1212904,
+      "source_sha256": "f2dbd3ac1b0594ebb187bce3ae15a95ff2abdc4205278b997fe02d1fdd6dfb54"
+    },
+    {
       "asset_id": "B01-P0053",
       "book_id": "B01",
       "source_filename": "IMG_8384.HEIC",
@@ -246,6 +510,30 @@
       "height": 3000,
       "byte_size": 1176067,
       "source_sha256": "b16415c8c3bf590dd650dbc7085bcec27e2bf82f1b3ab666e6cd5fc70661d2ba"
+    },
+    {
+      "asset_id": "B01-P0055",
+      "book_id": "B01",
+      "source_filename": "IMG_8386.HEIC",
+      "source_relative_path": "Book 1/IMG_8386.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0055.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1196850,
+      "source_sha256": "f155315d5037876f9c42e1e885f929d56f05f67c7d2305c906edb3af67300797"
+    },
+    {
+      "asset_id": "B01-P0056",
+      "book_id": "B01",
+      "source_filename": "IMG_8387.HEIC",
+      "source_relative_path": "Book 1/IMG_8387.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0056.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1147120,
+      "source_sha256": "c60dddceb1c6355e0c0c59dfe3131c30335f57dae23e055c52d831e113910c92"
     },
     {
       "asset_id": "B01-P0057",
@@ -344,6 +632,30 @@
       "source_sha256": "c49780510a0b392fda33ba7dcdab09f2b370486bd7e26e6d7a30a119dae1ef08"
     },
     {
+      "asset_id": "B01-P0065",
+      "book_id": "B01",
+      "source_filename": "IMG_8396.HEIC",
+      "source_relative_path": "Book 1/IMG_8396.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0065.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 972962,
+      "source_sha256": "65e57641cf3e143b64e967b818b5f99fdf3ea6475cb3813f883b5aff37b4ca5c"
+    },
+    {
+      "asset_id": "B01-P0066",
+      "book_id": "B01",
+      "source_filename": "IMG_8397.HEIC",
+      "source_relative_path": "Book 1/IMG_8397.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0066.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1086037,
+      "source_sha256": "ba07e8f5c83ee211469ef89a5748fbb8d6a845272913e74b52b94e40f7904a8f"
+    },
+    {
       "asset_id": "B01-P0067",
       "book_id": "B01",
       "source_filename": "IMG_8398.HEIC",
@@ -440,6 +752,30 @@
       "source_sha256": "71c4f500d41ed0e82e4ba5770e0c6fb5d4a12b27aeb77b9bb0c0d97d51706bd7"
     },
     {
+      "asset_id": "B01-P0079",
+      "book_id": "B01",
+      "source_filename": "IMG_8410.HEIC",
+      "source_relative_path": "Book 1/IMG_8410.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0079.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1229259,
+      "source_sha256": "e3306c4f6e854217743d04c71b7d766e93eade2b7807d6d73621a27776ee657c"
+    },
+    {
+      "asset_id": "B01-P0080",
+      "book_id": "B01",
+      "source_filename": "IMG_8411.HEIC",
+      "source_relative_path": "Book 1/IMG_8411.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0080.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1102173,
+      "source_sha256": "4fd14dae9c5e422aba6824dc5a7fb83af7869c807a062683a3e629e5e4d9dd7d"
+    },
+    {
       "asset_id": "B01-P0081",
       "book_id": "B01",
       "source_filename": "IMG_8412.HEIC",
@@ -464,6 +800,30 @@
       "source_sha256": "91c0b9963877332a739ccf4a0df2f8de2192b76a0aaf6ee37176c7c59ba22272"
     },
     {
+      "asset_id": "B01-P0083",
+      "book_id": "B01",
+      "source_filename": "IMG_8414.HEIC",
+      "source_relative_path": "Book 1/IMG_8414.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0083.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1041353,
+      "source_sha256": "07508cab8d129646ce48a0ec939397610a50bbd38c3a41010c08479708d7df59"
+    },
+    {
+      "asset_id": "B01-P0084",
+      "book_id": "B01",
+      "source_filename": "IMG_8415.HEIC",
+      "source_relative_path": "Book 1/IMG_8415.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0084.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1055772,
+      "source_sha256": "98ffe88c28a92225d393582ae018d709f1ddde29ded96c5ef105639cd50f763a"
+    },
+    {
       "asset_id": "B01-P0085",
       "book_id": "B01",
       "source_filename": "IMG_8416.HEIC",
@@ -486,6 +846,54 @@
       "height": 3000,
       "byte_size": 1049154,
       "source_sha256": "3b79fdef07c7e3cec1a2bc31298c20a743f12a9ca49e3c3658894344dbbf0ff4"
+    },
+    {
+      "asset_id": "B01-P0087",
+      "book_id": "B01",
+      "source_filename": "IMG_8418.HEIC",
+      "source_relative_path": "Book 1/IMG_8418.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0087.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 975031,
+      "source_sha256": "2bb1afa0d29c16cc2db5374a09070c37a26676f93a7e5dda528622d42cee5b09"
+    },
+    {
+      "asset_id": "B01-P0088",
+      "book_id": "B01",
+      "source_filename": "IMG_8419.HEIC",
+      "source_relative_path": "Book 1/IMG_8419.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0088.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1029985,
+      "source_sha256": "afdce87b0d3ff8da3c42ceaa0a91a7612d973fcabc96e121344172ce3a23df02"
+    },
+    {
+      "asset_id": "B01-P0089",
+      "book_id": "B01",
+      "source_filename": "IMG_8420.HEIC",
+      "source_relative_path": "Book 1/IMG_8420.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0089.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1108982,
+      "source_sha256": "3134386ff193e72a85022f0f75652d1a5ee7308b93953d0b8c657d7b31bee670"
+    },
+    {
+      "asset_id": "B01-P0090",
+      "book_id": "B01",
+      "source_filename": "IMG_8421.HEIC",
+      "source_relative_path": "Book 1/IMG_8421.HEIC",
+      "web_path": "src/assets/logbook-scans/book-01/B01-P0090.jpg",
+      "mime_type": "image/jpeg",
+      "width": 2250,
+      "height": 3000,
+      "byte_size": 1067380,
+      "source_sha256": "041958bbeafeef671fef96247c78c05e8d22672d47123602e0497c241743a434"
     },
     {
       "asset_id": "B01-P0091",
