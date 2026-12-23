@@ -4,18 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#26362e">
-  <title>Joe Seibel · Flight Log</title>
+  <title>Joseph R. Seibel · Flight Log</title>
   <link rel="stylesheet" href="src/styles/flight-log.css">
 </head>
 <body>
   <header class="topbar">
     <div class="brand-mark" aria-hidden="true">✦</div>
-    <div><div class="brand-name">The Flight Log of Joe Seibel</div><div class="kicker">A family archive</div></div>
+    <div><div class="brand-name">The Flight Log of Joseph R. Seibel</div><div class="kicker">A family archive</div></div>
     <nav class="archive-nav" aria-label="Archive"><a href="index.html" aria-current="page">Flight log</a><a href="aircraft-hours.html">Aircraft hours</a><a href="flight-types.html">Flight types</a></nav>
   </header>
   <main>
     <div class="heading-row">
-      <div><p class="kicker">Joe Seibel’s logbooks</p><h1>Explore the flight log</h1></div>
+      <div><p class="kicker">Joseph R. Seibel’s logbooks</p><h1>Explore the flight log</h1></div>
       <p id="archive-range" class="period-chip" hidden></p>
     </div>
     <p id="local-file-help" hidden>
@@ -34,9 +34,11 @@
           </defs>
           <image x="-180" y="-90" width="360" height="180" href="src/assets/world-land.svg"/>
           <rect x="-180" y="-90" width="360" height="180" fill="url(#grid)"/>
+          <g id="map-geography" aria-hidden="true"></g>
           <g id="flight-map-legs" aria-hidden="true"></g>
           <rect id="flight-map-area" class="flight-map-area" visibility="hidden"/>
         </svg>
+        <div id="map-geography-labels" class="map-geography-labels" aria-hidden="true"></div>
         <div id="map-markers" class="map-markers"></div>
         <div class="map-toolbar">
           <select id="evidence-select" aria-label="Browse location evidence" hidden>
@@ -57,7 +59,7 @@
             <li><i class="likely"></i> Likely</li>
             <li><i class="unknown"></i> Unknown · no pin</li>
           </ul>
-          <a class="map-credit" href="https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/">Natural Earth</a>
+          <a class="map-credit" href="https://www.naturalearthdata.com/downloads/" title="Modern boundaries and place names">Natural Earth · modern basemap</a>
         </div>
       </div>
       <aside class="detail-panel" id="moment-panel" aria-labelledby="moment-title">

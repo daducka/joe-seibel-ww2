@@ -1,3 +1,4 @@
+import { loadMapGeography } from "./map-geography.js";
 import { createScanViewer } from "./logbook-scans.js";
 import { assessLocation } from "./flight-location.js";
 import { describeAircraft, describeFlightCharacter, flightCodeReference, resolveRepeatedReadings } from "./aviation-reference.js";
@@ -313,6 +314,13 @@ function contextSection(moment, records) {
 
 const map = byId("map");
 const markerLayer = byId("map-markers");
+let refreshGeography;
+loadMapGeography(map, markerLayer).then(refresh => {
+  if (refresh) {
+    refreshGeography = refresh;
+    refreshGeography();
+  }
+}).catch(() => {});
 let pins = [];
 let mapArea = null;
 let mapEntry = null;
@@ -434,6 +442,7 @@ function redrawMap() {
     control.append(node("span", name, "pin-label"));
     markerLayer.append(control);
   }
+  refreshGeography?.();
 }
 
 function zoomLimits() {
