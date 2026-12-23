@@ -152,15 +152,10 @@ dialog::backdrop { background: #172820b9; }
 .archive-nav [aria-current="page"] { color: var(--ink); font-weight: 650; text-decoration: none; }
 
 .map-geography-labels { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
-#map-geography { pointer-events: none; }
-#map-geography path { vector-effect: non-scaling-stroke; }
-.geography-countries { fill: none; stroke: #757c6f; stroke-width: 1.05px; }
-.geography-states { fill: none; stroke: #949584; stroke-width: .65px; stroke-dasharray: 2.5 2; }
-.geography-lakes { fill: var(--water); fill-rule: evenodd; stroke: #96aea3; stroke-width: .55px; }
-.geography-rivers { fill: none; stroke: #91aaa2; stroke-width: .65px; }
-.geography-label { position: absolute; white-space: nowrap; color: #45574b; font: 600 .69rem/1 system-ui, sans-serif; text-shadow: 0 1px 2px #f6f3e7, 0 -1px 2px #f6f3e7, 1px 0 2px #f6f3e7; }
-.geography-label-country, .geography-label-state { transform: translate(-50%, -50%); letter-spacing: .055em; text-transform: uppercase; }
+#map-geography-canvas, #flight-map-overlay { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.geography-label { position: absolute; top: 0; left: 0; white-space: nowrap; color: #45574b; font: 600 .69rem/1 system-ui, sans-serif; text-shadow: 0 1px 2px #f6f3e7, 0 -1px 2px #f6f3e7, 1px 0 2px #f6f3e7; }
+.geography-label-country, .geography-label-state { translate: -50% -50%; letter-spacing: .055em; text-transform: uppercase; }
 .geography-label-country { color: #526354; font-size: .75rem; }
 .geography-label-state { color: #606850; font-size: .64rem; }
-.geography-label-city { transform: translateY(-50%); padding-left: 7px; }
+.geography-label-city { translate: 0 -50%; padding-left: 7px; }
 .geography-label-city::before { position: absolute; left: -2px; top: 50%; width: 4px; height: 4px; border-radius: 50%; background: #596e60; transform: translateY(-50%); content: ""; }

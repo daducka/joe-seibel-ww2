@@ -314,6 +314,10 @@ function contextSection(moment, records) {
 
 const map = byId("map");
 const markerLayer = byId("map-markers");
+const flightOverlay = byId("flight-map-overlay");
+let drawnPins;
+let drawnArea;
+let displayedMarkers = [];
 let refreshGeography;
 loadMapGeography(map, markerLayer).then(refresh => {
   if (refresh) {
@@ -371,8 +375,28 @@ function redrawMap() {
   const mapWidth = span * aspect;
   const left = (lowX + highX - mapWidth) / 2 + panX;
   const top = (lowY + highY - span) / 2 + panY;
-  map.setAttribute("viewBox", `${left} ${top} ${mapWidth} ${span}`);
+  const viewBox = `${left} ${top} ${mapWidth} ${span}`;
+  map.setAttribute("viewBox", viewBox);
+  flightOverlay.setAttribute("viewBox", viewBox);
+  if (drawnPins !== pins || drawnArea !== mapArea) {
+    drawFlightOverlay();
+    drawnPins = pins;
+    drawnArea = mapArea;
+  }
+  for (const { control, longitude, latitude } of displayedMarkers) {
+    const x = (longitude - left) / mapWidth;
+    const y = (-latitude - top) / span;
+    control.hidden = x < 0 || x > 1 || y < 0 || y > 1;
+    if (control.hidden) continue;
+    control.style.left = x * 100 + "%";
+    control.style.top = y * 100 + "%";
+  }
+  refreshGeography?.();
+}
+
+function drawFlightOverlay() {
   markerLayer.replaceChildren();
+  displayedMarkers = [];
   const outline = byId("flight-map-area");
   const legs = byId("flight-map-legs");
   legs.replaceChildren();
@@ -404,26 +428,16 @@ function redrawMap() {
     const pair = isHop && !candidates.length ? stops.slice(0, 2) : [];
     const longitude = pair.length ? (pair[0].longitude + pair[1].longitude) / 2 : (west + east) / 2;
     const latitude = pair.length ? (pair[0].latitude + pair[1].latitude) / 2 : (south + north) / 2;
-    const x = (longitude - left) / mapWidth;
-    const y = (-latitude - top) / span;
-    if (x >= 0 && y >= 0 && x <= 1 && y <= 1) {
-      const aircraft = button("✈", () => {
-        showLocationDetails(mapEntry);
-      }, "map-pin flight-aircraft");
-      aircraft.setAttribute("aria-label", "Center of " + mapArea.name + ", " + mapArea.confidence + " confidence");
-      aircraft.style.left = x * 100 + "%";
-      aircraft.style.top = y * 100 + "%";
-      markerLayer.append(aircraft);
-    }
+    const aircraft = button("✈", () => showLocationDetails(mapEntry), "map-pin flight-aircraft");
+    aircraft.setAttribute("aria-label", "Center of " + mapArea.name + ", " + mapArea.confidence + " confidence");
+    markerLayer.append(aircraft);
+    displayedMarkers.push({ control: aircraft, longitude, latitude });
   }
   const candidatePins = candidates.map(stop => ({
     lat: stop.latitude, lon: stop.longitude, labels: [stop.location_name + "?"], order: [],
     record: { claim_type: "likely" }
   }));
   for (const pin of [...pins, ...candidatePins]) {
-    const x = (pin.lon - left) / mapWidth;
-    const y = (-pin.lat - top) / span;
-    if (x < 0 || y < 0 || x > 1 || y > 1) continue;
     const name = pin.labels.join(" / ");
     const order = [...new Set(pin.order)].join("·");
     const endpoint = mapEntry && order ? (order === "1" ? "A" : order === String(stops.length) ? "B" : order) : order;
@@ -437,12 +451,10 @@ function redrawMap() {
       byId(`evidence-${pin.record.id}`)?.scrollIntoView({ block: "nearest" });
     }, `map-pin ${pin.record.claim_type}${isHop ? " hop-stop" : ""}`);
     control.setAttribute("aria-label", `${name}, ${pin.record.claim_type}${order ? `, route stop ${order}` : ""}`);
-    control.style.left = `${x * 100}%`;
-    control.style.top = `${y * 100}%`;
     control.append(node("span", name, "pin-label"));
     markerLayer.append(control);
+    displayedMarkers.push({ control, longitude: pin.lon, latitude: pin.lat });
   }
-  refreshGeography?.();
 }
 
 function zoomLimits() {
